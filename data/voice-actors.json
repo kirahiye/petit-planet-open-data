@@ -1,0 +1,136 @@
+{
+  "source": "Petit Planet DB",
+  "url": "https://petitplanetdb.wiki/",
+  "game": "Petit Planet (HoYoverse / v1.0.0 Global)",
+  "verified_at": "2026-12-06",
+  "license": "CC-BY-4.0",
+  "count": 14,
+  "items": [
+    {
+      "character": "Mobai",
+      "species": "Komondor Dog",
+      "role": "Planet Coordinator",
+      "wave": "Launch",
+      "galaxy": "Home Planet",
+      "jp_va": "Chikahiro Kobayashi (小林親弘)",
+      "en_va": "TBA"
+    },
+    {
+      "character": "Esassani",
+      "species": "Hare",
+      "role": "Starsea Racer & Guide",
+      "wave": "Launch",
+      "galaxy": "Home Planet",
+      "jp_va": "Misaki Kuno (久野美咲)",
+      "en_va": "TBA"
+    },
+    {
+      "character": "Glenn",
+      "species": "Squirrel",
+      "role": "Shopkeeper (Glenn's Goods)",
+      "wave": "Launch",
+      "galaxy": "Home Planet",
+      "jp_va": "Ikumi Hasegawa (長谷川育美)",
+      "en_va": "Kendell Byrd"
+    },
+    {
+      "character": "Mors",
+      "species": "Ecologist",
+      "role": "Omni-Gallery Curator",
+      "wave": "Launch",
+      "galaxy": "Home Planet",
+      "jp_va": "Makoto Furukawa (古川慎)",
+      "en_va": "John Patneaude"
+    },
+    {
+      "character": "Yunguo",
+      "species": "Red Panda",
+      "role": "Cultivator",
+      "wave": "Launch",
+      "galaxy": "Hexia",
+      "jp_va": "Hinaki Yano (矢野妃菜喜)",
+      "en_va": "Suzie Yeung"
+    },
+    {
+      "character": "Isaki",
+      "species": "Shiba Inu",
+      "role": "Beetle Trainer",
+      "wave": "Launch",
+      "galaxy": "Hexia",
+      "jp_va": "Shinnosuke Tokudome (徳留慎乃佑)",
+      "en_va": "TBA"
+    },
+    {
+      "character": "Dorjelang",
+      "species": "Bull",
+      "role": "Hatmaker",
+      "wave": "Launch",
+      "galaxy": "Hexia",
+      "jp_va": "Ryota Takeuchi (竹内良太)",
+      "en_va": "TBA"
+    },
+    {
+      "character": "Manna",
+      "species": "Golden Snub-Nosed Monkey",
+      "role": "Action Actor",
+      "wave": "Launch",
+      "galaxy": "Hexia",
+      "jp_va": "Kana Hishikawa (菱川花菜)",
+      "en_va": "TBA"
+    },
+    {
+      "character": "Msafiri",
+      "species": "Snow Leopard / Caracal",
+      "role": "Adventure Guide",
+      "wave": "Launch",
+      "galaxy": "Taffeh",
+      "jp_va": "Futo Hamagami (濱上風音)",
+      "en_va": "TBA"
+    },
+    {
+      "character": "Harpeno",
+      "species": "Harpy Eagle",
+      "role": "Starsea Patrol Officer",
+      "wave": "Launch",
+      "galaxy": "Taffeh",
+      "jp_va": "Ayaka Fukuhara (福原綾香)",
+      "en_va": "TBA"
+    },
+    {
+      "character": "Tika",
+      "species": "Alpaca",
+      "role": "Agriculture Student",
+      "wave": "Launch",
+      "galaxy": "Taffeh",
+      "jp_va": "Sumire Uesaka (上坂すみれ)",
+      "en_va": "TBA"
+    },
+    {
+      "character": "Heyu",
+      "species": "Red-Crowned Crane",
+      "role": "Hot Spring Innkeeper",
+      "wave": "Dec 11 Snowfall (S1)",
+      "galaxy": "Hexia",
+      "jp_va": "Shouhei Komatsu (小松昌平)",
+      "en_va": "Howard Wang"
+    },
+    {
+      "character": "Medowlyn",
+      "species": "Sheep",
+      "role": "Plushie Designer",
+      "wave": "Dec 11 Snowfall (S1)",
+      "galaxy": "Norvanya",
+      "jp_va": "Takako Tanaka (田中貴子)",
+      "en_va": "TBA"
+    },
+    {
+      "character": "Rebella",
+      "species": "Snow Leopard",
+      "role": "Gemsmith",
+      "wave": "Dec 11 Snowfall (S1)",
+      "galaxy": "Norvanya",
+      "jp_va": "Makoto Koichi (小市眞琴)",
+      "en_va": "Amber Lee Connors"
+    }
+  ]
+}

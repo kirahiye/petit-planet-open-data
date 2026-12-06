@@ -1,0 +1,87 @@
+{
+  "source": "Petit Planet DB",
+  "url": "https://petitplanetdb.wiki/",
+  "game": "Petit Planet (HoYoverse / v1.0.0 Global)",
+  "verified_at": "2026-12-06",
+  "license": "CC-BY-4.0",
+  "count": 11,
+  "items": [
+    {
+      "code": "PTPL1204",
+      "server": "Global",
+      "rewards": "Curio Sea Whistle x10",
+      "expires_utc8": "2027-01-03 10:00",
+      "status": "active"
+    },
+    {
+      "code": "EB6BZW2FK4YV",
+      "server": "Global",
+      "rewards": "Sea Whistle x1, Lucasprouts x60",
+      "expires_utc8": "2027-02-24 23:59",
+      "status": "active"
+    },
+    {
+      "code": "CUPTPL1204",
+      "server": "Global",
+      "rewards": "Quartz x1, Stone x10, Dough x100",
+      "expires_utc8": "2027-02-24 23:59",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204COZY",
+      "server": "Global",
+      "rewards": "Lucasprouts x60",
+      "expires_utc8": "2027-02-24 23:59",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204LIFESIM",
+      "server": "Global",
+      "rewards": "Dough x100, Broken Wood x10, Stone x8",
+      "expires_utc8": "TBA",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204CHIITAN",
+      "server": "Global",
+      "rewards": "Dough x100, Quartz x2",
+      "expires_utc8": "TBA",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204SMURFS",
+      "server": "Global",
+      "rewards": "Dough x100, Flamewood x10",
+      "expires_utc8": "2027-02-24 23:59",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204MUFFIN",
+      "server": "Global",
+      "rewards": "Dough x100, Broken Wood x10",
+      "expires_utc8": "2027-02-24 23:59",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204WINX",
+      "server": "Global",
+      "rewards": "Dough x100, Raw Timber x10",
+      "expires_utc8": "2027-02-24 23:59",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204MIRALA",
+      "server": "Global",
+      "rewards": "Dough x100, Broken Wood x10",
+      "expires_utc8": "2027-02-24 23:59",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204LOOPY",
+      "server": "Global",
+      "rewards": "Dough x100, Iron Ore x2",
+      "expires_utc8": "2027-02-24 23:59",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "source": "Petit Planet DB",
+  "url": "https://petitplanetdb.wiki/",
+  "game": "Petit Planet (HoYoverse / v1.0.0 Global)",
+  "verified_at": "2026-12-06",
+  "license": "CC-BY-4.0",
+  "count": 35,
+  "items": [
+    {
+      "dish": "Aromatic Fruit Tea",
+      "station_category": "Cooking Pot · Drink",
+      "ingredients": "2× Any Fruit (e.g. Plum)",
+      "utility": "+55 Strength",
+      "best_use": "Early StarDash orders & cheap energy",
+      "tags": [
+        "tea",
+        "pot"
+      ],
+      "est_lv1_base_dough": 120,
+      "est_raw_cost_dough": 95
+    },
+    {
+      "dish": "Blissful Floral & Fruit Tea",
+      "station_category": "Cooking Pot · Drink",
+      "ingredients": "1× Flower + 1× Fruit",
+      "utility": "Stamina & Pre-Reg Item",
+      "best_use": "Fast early crafting & cozy gifting",
+      "tags": [
+        "tea",
+        "pot"
+      ],
+      "est_lv1_base_dough": 135,
+      "est_raw_cost_dough": 105
+    },
+    {
+      "dish": "Bamboo Apple Slushie",
+      "station_category": "Blender · Drink",
+      "ingredients": "Bamboo + Apple",
+      "utility": "Refreshing Stamina Drink",
+      "best_use": "Taught by Yunguo (Hexia)",
+      "tags": [
+        "tea",
+        "blender"
+      ],
+      "est_lv1_base_dough": 160,
+      "est_raw_cost_dough": 130
+    },
+    {
+      "dish": "Berry Rice Delight",
+      "station_category": "Blender · Drink",
+      "ingredients": "1× Fruit + 1× Grain",
+      "utility": "Quick Stamina Blend",
+      "best_use": "Easy fruit/grain harvest converter",
+      "tags": [
+        "tea",
+        "blender"
+      ],
+      "est_lv1_base_dough": 145,
+      "est_raw_cost_dough": 115
+    },
+    {
+      "dish": "Sunlit Tomato Harvest Soup",
+      "station_category": "Cooking Pot · Soup",
+      "ingredients": "2× Tomato + 1× Carrot",
+      "utility": "Hearty Energy Soup",
+      "best_use": "Loved gift for Glenn",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 210,
+      "est_raw_cost_dough": 180
+    },
+    {
+      "dish": "Four Seasons Soup",
+      "station_category": "Cooking Pot · Soup",
+      "ingredients": "1× Plum + 1× Turnip",
+      "utility": "Seasonal Energy Soup",
+      "best_use": "Favored gift for Frostia",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 195,
+      "est_raw_cost_dough": 165
+    },
+    {
+      "dish": "Mushroom Soup",
+      "station_category": "Cooking Pot · Soup",
+      "ingredients": "2× Lumina Mushroom",
+      "utility": "+95 Strength",
+      "best_use": "High stamina restore; favored by Tika & Frostia",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 240,
+      "est_raw_cost_dough": 210
+    },
+    {
+      "dish": "Mushroom & Fish Broth",
+      "station_category": "Cooking Pot · Broth",
+      "ingredients": "1× Mushroom + 1× Fish",
+      "utility": "Balanced Broth",
+      "best_use": "Turns surplus common catches into energy",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 200,
+      "est_raw_cost_dough": 170
+    },
+    {
+      "dish": "Sea Urchin Lobster Bisque",
+      "station_category": "Cooking Pot · Soup",
+      "ingredients": "Sea Urchin + Lobster (Seafood)",
+      "utility": "Premium Sell Dish",
+      "best_use": "Loved gift for Rebella; high Lv. 6 sell target",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 340,
+      "est_raw_cost_dough": 290
+    },
+    {
+      "dish": "Seafood Congee",
+      "station_category": "Cooking Pot · Congee",
+      "ingredients": "1× Beach Clam / Seafood + 1× Rice",
+      "utility": "+75 Strength",
+      "best_use": "Loved gift for Harpeno & Mors",
+      "tags": [
+        "congee",
+        "pot"
+      ],
+      "est_lv1_base_dough": 185,
+      "est_raw_cost_dough": 160
+    },
+    {
+      "dish": "Country Style Congee",
+      "station_category": "Cooking Pot · Congee",
+      "ingredients": "1× Rice + 1× Potato",
+      "utility": "+70 Strength",
+      "best_use": "Budget staple; Loved gift (+4 Bond) for Glenn",
+      "tags": [
+        "congee",
+        "pot"
+      ],
+      "est_lv1_base_dough": 150,
+      "est_raw_cost_dough": 125
+    },
+    {
+      "dish": "Baked Rice Pudding",
+      "station_category": "Oven · Dessert",
+      "ingredients": "2× Rice",
+      "utility": "Grants Mighty Strike I buff",
+      "best_use": "Useful before heavy ore/tree gathering runs",
+      "tags": [
+        "congee",
+        "oven"
+      ],
+      "est_lv1_base_dough": 175,
+      "est_raw_cost_dough": 145
+    },
+    {
+      "dish": "Kabuto Rice Bun",
+      "station_category": "Cooking Pot · Bun / Snack",
+      "ingredients": "1× Rice + 1× Onion",
+      "utility": "Quick Field Snack",
+      "best_use": "Loved gift for Isaki",
+      "tags": [
+        "congee",
+        "pot"
+      ],
+      "est_lv1_base_dough": 140,
+      "est_raw_cost_dough": 115
+    },
+    {
+      "dish": "Veggie Stir-Fry",
+      "station_category": "Cooking Pot · Main",
+      "ingredients": "Assorted Farm Vegetables",
+      "utility": "Daily Farm Surplus Dish",
+      "best_use": "Uses daily Glenn seed harvests efficiently",
+      "tags": [
+        "main",
+        "pot"
+      ],
+      "est_lv1_base_dough": 165,
+      "est_raw_cost_dough": 135
+    },
+    {
+      "dish": "Fried Fish & Tomato Pizza",
+      "station_category": "Oven · Main / Platter",
+      "ingredients": "Fish + Tomato + Grain (Wheat)",
+      "utility": "+60 Strength · High-Tier Platter",
+      "best_use": "Strong Proficiency Lv. 6 Dough earner",
+      "tags": [
+        "main",
+        "oven"
+      ],
+      "est_lv1_base_dough": 290,
+      "est_raw_cost_dough": 245
+    },
+    {
+      "dish": "Cloud-Froth Wheat Milk",
+      "station_category": "Blender · Drink",
+      "ingredients": "1× Grain [Rare] + 1× Milk",
+      "utility": "+50 Strength · Quick Tilling I",
+      "best_use": "Speeds up large farm planting sessions",
+      "tags": [
+        "tea",
+        "blender"
+      ],
+      "est_lv1_base_dough": 190,
+      "est_raw_cost_dough": 155
+    },
+    {
+      "dish": "Tranquil Fruity Rice Brew",
+      "station_category": "Blender · Drink",
+      "ingredients": "1× Rice + 1× Fruit",
+      "utility": "Cozy Stamina Brew",
+      "best_use": "Easy Hexia/Taffeh orchard + rice blend",
+      "tags": [
+        "tea",
+        "blender"
+      ],
+      "est_lv1_base_dough": 150,
+      "est_raw_cost_dough": 120
+    },
+    {
+      "dish": "Veggie Rice Yogurt",
+      "station_category": "Blender · Drink",
+      "ingredients": "1× Rice + 1× Vegetable",
+      "utility": "+35 Strength",
+      "best_use": "Everyday garden harvest Blender recipe",
+      "tags": [
+        "tea",
+        "blender"
+      ],
+      "est_lv1_base_dough": 140,
+      "est_raw_cost_dough": 115
+    },
+    {
+      "dish": "Vibrant Veggie Juice",
+      "station_category": "Blender · Drink",
+      "ingredients": "Red Fruit + Green Vegetable + Yellow Fruit",
+      "utility": "+50 Strength",
+      "best_use": "Colorful 3-ingredient stamina drink",
+      "tags": [
+        "tea",
+        "blender"
+      ],
+      "est_lv1_base_dough": 185,
+      "est_raw_cost_dough": 155
+    },
+    {
+      "dish": "Homestyle Blend",
+      "station_category": "Blender · Base Drink",
+      "ingredients": "2× Plant or 2× Animal Ingredient",
+      "utility": "Generic Freestyle Blend",
+      "best_use": "Fallback result for unlisted Blender combos (Rare / Dreamy tiers with Purple / Gold inputs)",
+      "tags": [
+        "tea",
+        "blender"
+      ],
+      "est_lv1_base_dough": 110,
+      "est_raw_cost_dough": 90
+    },
+    {
+      "dish": "Wheat Cake",
+      "station_category": "Oven · Dessert",
+      "ingredients": "1× Grain (Wheat) + 1× Egg",
+      "utility": "+35 Strength",
+      "best_use": "Simple early Oven dessert & StarDash staple",
+      "tags": [
+        "congee",
+        "oven"
+      ],
+      "est_lv1_base_dough": 150,
+      "est_raw_cost_dough": 125
+    },
+    {
+      "dish": "Cream Cheese Garlic Bun",
+      "station_category": "Oven · Signature",
+      "ingredients": "1× Garlic [Rare] + 1× Grain + 1× Milk",
+      "utility": "+50 Strength · Quick Tilling II",
+      "best_use": "Upgraded farming speed buff for big crop plots",
+      "tags": [
+        "main",
+        "oven"
+      ],
+      "est_lv1_base_dough": 225,
+      "est_raw_cost_dough": 185
+    },
+    {
+      "dish": "Dreamy Miracle Garlic Lobster",
+      "station_category": "Oven · Signature Platter",
+      "ingredients": "Lobster + Vegetable + Garlic + Shellfish",
+      "utility": "+140 Strength · Lightfoot III",
+      "best_use": "Top-tier stamina & movement speed feast",
+      "tags": [
+        "main",
+        "oven"
+      ],
+      "est_lv1_base_dough": 420,
+      "est_raw_cost_dough": 350
+    },
+    {
+      "dish": "Homestyle Mixed Grill",
+      "station_category": "Oven · Base Bake",
+      "ingredients": "2× Plant or 2× Animal Ingredient",
+      "utility": "Generic Freestyle Bake",
+      "best_use": "Fallback result for unlisted Oven combos (Rare / Dreamy tiers with Purple / Gold inputs)",
+      "tags": [
+        "main",
+        "oven"
+      ],
+      "est_lv1_base_dough": 115,
+      "est_raw_cost_dough": 95
+    },
+    {
+      "dish": "Catch of the Day Soup",
+      "station_category": "Cooking Pot · Soup",
+      "ingredients": "2× Any Fish",
+      "utility": "+40 Strength",
+      "best_use": "Converts surplus common fish catches into stamina",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 155,
+      "est_raw_cost_dough": 130
+    },
+    {
+      "dish": "Full Sail Shrimp & Fish Soup",
+      "station_category": "Cooking Pot · Soup",
+      "ingredients": "1× Saltwater Fish + 1× Shrimp",
+      "utility": "Coastal Stamina Soup",
+      "best_use": "Uses ocean catches & beachcombed shrimp",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 210,
+      "est_raw_cost_dough": 175
+    },
+    {
+      "dish": "Bamboo Infused Fish Soup",
+      "station_category": "Cooking Pot · Soup",
+      "ingredients": "Bamboo Shoot + Vegetable + Fish",
+      "utility": "+80 Strength · Angler's Strength I",
+      "best_use": "Strong fishing-buff soup for long coastal runs",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 245,
+      "est_raw_cost_dough": 205
+    },
+    {
+      "dish": "Fruit-Infused Fish Stew",
+      "station_category": "Cooking Pot · Stew",
+      "ingredients": "1× Fruit + 1× Fish [Purple Quality]",
+      "utility": "+70 Strength · Angler's Strength I",
+      "best_use": "Great pre-fishing buff dish with rare fish",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 230,
+      "est_raw_cost_dough": 195
+    },
+    {
+      "dish": "Carrot & Meat Stew",
+      "station_category": "Cooking Pot · Stew",
+      "ingredients": "1× Carrot [Rare] + 1× Meat",
+      "utility": "+50 Strength · Mighty Strike I",
+      "best_use": "Alternative Pot dish for Mighty Strike gathering buff",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 200,
+      "est_raw_cost_dough": 165
+    },
+    {
+      "dish": "Braised Hodgepodge",
+      "station_category": "Cooking Pot · Stew",
+      "ingredients": "Mushroom + Corn + Vegetable",
+      "utility": "+70 Strength · Quick Tilling I",
+      "best_use": "Hearty garden stew with farm-tilling speed bonus",
+      "tags": [
+        "soup",
+        "pot"
+      ],
+      "est_lv1_base_dough": 215,
+      "est_raw_cost_dough": 180
+    },
+    {
+      "dish": "Forager's Salad",
+      "station_category": "Cooking Pot · Salad",
+      "ingredients": "1× Fruit or Flower + 1× Mushroom",
+      "utility": "+35 Strength",
+      "best_use": "Zero-farming forage dish for Day-1 exploration",
+      "tags": [
+        "main",
+        "pot"
+      ],
+      "est_lv1_base_dough": 130,
+      "est_raw_cost_dough": 105
+    },
+    {
+      "dish": "Grain Porridge",
+      "station_category": "Cooking Pot · Main / Congee",
+      "ingredients": "2× Any Grain (Rice / Wheat)",
+      "utility": "+40 Strength · Mighty Strike I",
+      "best_use": "Cheapest Pot recipe granting Mighty Strike I",
+      "tags": [
+        "congee",
+        "pot"
+      ],
+      "est_lv1_base_dough": 145,
+      "est_raw_cost_dough": 120
+    },
+    {
+      "dish": "Chilled Fruit Noodles",
+      "station_category": "Cooking Pot · Main",
+      "ingredients": "1× Fruit + 1× Wheat",
+      "utility": "+60 Strength · Power Spread I",
+      "best_use": "Area-gathering buff for wood & orchard runs",
+      "tags": [
+        "main",
+        "pot"
+      ],
+      "est_lv1_base_dough": 195,
+      "est_raw_cost_dough": 160
+    },
+    {
+      "dish": "Blueberry Peach Bun",
+      "station_category": "Cooking Pot · Dessert / Bun",
+      "ingredients": "1× Wheat + 1× Blue Fruit",
+      "utility": "+80 Strength · Power Spread I",
+      "best_use": "High-stamina fruit bun with gathering spread buff",
+      "tags": [
+        "congee",
+        "pot"
+      ],
+      "est_lv1_base_dough": 225,
+      "est_raw_cost_dough": 190
+    },
+    {
+      "dish": "Crab & Clam Stir-Fry",
+      "station_category": "Cooking Pot · Stir-Fry",
+      "ingredients": "1× Crab / Hermit Crab + 1× Shellfish",
+      "utility": "Shoreline Seafood Main",
+      "best_use": "Uses excess beachcombed crabs & clams after Mors settling",
+      "tags": [
+        "main",
+        "pot"
+      ],
+      "est_lv1_base_dough": 195,
+      "est_raw_cost_dough": 165
+    }
+  ]
+}

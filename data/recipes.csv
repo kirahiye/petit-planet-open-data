@@ -1,0 +1,36 @@
+﻿dish,station_category,ingredients,utility,best_use,tags,est_lv1_base_dough,est_raw_cost_dough
+Aromatic Fruit Tea,Cooking Pot · Drink,2× Any Fruit (e.g. Plum),+55 Strength,Early StarDash orders & cheap energy,tea; pot,120,95
+Blissful Floral & Fruit Tea,Cooking Pot · Drink,1× Flower + 1× Fruit,Stamina & Pre-Reg Item,Fast early crafting & cozy gifting,tea; pot,135,105
+Bamboo Apple Slushie,Blender · Drink,Bamboo + Apple,Refreshing Stamina Drink,Taught by Yunguo (Hexia),tea; blender,160,130
+Berry Rice Delight,Blender · Drink,1× Fruit + 1× Grain,Quick Stamina Blend,Easy fruit/grain harvest converter,tea; blender,145,115
+Sunlit Tomato Harvest Soup,Cooking Pot · Soup,2× Tomato + 1× Carrot,Hearty Energy Soup,Loved gift for Glenn,soup; pot,210,180
+Four Seasons Soup,Cooking Pot · Soup,1× Plum + 1× Turnip,Seasonal Energy Soup,Favored gift for Frostia,soup; pot,195,165
+Mushroom Soup,Cooking Pot · Soup,2× Lumina Mushroom,+95 Strength,High stamina restore; favored by Tika & Frostia,soup; pot,240,210
+Mushroom & Fish Broth,Cooking Pot · Broth,1× Mushroom + 1× Fish,Balanced Broth,Turns surplus common catches into energy,soup; pot,200,170
+Sea Urchin Lobster Bisque,Cooking Pot · Soup,Sea Urchin + Lobster (Seafood),Premium Sell Dish,Loved gift for Rebella; high Lv. 6 sell target,soup; pot,340,290
+Seafood Congee,Cooking Pot · Congee,1× Beach Clam / Seafood + 1× Rice,+75 Strength,Loved gift for Harpeno & Mors,congee; pot,185,160
+Country Style Congee,Cooking Pot · Congee,1× Rice + 1× Potato,+70 Strength,Budget staple; Loved gift (+4 Bond) for Glenn,congee; pot,150,125
+Baked Rice Pudding,Oven · Dessert,2× Rice,Grants Mighty Strike I buff,Useful before heavy ore/tree gathering runs,congee; oven,175,145
+Kabuto Rice Bun,Cooking Pot · Bun / Snack,1× Rice + 1× Onion,Quick Field Snack,Loved gift for Isaki,congee; pot,140,115
+Veggie Stir-Fry,Cooking Pot · Main,Assorted Farm Vegetables,Daily Farm Surplus Dish,Uses daily Glenn seed harvests efficiently,main; pot,165,135
+Fried Fish & Tomato Pizza,Oven · Main / Platter,Fish + Tomato + Grain (Wheat),+60 Strength · High-Tier Platter,Strong Proficiency Lv. 6 Dough earner,main; oven,290,245
+Cloud-Froth Wheat Milk,Blender · Drink,1× Grain [Rare] + 1× Milk,+50 Strength · Quick Tilling I,Speeds up large farm planting sessions,tea; blender,190,155
+Tranquil Fruity Rice Brew,Blender · Drink,1× Rice + 1× Fruit,Cozy Stamina Brew,Easy Hexia/Taffeh orchard + rice blend,tea; blender,150,120
+Veggie Rice Yogurt,Blender · Drink,1× Rice + 1× Vegetable,+35 Strength,Everyday garden harvest Blender recipe,tea; blender,140,115
+Vibrant Veggie Juice,Blender · Drink,Red Fruit + Green Vegetable + Yellow Fruit,+50 Strength,Colorful 3-ingredient stamina drink,tea; blender,185,155
+Homestyle Blend,Blender · Base Drink,2× Plant or 2× Animal Ingredient,Generic Freestyle Blend,Fallback result for unlisted Blender combos (Rare / Dreamy tiers with Purple / Gold inputs),tea; blender,110,90
+Wheat Cake,Oven · Dessert,1× Grain (Wheat) + 1× Egg,+35 Strength,Simple early Oven dessert & StarDash staple,congee; oven,150,125
+Cream Cheese Garlic Bun,Oven · Signature,1× Garlic [Rare] + 1× Grain + 1× Milk,+50 Strength · Quick Tilling II,Upgraded farming speed buff for big crop plots,main; oven,225,185
+Dreamy Miracle Garlic Lobster,Oven · Signature Platter,Lobster + Vegetable + Garlic + Shellfish,+140 Strength · Lightfoot III,Top-tier stamina & movement speed feast,main; oven,420,350
+Homestyle Mixed Grill,Oven · Base Bake,2× Plant or 2× Animal Ingredient,Generic Freestyle Bake,Fallback result for unlisted Oven combos (Rare / Dreamy tiers with Purple / Gold inputs),main; oven,115,95
+Catch of the Day Soup,Cooking Pot · Soup,2× Any Fish,+40 Strength,Converts surplus common fish catches into stamina,soup; pot,155,130
+Full Sail Shrimp & Fish Soup,Cooking Pot · Soup,1× Saltwater Fish + 1× Shrimp,Coastal Stamina Soup,Uses ocean catches & beachcombed shrimp,soup; pot,210,175
+Bamboo Infused Fish Soup,Cooking Pot · Soup,Bamboo Shoot + Vegetable + Fish,+80 Strength · Angler's Strength I,Strong fishing-buff soup for long coastal runs,soup; pot,245,205
+Fruit-Infused Fish Stew,Cooking Pot · Stew,1× Fruit + 1× Fish [Purple Quality],+70 Strength · Angler's Strength I,Great pre-fishing buff dish with rare fish,soup; pot,230,195
+Carrot & Meat Stew,Cooking Pot · Stew,1× Carrot [Rare] + 1× Meat,+50 Strength · Mighty Strike I,Alternative Pot dish for Mighty Strike gathering buff,soup; pot,200,165
+Braised Hodgepodge,Cooking Pot · Stew,Mushroom + Corn + Vegetable,+70 Strength · Quick Tilling I,Hearty garden stew with farm-tilling speed bonus,soup; pot,215,180
+Forager's Salad,Cooking Pot · Salad,1× Fruit or Flower + 1× Mushroom,+35 Strength,Zero-farming forage dish for Day-1 exploration,main; pot,130,105
+Grain Porridge,Cooking Pot · Main / Congee,2× Any Grain (Rice / Wheat),+40 Strength · Mighty Strike I,Cheapest Pot recipe granting Mighty Strike I,congee; pot,145,120
+Chilled Fruit Noodles,Cooking Pot · Main,1× Fruit + 1× Wheat,+60 Strength · Power Spread I,Area-gathering buff for wood & orchard runs,main; pot,195,160
+Blueberry Peach Bun,Cooking Pot · Dessert / Bun,1× Wheat + 1× Blue Fruit,+80 Strength · Power Spread I,High-stamina fruit bun with gathering spread buff,congee; pot,225,190
+Crab & Clam Stir-Fry,Cooking Pot · Stir-Fry,1× Crab / Hermit Crab + 1× Shellfish,Shoreline Seafood Main,Uses excess beachcombed crabs & clams after Mors settling,main; pot,195,165

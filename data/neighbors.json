@@ -1,0 +1,214 @@
+{
+  "source": "Petit Planet DB",
+  "url": "https://petitplanetdb.wiki/",
+  "game": "Petit Planet (HoYoverse / v1.0.0 Global)",
+  "verified_at": "2026-12-06",
+  "license": "CC-BY-4.0",
+  "count": 17,
+  "items": [
+    {
+      "name": "Yunguo",
+      "galaxy_wave": "Hexia · Launch",
+      "species": "Red Panda",
+      "role": "Cultivator (Farmer)",
+      "loved_gifts_and_notes": "Apple, Bamboo Log, Sunburst Carrots, Harvest Veggie Soup (+4 Bond); teaches Bamboo Apple Slushie",
+      "tags": [
+        "hexia",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors/yunguo"
+    },
+    {
+      "name": "Isaki",
+      "galaxy_wave": "Hexia · Launch",
+      "species": "Shiba Inu",
+      "role": "Battle Beetle Trainer",
+      "loved_gifts_and_notes": "Kabuto Beetle, Kabuto Rice Bun, Rustic Dog House (Size S clothes; avoid aquatic creatures)",
+      "tags": [
+        "hexia",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors/isaki"
+    },
+    {
+      "name": "Dorjelang",
+      "galaxy_wave": "Hexia · Launch",
+      "species": "Bull",
+      "role": "Hatmaker",
+      "loved_gifts_and_notes": "Cloudherder's Hatmaking Chest, headwear & grilled dishes; gives wearable hats daily (avoid metal & beetles)",
+      "tags": [
+        "hexia",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors/dorjelang"
+    },
+    {
+      "name": "Manna",
+      "galaxy_wave": "Hexia · Launch",
+      "species": "Golden Snub-nosed Monkey",
+      "role": "Action Actor (Wing Chun)",
+      "loved_gifts_and_notes": "Fruit-based dishes, slippers, black/white & martial-arts decor (avoid cream dishes & recycling bins)",
+      "tags": [
+        "hexia",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors/manna"
+    },
+    {
+      "name": "Heyu",
+      "galaxy_wave": "Hexia · Dec 11 Snowfall",
+      "species": "Red-Crowned Crane",
+      "role": "Hot Spring Innkeeper",
+      "loved_gifts_and_notes": "Crane of Longevity Calligraphy Set, Di San Xian, Leisurely Pause Tea Stove",
+      "tags": [
+        "hexia",
+        "snowfall"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
+    },
+    {
+      "name": "Msafiri",
+      "galaxy_wave": "Taffeh · Launch",
+      "species": "Snow Leopard",
+      "role": "Adventure Guide",
+      "loved_gifts_and_notes": "Yellowbloom Potted Cactus, Spicy Potato & Cabbage Skillet, Grilled Sunset Perch, Smoked Trout",
+      "tags": [
+        "taffeh",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors/msafiri"
+    },
+    {
+      "name": "Harpeno",
+      "galaxy_wave": "Taffeh · Launch",
+      "species": "Harpy Eagle",
+      "role": "Starsea Route Patrol Officer",
+      "loved_gifts_and_notes": "Harborlight Signal Mood Light, Seafood Congee, Carapulcra Stew (avoid laptops & glass items)",
+      "tags": [
+        "taffeh",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors/harpeno"
+    },
+    {
+      "name": "Tika",
+      "galaxy_wave": "Taffeh · Launch",
+      "species": "Alpaca",
+      "role": "Agriculture Student",
+      "loved_gifts_and_notes": "Avocado (palta botany research), Mushroom Soup & fresh specialty crops",
+      "tags": [
+        "taffeh",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors/tika"
+    },
+    {
+      "name": "Medowlyn",
+      "galaxy_wave": "Norvanya · Dec 11 Snowfall",
+      "species": "Sheep",
+      "role": "Plushie Designer",
+      "loved_gifts_and_notes": "Cloudlet Cookies, Fluffy Clouds Plushie, Cloud Cotton",
+      "tags": [
+        "norvanya",
+        "snowfall"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
+    },
+    {
+      "name": "Frostia",
+      "galaxy_wave": "Norvanya · Post-Launch",
+      "species": "Fox",
+      "role": "Mystic Scholar",
+      "loved_gifts_and_notes": "Four Seasons Soup, Blissful Floral & Fruit Tea, Mushroom Soup, butterflies",
+      "tags": [
+        "norvanya",
+        "postlaunch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
+    },
+    {
+      "name": "Rebella",
+      "galaxy_wave": "Norvanya · Dec 11 Snowfall",
+      "species": "Snow Leopard",
+      "role": "Gemsmith",
+      "loved_gifts_and_notes": "Goldflux Ore, BBQ Meatshrooms, Cloudlet Cookies, Sea Urchin Lobster Bisque",
+      "tags": [
+        "norvanya",
+        "snowfall"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
+    },
+    {
+      "name": "Nerina",
+      "galaxy_wave": "Pashah · Post-Launch",
+      "species": "Jellyfish",
+      "role": "Composer",
+      "loved_gifts_and_notes": "Pashah galaxy melodic Neighbor with music & shore-aligned themes",
+      "tags": [
+        "pashah",
+        "postlaunch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
+    },
+    {
+      "name": "Esassani",
+      "galaxy_wave": "Starsea · Launch",
+      "species": "Pink Rabbit",
+      "role": "Starsea Racer & Chauffeur",
+      "loved_gifts_and_notes": "Guides your Starsea Voyages to uncharted Hexia, Taffeh & Norvanya islets; JP VA Misaki Kuno",
+      "tags": [
+        "planet",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
+    },
+    {
+      "name": "Mobai",
+      "galaxy_wave": "Home Planet · Launch",
+      "species": "Fluffy White Dog",
+      "role": "Life Coordinator (Loomi.co)",
+      "loved_gifts_and_notes": "Permanent Planet NPC; distributes Luca Water & Loomi permits, loves tea & baking",
+      "tags": [
+        "planet",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
+    },
+    {
+      "name": "Glenn",
+      "galaxy_wave": "Home Planet · Launch",
+      "species": "Squirrel",
+      "role": "Shopkeeper (Glenn's Goods)",
+      "loved_gifts_and_notes": "Permanent Planet NPC; Country Style Congee, Sunlit Tomato Harvest Soup & Acorn Chestnuts",
+      "tags": [
+        "planet",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
+    },
+    {
+      "name": "Mors",
+      "galaxy_wave": "Home Planet · Launch",
+      "species": "Ecologist Curator",
+      "role": "Omni-Gallery Curator",
+      "loved_gifts_and_notes": "Permanent Planet NPC; Seafood Congee affinity; settle every first catch here for Omni-Vouchers",
+      "tags": [
+        "planet",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
+    },
+    {
+      "name": "Nalo",
+      "galaxy_wave": "Galactic Bazaar · Launch",
+      "species": "Bazaar Café Host",
+      "role": "AI Café Host (Cafe Untamed)",
+      "loved_gifts_and_notes": "Conversational AI-powered café host at the Galactic Bazaar who remembers past chats",
+      "tags": [
+        "planet",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
+    }
+  ]
+}
