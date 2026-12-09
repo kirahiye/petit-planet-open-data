@@ -1,0 +1,49 @@
+﻿species,category,target_hybrid,parent_1,parent_2,stage,notes
+Daisy,Permanent,Champagne,White,Yellow,Step 1,Intermediate for Violet
+Daisy,Permanent,Lime,Teal,Teal,Step 1,Intermediate for Violet
+Daisy,Permanent,Violet,Champagne,Lime,Ultimate (Step 2),(White+Yellow) + (Teal+Teal); buds may look faint
+Lily,Permanent,Golden Yellow,Yellow,White,Step 1,Direct base cross
+Lily,Permanent,Mauve,Teal,Teal,Step 1,Intermediate for Black Velvet
+Lily,Permanent,Black Velvet,Mauve,Mauve,Ultimate (Step 2),Black Velvet #1 (fastest); isolate Mauve pair
+Sunflower,Permanent,Tangerine,Yellow,Red,Step 1,Intermediate for Pastel Pink
+Sunflower,Permanent,Cream,Green,Green,Step 1,Intermediate for Pastel Pink
+Sunflower,Permanent,Pastel Pink,Tangerine,Cream,Ultimate (Step 2),(Yellow+Red) + (Green+Green)
+Mooncycle Rose,Permanent,Mauve,Pink,Blue,Step 1,Intermediate for Black Velvet
+Mooncycle Rose,Permanent,Cream,Teal,Teal,Step 1,Direct base cross
+Mooncycle Rose,Permanent,Black Velvet,Mauve,Mauve,Ultimate (Step 2),Black Velvet #2; isolate Mauve pair
+King Protea,Permanent,Blush,Purple,White,Step 1,Direct base cross
+King Protea,Permanent,Russet,Red,Red,Step 1,Intermediate for Sunset
+King Protea,Permanent,Sunset,Russet,Russet,Ultimate (Step 2),Red+Red -> Russet+Russet (isolated)
+Amaryllis,Permanent,Blush,Red,White,Step 1,Direct base cross
+Amaryllis,Permanent,Canary,Orange,Orange,Step 1,Intermediate for Lime
+Amaryllis,Permanent,Lime,Canary,Canary,Ultimate (Step 2),Orange+Orange -> Canary+Canary (isolated)
+Dwarf Dahlia,Starsea,Cream,Yellow,Teal,Step 1,Partner for Blush
+Dwarf Dahlia,Starsea,Pastel Pink,Yellow,Orange,Step 1,Intermediate for Blush & Amethyst
+Dwarf Dahlia,Starsea,Blush,Cream,Pastel Pink,Step 2,(Yellow+Teal) + (Yellow+Orange)
+Dwarf Dahlia,Starsea,Amethyst,Pastel Pink,Pastel Pink,Ultimate (Step 2),Isolate two Pastel Pink Dwarf Dahlias
+Bellflower,Starsea,Coral,White,White,Step 1,Intermediate for Rose Pink
+Bellflower,Starsea,Sky Blue,Yellow,Teal,Step 1,Required partner for Starlace
+Bellflower,Starsea,Rose Pink,Yellow,Coral,Step 2,Required partner for Starlace
+Bellflower,Starsea,Starlace,Rose Pink,Sky Blue,Ultimate (Step 3),Stellar; strict Rose Pink + Sky Blue
+Violet,Starsea,Fuchsia,Violet (Purple),Pink,Step 1,Intermediate for Twilight
+Violet,Starsea,Primrose,Pink,Teal,Step 1,Partner for Nightstar
+Violet,Starsea,Twilight,Violet (Purple),Fuchsia,Step 2,Parent for Black Velvet & Nightstar
+Violet,Starsea,Black Velvet,Twilight,Twilight,Ultimate (Step 3),Stellar; Black Velvet #4 (isolate Twilight pair)
+Violet,Starsea,Nightstar,Primrose,Twilight,Ultimate (Step 3),Stellar; (Pink+Teal) + (Violet+(Violet+Pink))
+Canna,Starsea,Blush,Red,Orange,Step 1,Partner for Champagne
+Canna,Starsea,Saffron,Yellow,Yellow,Step 1,Intermediate for Jade Gold
+Canna,Starsea,Jade Gold,Saffron,Saffron,Step 2,Yellow+Yellow -> Saffron+Saffron
+Canna,Starsea,Champagne,Blush,Jade Gold,Ultimate (Step 3),Stellar; (Red+Orange) + ((Yellow+Yellow)x2)
+Moss Rose,Starsea,Fuchsia,Purple,White,Step 1,Intermediate for Blush
+Moss Rose,Starsea,Tangerine,Purple,Yellow,Step 1,Direct base cross
+Moss Rose,Starsea,Blush,White,Fuchsia,Step 2,Parent for Sunset & Pink Sunset
+Moss Rose,Starsea,Sunset,Yellow,Blush,Ultimate (Step 3),Stellar; Yellow + (White+(Purple+White))
+Moss Rose,Starsea,Pink Sunset,Blush,Blush,Ultimate (Step 3),Stellar; isolate two Blush Moss Roses
+Agapanthus,Starsea,Blue and White,Blue,White,Step 1,Intermediate for Baby Blue
+Agapanthus,Starsea,Blush,Purple,White,Step 1,Intermediate for Black Velvet
+Agapanthus,Starsea,Baby Blue,White,Blue and White,Step 2,White + (Blue+White)
+Agapanthus,Starsea,Black Velvet,Purple,Blush,Ultimate (Step 2),Black Velvet #3; Purple + (Purple+White)
+Winter Adonis,Seasonal,Cream,Orange,White,Step 1,Intermediate for Sky Blue
+Winter Adonis,Seasonal,Blush,Red,White,Step 1,Direct base cross
+Winter Adonis,Seasonal,Sky Blue,White,Cream,Step 2,Intermediate for Frostwhite
+Winter Adonis,Seasonal,Frostwhite,White,Sky Blue,Ultimate (Step 3),Stellar; Orange+White -> White+Cream -> White+Sky Blue

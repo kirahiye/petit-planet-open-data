@@ -1,0 +1,318 @@
+﻿id,category,name,region_zone,spawn_window,hours_24h,rarity_and_sell,exhibit_and_notes,tags
+bluefin-tuna,fish,Bluefin Tuna,Starsea,All Day · Year-Round,0-24,Stellar · 220/242/286D,Large shadow · Pelagic Zone,starsea; stellar
+taimen,fish,Taimen,Hexia,All Day · Spring/Summer,0-24,Stellar · 220/242/286D,Large shadow · Large Freshwater Zone,hexia; spring; stellar; summer
+orangeback-fairy-wrasse,fish,Orangeback Fairy-Wrasse,Hexia,All Day · Winter/Spring,0-24,Stellar · 206/227/268D,Small shadow · Coral Zone,hexia; spring; stellar; winter
+blackspot-tuskfish,fish,Blackspot Tuskfish,All Regions,All Day · Year-Round,0-24,Stellar · 197/217/256D,Large shadow · Coral Zone,hexia; starsea; stellar; taffeh
+kaluga,fish,Kaluga,Hexia,All Day · Winter/Spring,0-24,Stellar · 197/217/256D,Large shadow · Large Freshwater Zone,hexia; spring; stellar; winter
+sheepshead-wrasse,fish,Sheepshead Wrasse,Starsea,All Day · Year-Round,0-24,Stellar · 192/211/250D,Large shadow · Large Saltwater Zone,starsea; stellar
+blackspotted-pike,fish,Blackspotted Pike,Starsea,All Day · Year-Round,0-24,Stellar · 191/210/248D,Large shadow · Large Freshwater Zone,starsea; stellar
+peppermint-angelfish,fish,Peppermint Angelfish,Hexia,06:00–18:00 · Spring/Summer,6-18,Stellar · 190/209/247D,Small shadow · Coral Zone,hexia; spring; stellar; summer; timed
+round-ribbontail-ray,fish,Round Ribbontail Ray,Starsea,All Day · Year-Round,0-24,Stellar · 190/209/247D,Large shadow · Large Saltwater Zone,starsea; stellar
+moonfish,fish,Moonfish,All Regions,18:00–06:00 · Year-Round,18-6,Stellar · 189/208/246D,Large shadow · Pelagic Zone,hexia; starsea; stellar; taffeh; timed
+ornate-angelfish,fish,Ornate Angelfish,All Regions,06:00–18:00 · Year-Round,6-18,Stellar · 189/208/246D,Medium shadow · Coral Zone,hexia; starsea; stellar; taffeh; timed
+giant-bluefin-tuna,fish,Giant Bluefin Tuna,Starsea,18:00–06:00 · Year-Round,18-6,Stellar · 185/204/240D,Pelagic Zone,starsea; stellar; timed
+spaghetti-eel,fish,Spaghetti Eel,Starsea,All Day · Year-Round,0-24,Stellar · 185/204/240D,Large shadow · Warmwater Zone,starsea; stellar
+seagrass-wrasse,fish,Seagrass Wrasse,Taffeh,18:00–06:00 · Winter/Spring,18-6,Stellar · 184/202/239D,Small shadow · Coral Zone,spring; stellar; taffeh; timed; winter
+orange-blotched-pacu,fish,Orange-Blotched Pacu,Taffeh Zone T31,All Day · Year-Round,0-24,Stellar · 183/201/238D,Large shadow · Large Freshwater Zone,starsea; stellar
+ocean-sunfish,fish,Ocean Sunfish,All Regions,All Day · Winter · Snow,0-24,Stellar · 182/200/237D,Large shadow · Large Saltwater Zone,hexia; snow; starsea; stellar; taffeh; winter
+fairy-basslet,fish,Fairy Basslet,Starsea,All Day · Year-Round,0-24,Stellar · 180/198/234D,Coral Zone,starsea; stellar
+golden-rainbow-trout,fish,Golden Rainbow Trout,All Regions,All Day · Year-Round,0-24,Stellar · 180/198/234D,Large shadow · Coldwater Zone,hexia; starsea; stellar; taffeh
+obscure-snakehead,fish,Obscure Snakehead,Taffeh,All Day · Spring/Summer,0-24,Stellar · 180/198/234D,Large shadow · Warmwater Zone,spring; stellar; summer; taffeh
+redmoon-snakehead,fish,Redmoon Snakehead,All Regions,18:00–06:00 · Year-Round,18-6,Stellar · 180/198/234D,Large shadow · Warmwater Zone,hexia; starsea; stellar; taffeh; timed
+whiptail-stingray,fish,Whiptail Stingray,Starsea,All Day · Year-Round,0-24,Stellar · 180/198/234D,Large shadow · Large Saltwater Zone,starsea; stellar
+yellowfin-tuna,fish,Yellowfin Tuna,Starsea,All Day · Year-Round,0-24,Stellar · 180/198/234D,Large shadow · Pelagic Zone,starsea; stellar
+longtail-butterfly-ray,fish,Longtail Butterfly Ray,All Regions,All Day · Year-Round,0-24,Stellar · 177/195/230D,Large shadow · Large Saltwater Zone,hexia; starsea; stellar; taffeh
+whitespotted-pike,fish,Whitespotted Pike,Starsea,All Day · Year-Round,0-24,Stellar · 174/191/226D,Large shadow · Large Freshwater Zone,starsea; stellar
+giant-freshwater-stingray,fish,Giant Freshwater Stingray,Starsea,All Day · Year-Round,0-24,Stellar · 173/190/225D,Large shadow · Large Freshwater Zone,starsea; stellar
+ropefish,fish,Ropefish,Taffeh Zone T31,18:00–06:00 · Year-Round,18-6,Stellar · 173/190/225D,Medium shadow · Warmwater Zone,starsea; stellar; timed
+river-trout,fish,River Trout,All Regions,All Day · Spring/Summer,0-24,Stellar · 170/187/221D,Large shadow · Coldwater Zone,hexia; spring; starsea; stellar; summer; taffeh
+rainbow-parrotfish,fish,Rainbow Parrotfish,Starsea,06:00–18:00 · Year-Round,6-18,Stellar · 168/185/218D,Large shadow · Coral Zone,starsea; stellar; timed
+giant-snakehead,fish,Giant Snakehead,Hexia Zone H83,All Day · Year-Round,0-24,Stellar · 167/184/217D,Large shadow · Large Freshwater Zone,starsea; stellar
+peacock-flounder,fish,Peacock Flounder,Starsea,All Day · Year-Round,0-24,Stellar · 166/183/216D,Large shadow · Coastal Reef Zone,starsea; stellar
+black-saddled-coral-grouper,fish,Black-Saddled Coral Grouper,All Regions,All Day · Spring/Summer,0-24,Stellar · 162/178/211D,Medium shadow · Coral Zone,hexia; spring; starsea; stellar; summer; taffeh
+royal-tetra,fish,Royal Tetra,Taffeh Zone T31,All Day · Year-Round,0-24,Stellar · 161/177/209D,Warmwater Zone,starsea; stellar
+dwarf-snakehead,fish,Dwarf Snakehead,Hexia Zone H83,All Day · Year-Round,0-24,Stellar · 160/176/208D,Large shadow · Warmwater Zone,starsea; stellar
+bluecheek-butterflyfish,fish,Bluecheek Butterflyfish,Taffeh,All Day · Spring/Summer,0-24,Stellar · 156/172/203D,Medium shadow · Coral Zone,spring; stellar; summer; taffeh
+arapaima,fish,Arapaima,Taffeh,All Day · Winter/Spring,0-24,Stellar · 153/168/199D,Large shadow · Large Freshwater Zone,spring; stellar; taffeh; winter
+alligator-gar,fish,Alligator Gar,All Regions,All Day · Winter,0-24,Stellar · 152/167/198D,Large shadow · Large Freshwater Zone,hexia; starsea; stellar; taffeh; winter
+silver-arowana,fish,Silver Arowana,Starsea,All Day · Year-Round,0-24,Stellar · 152/167/198D,Large shadow · Large Freshwater Zone,starsea; stellar
+river-tonguesole,fish,River Tonguesole,Hexia Zone H83,18:00–06:00 · Year-Round,18-6,Stellar · 146/161/190D,Warmwater Zone,starsea; stellar; timed
+blue-neon-cichlid,fish,Blue Neon Cichlid,Taffeh Zone T31,All Day · Year-Round,0-24,Stellar · 141/155/183D,Small shadow · Warmwater Zone,starsea; stellar
+sockeye-salmon,fish,Sockeye Salmon,All Regions,06:00–18:00 · Year-Round,6-18,Stellar · 130/143/169D,Large shadow · Coldwater Zone,hexia; starsea; stellar; taffeh; timed
+leopard-whipray,fish,Leopard Whipray,Starsea,All Day · Year-Round,0-24,Stellar · 122/134/159D,Large shadow · Large Saltwater Zone,starsea; stellar
+mint-tetra,fish,Mint Tetra,Starsea,All Day · Year-Round,0-24,Rare · 45/50/58D,Small shadow · Warmwater Zone,rare; starsea
+pink-square-anthias,fish,Pink Square Anthias,Hexia,18:00–06:00 · Year-Round,18-6,Rare · 45/50/58D,Medium shadow · Coral Zone,hexia; rare; timed
+blue-tang,fish,Blue Tang,Starsea,All Day · Year-Round,0-24,Rare · 44/48/57D,Medium shadow · Coral Zone,rare; starsea
+regal-tang,fish,Regal Tang,All Regions,All Day · Year-Round,0-24,Rare · 44/48/57D,Medium shadow · Coral Zone,hexia; rare; starsea; taffeh
+spiny-hatchetfish,fish,Spiny Hatchetfish,All Regions,18:00–06:00 · Spring/Summer,18-6,Rare · 44/48/57D,Small shadow · Deep Sea Zone,hexia; rare; spring; starsea; summer; taffeh; timed
+cod,fish,Cod,All Regions,All Day · Winter · Snow,0-24,Rare · 43/47/56D,Large shadow · Pelagic Zone,hexia; rare; snow; starsea; taffeh; winter
+red-line-torpedo-barb,fish,Red-Line Torpedo Barb,Hexia,All Day · Year-Round,0-24,Rare · 43/47/56D,Small shadow · Warmwater Zone,hexia; rare
+zebrafish,fish,Zebrafish,All Regions,All Day · Winter,0-24,Rare · 43/47/56D,Small shadow · Warmwater Zone,hexia; rare; starsea; taffeh; winter
+redfin-pickerel,fish,Redfin Pickerel,Starsea,All Day · Year-Round,0-24,Rare · 42/46/55D,Medium shadow · Coldwater Zone,rare; starsea
+peacock-sole,fish,Peacock Sole,Starsea,All Day · Year-Round,0-24,Rare · 41/45/53D,Medium shadow · Coastal Reef Zone,rare; starsea
+phoenix-barb,fish,Phoenix Barb,Hexia Zone H83,All Day · Year-Round,0-24,Rare · 41/45/53D,Large shadow · Coolwater Zone,rare; starsea
+argus-snakehead,fish,Argus Snakehead,Starsea,All Day · Year-Round,0-24,Rare · 40/44/52D,Large shadow · Coolwater Zone,rare; starsea
+barred-spinefoot,fish,Barred Spinefoot,All Regions,All Day · Year-Round,0-24,Rare · 40/44/52D,Medium shadow · Coral Zone,hexia; rare; starsea; taffeh
+oscar,fish,Oscar,Taffeh,06:00–18:00 · Year-Round,6-18,Rare · 40/44/52D,Medium shadow · Warmwater Zone,rare; taffeh; timed
+rainbow-shiner,fish,Rainbow Shiner,All Regions,All Day · Winter,0-24,Rare · 40/44/52D,Small shadow · Coolwater Zone,hexia; rare; starsea; taffeh; winter
+red-breasted-wrasse,fish,Red-Breasted Wrasse,Starsea,All Day · Year-Round,0-24,Rare · 40/44/52D,Medium shadow · Coral Zone,rare; starsea
+gold-leopard-dojo-loach,fish,Gold Leopard Dojo Loach,Hexia,18:00–06:00 · Winter/Spring,18-6,Rare · 39/43/51D,Medium shadow · Coolwater Zone,hexia; rare; spring; timed; winter
+golden-wonder-killifish,fish,Golden Wonder Killifish,Hexia Zone H83,All Day · Year-Round,0-24,Rare · 39/43/51D,Small shadow · Warmwater Zone,rare; starsea
+orangeside-triggerfish,fish,Orangeside Triggerfish,Starsea,All Day · Year-Round,0-24,Rare · 39/43/51D,Medium shadow · Coastal Reef Zone,rare; starsea
+shadow-bass,fish,Shadow Bass,All Regions,18:00–06:00 · Year-Round,18-6,Rare · 39/43/51D,Medium shadow · Coolwater Zone,hexia; rare; starsea; taffeh; timed
+bluespotted-ribbontail-ray,fish,Bluespotted Ribbontail Ray,Starsea,All Day · Year-Round,0-24,Rare · 38/42/49D,Large shadow · Coastal Reef Zone,rare; starsea
+canary-wrasse,fish,Canary Wrasse,All Regions,All Day · Spring/Summer,0-24,Rare · 38/42/49D,Small shadow · Coral Zone,hexia; rare; spring; starsea; summer; taffeh
+four-line-wrasse,fish,Four-Line Wrasse,Starsea,All Day · Year-Round,0-24,Rare · 38/42/49D,Small shadow · Coral Zone,rare; starsea
+hummingbird-tetra,fish,Hummingbird Tetra,Taffeh Zone T31,06:00–18:00 · Year-Round,6-18,Rare · 38/42/49D,Warmwater Zone,rare; starsea; timed
+king-salmon,fish,King Salmon,Starsea,All Day · Year-Round,0-24,Rare · 38/42/49D,Large shadow · Coral Zone,rare; starsea
+large-yellow-croaker,fish,Large Yellow Croaker,All Regions,All Day · Year-Round,0-24,Rare · 38/42/49D,Large shadow · Coastal Reef Zone,hexia; rare; starsea; taffeh
+leatherjacket-fish,fish,Leatherjacket Fish,Taffeh,All Day · Spring/Summer,0-24,Rare · 38/42/49D,Large shadow · Coastal Reef Zone,rare; spring; summer; taffeh
+pond-smelt,fish,Pond Smelt,All Regions,All Day · Winter · Snow,0-24,Rare · 38/42/49D,Small shadow · Coldwater Zone,hexia; rare; snow; starsea; taffeh; winter
+rainbow-trout,fish,Rainbow Trout,All Regions,06:00–18:00 · Year-Round,6-18,Rare · 38/42/49D,Large shadow · Coldwater Zone · Cook Smoked Trout for Msafiri,hexia; rare; starsea; taffeh; timed
+red-striped-perch,fish,Red-Striped Perch,All Regions,All Day · Year-Round,0-24,Rare · 38/42/49D,Coolwater Zone,hexia; rare; starsea; taffeh
+rice-fish,fish,Rice Fish,All Regions,All Day · Year-Round,0-24,Rare · 38/42/49D,Small shadow · Coolwater Zone,hexia; rare; starsea; taffeh
+whitetail-dascyllus,fish,Whitetail Dascyllus,All Regions,06:00–18:00 · Spring/Summer,6-18,Rare · 38/42/49D,Small shadow · Coral Zone,hexia; rare; spring; starsea; summer; taffeh; timed
+yellow-boxfish,fish,Yellow Boxfish,All Regions,06:00–18:00 · Year-Round · Rain,6-18,Rare · 38/42/49D,Coral Zone,hexia; rain; rare; starsea; taffeh; timed
+blue-trim-parrotfish,fish,Blue Trim Parrotfish,Starsea,All Day · Year-Round,0-24,Rare · 37/41/48D,Large shadow · Coral Zone,rare; starsea
+burton-s-mouthbrooder,fish,Burton's Mouthbrooder,Starsea,All Day · Year-Round,0-24,Rare · 37/41/48D,Medium shadow · Warmwater Zone,rare; starsea
+cherry-salmon,fish,Cherry Salmon,All Regions,All Day · Winter,0-24,Rare · 37/41/48D,Large shadow · Coldwater Zone,hexia; rare; starsea; taffeh; winter
+emperor-angelfish,fish,Emperor Angelfish,All Regions,All Day · Year-Round,0-24,Rare · 37/41/48D,Medium shadow · Coral Zone,hexia; rare; starsea; taffeh
+golden-puffer,fish,Golden Puffer,All Regions,All Day · Spring/Summer,0-24,Rare · 37/41/48D,Small shadow · Warmwater Zone,hexia; rare; spring; starsea; summer; taffeh
+half-and-half-chromis,fish,Half-And-Half Chromis,Starsea,All Day · Year-Round,0-24,Rare · 37/41/48D,Small shadow · Coral Zone,rare; starsea
+neon-tetra,fish,Neon Tetra,Taffeh,All Day · Spring/Summer,0-24,Rare · 37/41/48D,Small shadow · Warmwater Zone,rare; spring; summer; taffeh
+rose-danio,fish,Rose Danio,Hexia,All Day · Spring/Summer,0-24,Rare · 37/41/48D,Small shadow · Warmwater Zone,hexia; rare; spring; summer
+royal-angelfish,fish,Royal Angelfish,Starsea,All Day · Year-Round,0-24,Rare · 37/41/48D,Medium shadow · Coral Zone,rare; starsea
+shiro-utsuri-koi,fish,Shiro Utsuri Koi,Starsea,All Day · Year-Round,0-24,Rare · 37/41/48D,Large shadow · Coolwater Zone,rare; starsea
+speckled-peacock-bass,fish,Speckled Peacock Bass,Taffeh Zone T31,All Day · Year-Round,0-24,Rare · 37/41/48D,Large shadow · Large Freshwater Zone,rare; starsea
+target-puffer,fish,Target Puffer,All Regions,06:00–18:00 · Spring/Summer,6-18,Rare · 37/41/48D,Medium shadow · Warmwater Zone,hexia; rare; spring; starsea; summer; taffeh; timed
+bluegill,fish,Bluegill,All Regions,06:00–18:00 · Year-Round,6-18,Rare · 36/40/47D,Medium shadow · Coolwater Zone,hexia; rare; starsea; taffeh; timed
+clownfish,fish,Clownfish,All Regions,All Day · Year-Round,0-24,Rare · 36/40/47D,Coral Zone,hexia; rare; starsea; taffeh
+leopard-flounder,fish,Leopard Flounder,Starsea,All Day · Year-Round,0-24,Rare · 36/40/47D,Medium shadow · Coastal Reef Zone,rare; starsea
+light-s-bitterling,fish,Light's Bitterling,All Regions,All Day · Year-Round,0-24,Rare · 36/40/47D,Coolwater Zone,hexia; rare; starsea; taffeh
+red-hind,fish,Red Hind,Taffeh,18:00–06:00 · Year-Round,18-6,Rare · 36/40/47D,Large shadow · Coral Zone,rare; taffeh; timed
+red-stingray,fish,Red Stingray,All Regions,All Day · Year-Round,0-24,Rare · 36/40/47D,Large shadow · Coastal Reef Zone,hexia; rare; starsea; taffeh
+red-spotted-loach,fish,Red-Spotted Loach,All Regions,18:00–06:00 · Year-Round · Rain,18-6,Rare · 36/40/47D,Coolwater Zone,hexia; rain; rare; starsea; taffeh; timed
+silver-pacu,fish,Silver Pacu,Taffeh,06:00–18:00 · Winter/Spring,6-18,Rare · 36/40/47D,Medium shadow · Warmwater Zone,rare; spring; taffeh; timed; winter
+calico-koi,fish,Calico Koi,Hexia Zone H83,All Day · Year-Round,0-24,Rare · 35/39/45D,Large shadow · Coolwater Zone,rare; starsea
+fire-eel,fish,Fire Eel,All Regions,18:00–06:00 · Spring/Summer,18-6,Rare · 35/39/45D,Large shadow · Warmwater Zone,hexia; rare; spring; starsea; summer; taffeh; timed
+lyretail-killifish,fish,Lyretail Killifish,Starsea,All Day · Year-Round,0-24,Rare · 35/39/45D,Medium shadow · Coolwater Zone,rare; starsea
+smallscale-toothfish,fish,Smallscale Toothfish,Taffeh,06:00–18:00 · Winter/Spring,6-18,Rare · 34/37/44D,Large shadow · Deep Sea Zone,rare; spring; taffeh; timed; winter
+snowflake-moray,fish,Snowflake Moray,All Regions,18:00–06:00 · Winter,18-6,Rare · 34/37/44D,Large shadow · Coastal Reef Zone,hexia; rare; starsea; taffeh; timed; winter
+yellow-dappled-koi,fish,Yellow Dappled Koi,All Regions,All Day · Year-Round · Rain,0-24,Rare · 34/37/44D,Large shadow · Coolwater Zone,hexia; rain; rare; starsea; taffeh
+blackfin-pearlfish,fish,Blackfin Pearlfish,Taffeh Zone T31,All Day · Year-Round,0-24,Rare · 33/36/43D,Small shadow · Warmwater Zone,rare; starsea
+chum-salmon,fish,Chum Salmon,All Regions,All Day · Winter · Snow,0-24,Rare · 33/36/43D,Large shadow · Coldwater Zone,hexia; rare; snow; starsea; taffeh; winter
+leopard-coral-grouper,fish,Leopard Coral Grouper,All Regions,All Day · Year-Round,0-24,Rare · 33/36/43D,Medium shadow · Coral Zone,hexia; rare; starsea; taffeh
+spined-loach,fish,Spined Loach,All Regions,18:00–06:00 · Year-Round,18-6,Rare · 33/36/43D,Coolwater Zone,hexia; rare; starsea; taffeh; timed
+tiger-puffer,fish,Tiger Puffer,Hexia,18:00–06:00 · Winter/Spring,18-6,Rare · 33/36/43D,Medium shadow · Coastal Reef Zone,hexia; rare; spring; timed; winter
+unicorn-sole,fish,Unicorn Sole,Starsea,18:00–06:00 · Year-Round,18-6,Rare · 33/36/43D,Medium shadow · Coastal Reef Zone,rare; starsea; timed
+blue-blanquillo,fish,Blue Blanquillo,All Regions,18:00–06:00 · Year-Round,18-6,Rare · 31/34/40D,Medium shadow · Coral Zone,hexia; rare; starsea; taffeh; timed
+white-cloud-minnow,fish,White Cloud Minnow,Hexia,All Day · Year-Round,0-24,Rare · 31/34/40D,Small shadow · Coolwater Zone,hexia; rare
+golden-pinecone-fish,fish,Golden Pinecone Fish,Hexia,All Day · Spring/Summer,0-24,Rare · 30/33/39D,Small shadow · Deep Sea Zone,hexia; rare; spring; summer
+brown-marbled-grouper,fish,Brown-Marbled Grouper,Starsea,All Day · Year-Round,0-24,Common · 20/22/26D,Large shadow · Coastal Reef Zone,common; starsea
+red-garra,fish,Red Garra,Starsea,All Day · Year-Round,0-24,Common · 20/22/26D,Small shadow · Coolwater Zone,common; starsea
+goldfish,fish,Goldfish,All Regions,All Day · Winter,0-24,Common · 17/19/22D,Medium shadow · Coolwater Zone,common; hexia; starsea; taffeh; winter
+gray-angelfish,fish,Gray Angelfish,Starsea,18:00–06:00 · Year-Round,18-6,Common · 17/19/22D,Medium shadow · Coral Zone,common; starsea; timed
+anchovy,fish,Anchovy,Taffeh,06:00–18:00 · Year-Round,6-18,Common · 16/18/21D,Small shadow · Pelagic Zone,common; taffeh; timed
+black-carp,fish,Black Carp,Hexia,All Day · Year-Round,0-24,Common · 16/18/21D,Large shadow · Coolwater Zone,common; hexia
+bluelined-angelfish,fish,Bluelined Angelfish,Hexia,All Day · Year-Round,0-24,Common · 16/18/21D,Medium shadow · Coral Zone,common; hexia
+eel-loach,fish,Eel Loach,All Regions,All Day · Year-Round,0-24,Common · 16/18/21D,Warmwater Zone,common; hexia; starsea; taffeh
+electric-yellow-cichlid,fish,Electric Yellow Cichlid,Taffeh Zone T31,06:00–18:00 · Year-Round,6-18,Common · 16/18/21D,Warmwater Zone,common; starsea; timed
+golden-threadfin-bream,fish,Golden Threadfin Bream,All Regions,All Day · Year-Round,0-24,Common · 16/18/21D,Medium shadow · Coastal Reef Zone,common; hexia; starsea; taffeh
+hooksnout-carp,fish,Hooksnout Carp,All Regions,All Day · Year-Round,0-24,Common · 16/18/21D,Coolwater Zone,common; hexia; starsea; taffeh
+milkfish,fish,Milkfish,All Regions,All Day · Year-Round,0-24,Common · 16/18/21D,Medium shadow · Coastal Reef Zone,common; hexia; starsea; taffeh
+noodlefish,fish,Noodlefish,Starsea,All Day · Year-Round,0-24,Common · 16/18/21D,Small shadow · Coolwater Zone,common; starsea
+obscure-pufferfish,fish,Obscure Pufferfish,All Regions,All Day · Winter,0-24,Common · 16/18/21D,Medium shadow · Coolwater Zone,common; hexia; starsea; taffeh; winter
+pinktail-triggerfish,fish,Pinktail Triggerfish,Starsea,All Day · Year-Round,0-24,Common · 16/18/21D,Medium shadow · Coral Zone,common; starsea
+piranha,fish,Piranha,Taffeh,All Day · Year-Round,0-24,Common · 16/18/21D,Medium shadow · Warmwater Zone,common; taffeh
+red-tilapia,fish,Red Tilapia,Hexia Zone H83,All Day · Year-Round,0-24,Common · 16/18/21D,Medium shadow · Warmwater Zone,common; starsea
+sharpbelly,fish,Sharpbelly,All Regions,All Day · Spring/Summer,0-24,Common · 16/18/21D,Coolwater Zone,common; hexia; spring; starsea; summer; taffeh
+silver-pomfret,fish,Silver Pomfret,All Regions,All Day · Year-Round,0-24,Common · 16/18/21D,Medium shadow · Coastal Reef Zone,common; hexia; starsea; taffeh
+small-yellow-croaker,fish,Small Yellow Croaker,Starsea,All Day · Year-Round,0-24,Common · 16/18/21D,Medium shadow · Coastal Reef Zone,common; starsea
+sweetfish,fish,Sweetfish,All Regions,All Day · Spring/Summer,0-24,Common · 16/18/21D,Coolwater Zone,common; hexia; spring; starsea; summer; taffeh
+yellowback-demoiselle,fish,Yellowback Demoiselle,All Regions,All Day · Spring/Summer,0-24,Common · 16/18/21D,Small shadow · Coral Zone,common; hexia; spring; starsea; summer; taffeh
+mosquitofish,fish,Mosquitofish,All Regions,All Day · Year-Round,0-24,Common · 15/17/19D,Small shadow · Coolwater Zone,common; hexia; starsea; taffeh
+sardine,fish,Sardine,All Regions,All Day · Year-Round,0-24,Common · 15/17/19D,Small shadow · Pelagic Zone,common; hexia; starsea; taffeh
+yellowfin-seabream,fish,Yellowfin Seabream,All Regions,All Day · Winter,0-24,Common · 15/17/19D,Medium shadow · Coastal Reef Zone,common; hexia; starsea; taffeh; winter
+bay-salmon,fish,Bay Salmon,All Regions,All Day · Year-Round,0-24,Common · 14/15/18D,Large shadow · Coastal Reef Zone,common; hexia; starsea; taffeh
+black-tilapia,fish,Black Tilapia,All Regions,All Day · Year-Round,0-24,Common · 14/15/18D,Medium shadow · Warmwater Zone,common; hexia; starsea; taffeh
+grass-carp,fish,Grass Carp,All Regions,All Day · Year-Round,0-24,Common · 14/15/18D,Large shadow · Coolwater Zone,common; hexia; starsea; taffeh
+largetooth-flounder,fish,Largetooth Flounder,Starsea,All Day · Year-Round,0-24,Common · 14/15/18D,Medium shadow · Coastal Reef Zone,common; starsea
+turbot,fish,Turbot,Starsea,18:00–06:00 · Year-Round,18-6,Common · 14/15/18D,Medium shadow · Coastal Reef Zone,common; starsea; timed
+stinky-giant-mountain-ant,bug,Stinky Giant Mountain Ant,All Regions,All Day · Winter/Spring,0-24,Stellar · 199/219/259D,Isopod Cave Zone,hexia; spring; starsea; stellar; taffeh; winter
+orchid-mantis,bug,Orchid Mantis,Hexia,All Day · Spring/Summer,0-24,Stellar · 194/213/252D,Grassland Zone,hexia; spring; stellar; summer
+rosalia-longhorn-beetle,bug,Rosalia Longhorn Beetle,All Regions,All Day · Winter · Snow,0-24,Stellar · 194/213/252D,Forest Zone,hexia; snow; starsea; stellar; taffeh; winter
+helena-morpho,bug,Helena Morpho,Taffeh,All Day · Spring/Summer,0-24,Stellar · 185/204/240D,Garden Zone,spring; stellar; summer; taffeh
+guava-skipper,bug,Guava Skipper,Taffeh,All Day · Winter,0-24,Stellar · 184/202/239D,Garden Zone,stellar; taffeh; winter
+leopard-gecko,bug,Leopard Gecko,All Regions,All Day · Year-Round,0-24,Stellar · 182/200/237D,Firefly Cave Zone,hexia; starsea; stellar; taffeh
+aurora-swallowtail,bug,Aurora Swallowtail,Hexia,All Day · Year-Round,0-24,Stellar · 180/198/234D,Garden Zone,hexia; stellar
+blizzard-leopard-gecko,bug,Blizzard Leopard Gecko,Starsea,All Day · Year-Round,0-24,Stellar · 180/198/234D,Firefly Cave Zone,starsea; stellar
+empress-butterfly,bug,Empress Butterfly,Hexia Zone H83,All Day · Year-Round,0-24,Stellar · 180/198/234D,Garden Zone · Frostia gift,starsea; stellar
+great-purple-hairstreak,bug,Great Purple Hairstreak,Starsea,All Day · Year-Round,0-24,Stellar · 180/198/234D,Garden Zone,starsea; stellar
+metallic-comb-clawed-beetle,bug,Metallic Comb-Clawed beetle,All Regions,All Day · Winter,0-24,Stellar · 180/198/234D,Grassland Zone,hexia; starsea; stellar; taffeh; winter
+forest-caterpillar-hunter,bug,Forest Caterpillar Hunter,All Regions,All Day · Year-Round,0-24,Stellar · 178/196/231D,Grassland Zone,hexia; starsea; stellar; taffeh
+savagei-stag-beetle,bug,Savagei Stag Beetle,Taffeh,All Day · Year-Round,0-24,Stellar · 169/186/220D,Forest Zone,stellar; taffeh
+owl-butterfly,bug,Owl Butterfly,Taffeh Zone T31,18:00–06:00 · Year-Round,18-6,Stellar · 164/180/213D,Garden Zone · Frostia gift,starsea; stellar; timed
+hummingbird-hawkmoth,bug,Hummingbird Hawkmoth,Hexia,06:00–18:00 · Year-Round,6-18,Stellar · 159/175/207D,Grassland Zone,hexia; stellar; timed
+candy-red-pill-millipede,bug,Candy Red Pill Millipede,All Regions,All Day · Winter/Spring,0-24,Stellar · 157/173/204D,Isopod Cave Zone,hexia; spring; starsea; stellar; taffeh; winter
+moon-moth,bug,Moon Moth,All Regions,18:00–06:00 · Spring/Summer,18-6,Stellar · 153/168/199D,Forest Zone,hexia; spring; starsea; stellar; summer; taffeh; timed
+veil-hook-moth,bug,Veil Hook Moth,All Regions,18:00–06:00 · Year-Round,18-6,Stellar · 146/161/190D,Forest Zone,hexia; starsea; stellar; taffeh; timed
+jade-baron,bug,Jade Baron,All Regions,06:00–18:00 · Spring/Summer,6-18,Stellar · 133/146/173D,Garden Zone,hexia; spring; starsea; stellar; summer; taffeh; timed
+constable-butterfly,bug,Constable Butterfly,All Regions,All Day · Spring/Summer,0-24,Stellar · 122/134/159D,Garden Zone · Frostia gift,hexia; spring; starsea; stellar; summer; taffeh
+coffee-clearwing-moth,bug,Coffee Clearwing Moth,All Regions,06:00–18:00 · Spring/Summer,6-18,Rare · 45/50/58D,Forest Zone,hexia; rare; spring; starsea; summer; taffeh; timed
+red-false-acraea,bug,Red False Acraea,Taffeh Zone T31,All Day · Year-Round,0-24,Rare · 45/50/58D,Garden Zone,rare; starsea
+goliath-beetle,bug,Goliath Beetle,Taffeh Zone T31,All Day · Year-Round,0-24,Rare · 44/48/57D,Forest Zone,rare; starsea
+butterfly-dragonfly,bug,Butterfly Dragonfly,Hexia,All Day · Winter/Spring,0-24,Rare · 42/46/55D,Waterside Zone · Frostia gift,hexia; rare; spring; winter
+green-flat-horned-leaf-beetle,bug,Green Flat-Horned Leaf Beetle,Hexia Zone H83,All Day · Year-Round,0-24,Rare · 42/46/55D,Forest Zone,rare; starsea
+snowy-window-firefly,bug,Snowy Window Firefly,All Regions,All Day · Winter · Snow,0-24,Rare · 42/46/55D,Firefly Cave Zone,hexia; rare; snow; starsea; taffeh; winter
+common-flangetail,bug,Common Flangetail,Hexia Zone H83,All Day · Year-Round · Rain,0-24,Rare · 41/45/53D,Waterside Zone,rain; rare; starsea
+yeti-isopod,bug,Yeti Isopod,All Regions,All Day · Winter · Snow,0-24,Rare · 41/45/53D,Isopod Cave Zone,hexia; rare; snow; starsea; taffeh; winter
+milu-stag-beetle,bug,Milu Stag Beetle,All Regions,All Day · Spring/Summer,0-24,Rare · 40/44/52D,Forest Zone,hexia; rare; spring; starsea; summer; taffeh
+banded-skimmer,bug,Banded Skimmer,All Regions,06:00–18:00 · Spring/Summer · Rain,6-18,Rare · 39/43/51D,Waterside Zone,hexia; rain; rare; spring; starsea; summer; taffeh; timed
+bumblebee,bug,Bumblebee,All Regions,06:00–18:00 · Year-Round,6-18,Rare · 38/42/49D,Grassland Zone,hexia; rare; starsea; taffeh; timed
+giant-flower-beetle,bug,Giant Flower Beetle,Taffeh Zone T31,All Day · Year-Round,0-24,Rare · 38/42/49D,Forest Zone,rare; starsea
+metallic-wood-boring-beetle,bug,Metallic Wood-Boring Beetle,Taffeh Zone T31,All Day · Year-Round,0-24,Rare · 38/42/49D,Forest Zone,rare; starsea
+spotless-ladybug,bug,Spotless Ladybug,Starsea,All Day · Year-Round,0-24,Rare · 38/42/49D,Forest Zone,rare; starsea
+yellow-headed-yellowjacket,bug,Yellow-Headed Yellowjacket,All Regions,All Day · Winter,0-24,Rare · 38/42/49D,Grassland Zone,hexia; rare; starsea; taffeh; winter
+azure-metallic-hedge-blue,bug,Azure Metallic Hedge Blue,All Regions,All Day · Year-Round,0-24,Rare · 37/41/48D,Garden Zone,hexia; rare; starsea; taffeh
+blue-riverdamselfly,bug,Blue Riverdamselfly,All Regions,18:00–06:00 · Year-Round · Rain,18-6,Rare · 37/41/48D,Waterside Zone,hexia; rain; rare; starsea; taffeh; timed
+blushing-snail,bug,Blushing Snail,Starsea,All Day · Year-Round,0-24,Rare · 37/41/48D,Grassland Zone,rare; starsea
+bombardier-beetle,bug,Bombardier Beetle,All Regions,All Day · Year-Round,0-24,Rare · 37/41/48D,Grassland Zone,hexia; rare; starsea; taffeh
+common-mapwing,bug,Common Mapwing,Hexia Zone H83,All Day · Year-Round,0-24,Rare · 37/41/48D,Garden Zone,rare; starsea
+common-red-stag-beetle,bug,Common Red Stag Beetle,Hexia Zone H83,All Day · Year-Round,0-24,Rare · 37/41/48D,Forest Zone,rare; starsea
+ghostly-silkmoth,bug,Ghostly Silkmoth,Taffeh Zone T31,18:00–06:00 · Year-Round,18-6,Rare · 37/41/48D,Forest Zone,rare; starsea; timed
+gold-spotted-flower-chafer,bug,Gold-Spotted Flower Chafer,Starsea,All Day · Year-Round,0-24,Rare · 37/41/48D,Forest Zone,rare; starsea
+green-tortoise-beetle,bug,Green Tortoise Beetle,All Regions,All Day · Year-Round,0-24,Rare · 37/41/48D,Forest Zone,hexia; rare; starsea; taffeh
+jupiter-isopod,bug,Jupiter Isopod,All Regions,All Day · Winter/Spring,0-24,Rare · 37/41/48D,Isopod Cave Zone,hexia; rare; spring; starsea; taffeh; winter
+odorous-house-ant,bug,Odorous House Ant,All Regions,All Day · Winter,0-24,Rare · 37/41/48D,Isopod Cave Zone,hexia; rare; starsea; taffeh; winter
+satin-moth,bug,Satin Moth,All Regions,All Day · Winter,0-24,Rare · 37/41/48D,Forest Zone,hexia; rare; starsea; taffeh; winter
+spider-wasp,bug,Spider Wasp,All Regions,All Day · Winter,0-24,Rare · 37/41/48D,Grassland Zone,hexia; rare; starsea; taffeh; winter
+blue-dasher,bug,Blue Dasher,Starsea,All Day · Year-Round,0-24,Rare · 36/40/47D,Waterside Zone,rare; starsea
+green-banded-urania,bug,Green-Banded Urania,Taffeh,06:00–18:00 · Spring/Summer,6-18,Rare · 36/40/47D,Garden Zone,rare; spring; summer; taffeh; timed
+honey-bee,bug,Honey Bee,All Regions,06:00–18:00 · Spring/Summer,6-18,Rare · 36/40/47D,Grassland Zone,hexia; rare; spring; starsea; summer; taffeh; timed
+kabuto-beetle,bug,Kabuto Beetle,All Regions,All Day · Year-Round,0-24,Rare · 36/40/47D,Forest Zone · Loved: Isaki,hexia; rare; starsea; taffeh
+rimmed-window-firefly,bug,Rimmed Window Firefly,All Regions,18:00–06:00 · Spring/Summer,18-6,Rare · 36/40/47D,Firefly Cave Zone,hexia; rare; spring; starsea; summer; taffeh; timed
+common-bluebottle,bug,Common Bluebottle,All Regions,All Day · Year-Round,0-24,Rare · 35/39/45D,Garden Zone,hexia; rare; starsea; taffeh
+corrugated-leaf-beetle,bug,Corrugated Leaf Beetle,All Regions,All Day · Winter/Spring,0-24,Rare · 35/39/45D,Forest Zone,hexia; rare; spring; starsea; taffeh; winter
+golden-emperor-moth,bug,Golden Emperor Moth,Starsea,All Day · Year-Round,0-24,Rare · 35/39/45D,Forest Zone,rare; starsea
+jewel-beetle,bug,Jewel Beetle,All Regions,All Day · Spring/Summer,0-24,Rare · 35/39/45D,Forest Zone,hexia; rare; spring; starsea; summer; taffeh
+squeaking-silkmoth,bug,Squeaking Silkmoth,Hexia,All Day · Winter,0-24,Rare · 35/39/45D,Forest Zone,hexia; rare; winter
+oleander-hawk-moth,bug,Oleander Hawk Moth,All Regions,18:00–06:00 · Spring/Summer,18-6,Rare · 34/37/44D,Forest Zone,hexia; rare; spring; starsea; summer; taffeh; timed
+clown-isopod,bug,Clown Isopod,All Regions,All Day · Winter,0-24,Rare · 33/36/43D,Isopod Cave Zone,hexia; rare; starsea; taffeh; winter
+crimson-marsh-glider,bug,Crimson Marsh Glider,Hexia Zone H83,All Day · Year-Round,0-24,Rare · 33/36/43D,Waterside Zone,rare; starsea
+elephant-hawk-moth,bug,Elephant Hawk Moth,All Regions,18:00–06:00 · Year-Round,18-6,Rare · 33/36/43D,Forest Zone,hexia; rare; starsea; taffeh; timed
+five-bar-swordtail,bug,Five-Bar Swordtail,All Regions,All Day · Spring/Summer,0-24,Rare · 33/36/43D,Garden Zone,hexia; rare; spring; starsea; summer; taffeh
+army-ant,bug,Army Ant,Starsea,All Day · Year-Round,0-24,Rare · 32/35/42D,Isopod Cave Zone,rare; starsea
+sunset-moth,bug,Sunset Moth,Taffeh,06:00–18:00 · Year-Round,6-18,Rare · 32/35/42D,Garden Zone,rare; taffeh; timed
+white-scarab-beetle,bug,White Scarab Beetle,Starsea,All Day · Summer,0-24,Common · 20/22/26D,Forest Zone,common; starsea; summer
+black-chafer-beetle,bug,Black Chafer Beetle,All Regions,All Day · Year-Round,0-24,Common · 18/20/23D,Grassland Zone,common; hexia; starsea; taffeh
+mantis,bug,Mantis,Hexia,All Day · Year-Round,0-24,Common · 18/20/23D,Grassland Zone,common; hexia
+sixbar-swordtail,bug,Sixbar Swordtail,Hexia Zone H83,All Day · Year-Round,0-24,Common · 18/20/23D,Garden Zone,common; starsea
+cape-honey-bee,bug,Cape Honey Bee,Taffeh Zone T31,All Day · Year-Round,0-24,Common · 17/19/22D,Grassland Zone,common; starsea
+small-tortoiseshell,bug,Small Tortoiseshell,Hexia,06:00–18:00 · Spring/Summer,6-18,Common · 17/19/22D,Garden Zone,common; hexia; spring; summer; timed
+common-tiger,bug,Common Tiger,All Regions,All Day · Year-Round,0-24,Common · 16/18/21D,Garden Zone,common; hexia; starsea; taffeh
+common-yellow-swallowtail,bug,Common Yellow Swallowtail,All Regions,All Day · Year-Round,0-24,Common · 16/18/21D,Garden Zone,common; hexia; starsea; taffeh
+crimson-tip,bug,Crimson Tip,All Regions,All Day · Spring/Summer,0-24,Common · 16/18/21D,Garden Zone,common; hexia; spring; starsea; summer; taffeh
+dark-bee,bug,Dark Bee,All Regions,All Day · Winter/Spring,0-24,Common · 16/18/21D,Grassland Zone,common; hexia; spring; starsea; taffeh; winter
+dark-stag-beetle,bug,Dark Stag Beetle,Hexia,All Day · Year-Round,0-24,Common · 16/18/21D,Forest Zone,common; hexia
+dung-beetle,bug,Dung Beetle,Taffeh,06:00–18:00 · Year-Round,6-18,Common · 16/18/21D,Desert Zone,common; taffeh; timed
+firefly,bug,Firefly,All Regions,18:00–06:00 · Year-Round,18-6,Common · 16/18/21D,Firefly Cave Zone,common; hexia; starsea; taffeh; timed
+giant-helicopter-damselfly,bug,Giant Helicopter Damselfly,Taffeh Zone T31,All Day · Year-Round · Rain,0-24,Common · 16/18/21D,Waterside Zone,common; rain; starsea
+honeypot-ant,bug,Honeypot Ant,All Regions,All Day · Year-Round,0-24,Common · 16/18/21D,Isopod Cave Zone,common; hexia; starsea; taffeh
+morgan-s-sphinx-moth,bug,Morgan's Sphinx Moth,Taffeh,All Day · Winter/Spring,0-24,Common · 16/18/21D,Grassland Zone,common; spring; taffeh; winter
+red-necked-longhorn-beetle,bug,Red-Necked Longhorn Beetle,All Regions,All Day · Year-Round · Rain,0-24,Common · 16/18/21D,Forest Zone,common; hexia; rain; starsea; taffeh
+scarlet-skimmer,bug,Scarlet Skimmer,All Regions,All Day · Winter/Spring,0-24,Common · 16/18/21D,Waterside Zone,common; hexia; spring; starsea; taffeh; winter
+six-spot-ground-beetle,bug,Six-Spot Ground Beetle,Taffeh,All Day · Year-Round,0-24,Common · 16/18/21D,Desert Zone,common; taffeh
+unicolored-scarab-beetle,bug,Unicolored Scarab Beetle,All Regions,All Day · Spring,0-24,Common · 16/18/21D,Forest Zone,common; hexia; spring; starsea; taffeh
+wandering-glider,bug,Wandering Glider,All Regions,All Day · Year-Round,0-24,Common · 16/18/21D,Waterside Zone,common; hexia; starsea; taffeh
+ground-beetle,bug,Ground Beetle,All Regions,All Day · Year-Round,0-24,Common · 15/17/19D,Grassland Zone,common; hexia; starsea; taffeh
+harvester-ant,bug,Harvester Ant,All Regions,All Day · Year-Round,0-24,Common · 14/15/18D,Isopod Cave Zone,common; hexia; starsea; taffeh
+silk-moth,bug,Silk Moth,All Regions,18:00–06:00 · Year-Round,18-6,Common · 14/15/18D,Forest Zone,common; hexia; starsea; taffeh; timed
+giant-hornet,bug,Giant Hornet,Starsea,All Day · Year-Round,0-24,Common · 13/14/17D,Grassland Zone,common; starsea
+giant-land-snail,bug,Giant Land Snail,Starsea,All Day · Year-Round,0-24,Common · 13/14/17D,Grassland Zone,common; starsea
+redbase-jezebel,bug,Redbase Jezebel,Hexia Zone H83,All Day · Year-Round,0-24,Common · 13/14/17D,Garden Zone,common; starsea
+indigo-beetle,bug,Indigo Beetle,All Regions,All Day · Year-Round,0-24,Common · 12/13/16D,Forest Zone,common; hexia; starsea; taffeh
+pale-grass-blue,bug,Pale Grass Blue,Starsea,All Day · Year-Round,0-24,Common · 12/13/16D,Garden Zone,common; starsea
+white-lipped-snail,bug,White-Lipped Snail,All Regions,All Day · Year-Round · Rain,0-24,Common · 12/13/16D,Grassland Zone,common; hexia; rain; starsea; taffeh
+woolly-aphid,bug,Woolly Aphid,All Regions,All Day · Winter · Snow,0-24,Common · 12/13/16D,Grassland Zone,common; hexia; snow; starsea; taffeh; winter
+ornate-rock-lobster,shore,Ornate Rock Lobster,Hexia,All Day · Year-Round,0-24,Stellar · 277/305/360D,Intertidal Zone · Recipes,hexia; stellar
+neptune-lobster,shore,Neptune Lobster,All Regions,All Day · Year-Round,0-24,Stellar · 263/289/342D,Deep Sea Zone · Recipes,hexia; starsea; stellar; taffeh
+deep-sea-coral-crab,shore,Deep-Sea Coral Crab,All Regions,18:00–06:00 · Year-Round,18-6,Stellar · 250/275/325D,Deep Sea Zone · Crab dishes,hexia; starsea; stellar; taffeh; timed
+argus-spiny-lobster,shore,Argus Spiny Lobster,Taffeh,All Day · Winter/Spring,0-24,Stellar · 228/251/296D,Intertidal Zone · Recipes,spring; stellar; taffeh; winter
+multicolored-spiny-oyster,shore,Multicolored Spiny Oyster,Hexia,All Day · Spring/Summer,0-24,Stellar · 225/248/292D,Intertidal Zone,hexia; spring; stellar; summer
+fiddler-crab,shore,Fiddler Crab,All Regions,06:00–18:00 · Year-Round · Rain,6-18,Stellar · 224/246/291D,Intertidal Zone · Crab dishes,hexia; rain; starsea; stellar; taffeh; timed
+giant-isopod,shore,Giant Isopod,Starsea,All Day · Year-Round,0-24,Stellar · 222/244/289D,Deep Sea Zone,starsea; stellar
+melo-melo,shore,Melo Melo,All Regions,All Day · Winter,0-24,Stellar · 220/242/286D,Intertidal Zone,hexia; starsea; stellar; taffeh; winter
+painted-lobster,shore,Painted Lobster,All Regions,All Day · Spring,0-24,Stellar · 220/242/286D,Intertidal Zone · Recipes,hexia; spring; starsea; stellar; taffeh
+red-spiny-lobster,shore,Red Spiny Lobster,Hexia,All Day · Winter/Spring,0-24,Stellar · 220/242/286D,Intertidal Zone · Recipes,hexia; spring; stellar; winter
+skeleton-panda-sea-squirt,shore,Skeleton Panda Sea Squirt,All Regions,All Day · Spring/Summer,0-24,Stellar · 220/242/286D,Intertidal Zone,hexia; spring; starsea; stellar; summer; taffeh
+spiny-blind-lobster,shore,Spiny Blind Lobster,All Regions,All Day · Year-Round,0-24,Stellar · 220/242/286D,Deep Sea Zone · Recipes,hexia; starsea; stellar; taffeh
+thorny-oyster,shore,Thorny Oyster,All Regions,All Day · Year-Round,0-24,Stellar · 220/242/286D,Intertidal Zone,hexia; starsea; stellar; taffeh
+rainbow-mantis-shrimp,shore,Rainbow Mantis Shrimp,Hexia Zone H83,All Day · Year-Round,0-24,Stellar · 217/239/282D,Intertidal Zone · Shrimp soup,starsea; stellar
+fire-urchin,shore,Fire Urchin,All Regions,06:00–18:00 · Year-Round,6-18,Stellar · 214/235/278D,Intertidal Zone · Bisque,hexia; starsea; stellar; taffeh; timed
+pronghorn-spiny-lobster,shore,Pronghorn Spiny Lobster,Hexia Zone H83,18:00–06:00 · Year-Round,18-6,Stellar · 213/234/277D,Intertidal Zone · Recipes,starsea; stellar; timed
+red-spotted-porcelain-crab,shore,Red Spotted Porcelain Crab,Hexia,All Day · Year-Round,0-24,Stellar · 203/223/264D,Coral Zone · Crab dishes,hexia; stellar
+zebra-mantis-shrimp,shore,Zebra Mantis Shrimp,Taffeh Zone T31,All Day · Year-Round,0-24,Stellar · 203/223/264D,Intertidal Zone · Shrimp soup,starsea; stellar
+round-bald-crab,shore,Round Bald Crab,Starsea,All Day · Year-Round,0-24,Stellar · 198/218/257D,Intertidal Zone · Crab dishes,starsea; stellar
+green-rock-lobster,shore,Green Rock Lobster,All Regions,All Day · Winter,0-24,Stellar · 197/217/256D,Intertidal Zone · Recipes,hexia; starsea; stellar; taffeh; winter
+ribbed-cockle,shore,Ribbed Cockle,Taffeh,18:00–06:00 · Spring/Summer,18-6,Stellar · 194/213/252D,Intertidal Zone,spring; stellar; summer; taffeh; timed
+sand-striker,shore,Sand Striker,All Regions,18:00–06:00 · Spring/Summer,18-6,Stellar · 191/210/248D,Intertidal Zone,hexia; spring; starsea; stellar; summer; taffeh; timed
+purple-reef-lobster,shore,Purple Reef Lobster,All Regions,All Day · Winter,0-24,Stellar · 173/190/225D,Coral Zone · Recipes,hexia; starsea; stellar; taffeh; winter
+peacock-mantis-shrimp,shore,Peacock Mantis Shrimp,Taffeh Zone T31,18:00–06:00 · Year-Round,18-6,Stellar · 171/188/222D,Intertidal Zone · Shrimp soup,starsea; stellar; timed
+hingebeak-shrimp,shore,Hingebeak Shrimp,Taffeh Zone T31,All Day · Year-Round,0-24,Rare · 70/77/91D,Coral Zone · Shrimp soup,rare; starsea
+sally-lightfoot-crab,shore,Sally Lightfoot Crab,Taffeh,All Day · Year-Round,0-24,Rare · 69/76/90D,Intertidal Zone · Crab dishes,rare; taffeh
+angel-red-shrimp,shore,Angel Red Shrimp,Taffeh Zone T31,All Day · Year-Round,0-24,Rare · 68/75/88D,Deep Sea Zone · Shrimp soup,rare; starsea
+crystal-crab,shore,Crystal Crab,Starsea,All Day · Year-Round,0-24,Rare · 68/75/88D,Coastal Reef Zone · Crab dishes,rare; starsea
+green-abalone,shore,Green Abalone,Starsea,All Day · Year-Round,0-24,Rare · 68/75/88D,Intertidal Zone,rare; starsea
+keeltail-mantis-shrimp,shore,Keeltail Mantis Shrimp,All Regions,18:00–06:00 · Winter · Snow,18-6,Rare · 65/72/84D,Intertidal Zone · Shrimp soup,hexia; rare; snow; starsea; taffeh; timed; winter
+royal-cloak-scallop,shore,Royal Cloak Scallop,Taffeh,All Day · Winter/Spring,0-24,Rare · 65/72/84D,Intertidal Zone,rare; spring; taffeh; winter
+heart-cockle,shore,Heart Cockle,All Regions,All Day · Year-Round,0-24,Rare · 64/70/83D,Intertidal Zone,hexia; rare; starsea; taffeh
+striped-hermit-crab,shore,Striped Hermit Crab,Hexia Zone H83,All Day · Year-Round,0-24,Rare · 61/67/79D,Intertidal Zone · Crab dishes,rare; starsea
+banded-coral-shrimp,shore,Banded Coral Shrimp,All Regions,All Day · Year-Round,0-24,Rare · 60/66/78D,Coral Zone · Shrimp soup,hexia; rare; starsea; taffeh
+blue-lobster,shore,Blue Lobster,All Regions,18:00–06:00 · Spring/Summer,18-6,Rare · 60/66/78D,Intertidal Zone · Recipes,hexia; rare; spring; starsea; summer; taffeh; timed
+brown-crab,shore,Brown Crab,All Regions,All Day · Winter,0-24,Rare · 60/66/78D,Intertidal Zone · Crab dishes,hexia; rare; starsea; taffeh; winter
+calico-box-crab,shore,Calico Box Crab,Starsea,All Day · Year-Round,0-24,Rare · 60/66/78D,Intertidal Zone · Crab dishes,rare; starsea
+electric-blue-hermit-crab,shore,Electric Blue Hermit Crab,Starsea,All Day · Year-Round,0-24,Rare · 60/66/78D,Intertidal Zone · Crab dishes,rare; starsea
+flat-rock-crab,shore,Flat Rock Crab,All Regions,06:00–18:00 · Year-Round,6-18,Rare · 60/66/78D,Intertidal Zone · Crab dishes,hexia; rare; starsea; taffeh; timed
+flatclawed-hermit-crab,shore,Flat‑Clawed Hermit Crab,Taffeh Zone T31,All Day · Year-Round,0-24,Rare · 60/66/78D,Intertidal Zone · Crab dishes,rare; starsea
+golden-mantis-shrimp,shore,Golden Mantis Shrimp,All Regions,06:00–18:00 · Spring/Summer,6-18,Rare · 60/66/78D,Intertidal Zone · Shrimp soup,hexia; rare; spring; starsea; summer; taffeh; timed
+green-sea-urchin,shore,Green Sea Urchin,All Regions,18:00–06:00 · Spring,18-6,Rare · 60/66/78D,Intertidal Zone · Bisque,hexia; rare; spring; starsea; taffeh; timed
+langoustine,shore,Langoustine,All Regions,All Day · Winter,0-24,Rare · 60/66/78D,Coastal Reef Zone,hexia; rare; starsea; taffeh; winter
+magnificent-anemone-shrimp,shore,Magnificent Anemone Shrimp,Taffeh,06:00–18:00 · Spring/Summer,6-18,Rare · 60/66/78D,Coral Zone · Shrimp soup,rare; spring; summer; taffeh; timed
+morning-sun-star,shore,Morning Sun Star,Hexia Zone H83,06:00–18:00 · Year-Round,6-18,Rare · 60/66/78D,Intertidal Zone,rare; starsea; timed
+pea-pebble-crab,shore,Pea Pebble Crab,Hexia,All Day · Spring/Summer,0-24,Rare · 60/66/78D,Intertidal Zone · Crab dishes,hexia; rare; spring; summer
+purple-scallop,shore,Purple Scallop,Taffeh Zone T31,All Day · Year-Round,0-24,Rare · 60/66/78D,Intertidal Zone,rare; starsea
+red-swimming-crab,shore,Red Swimming Crab,Starsea,All Day · Year-Round,0-24,Rare · 60/66/78D,Intertidal Zone · Crab dishes,rare; starsea
+regal-thorny-oyster,shore,Regal Thorny Oyster,Starsea,All Day · Year-Round,0-24,Rare · 60/66/78D,Intertidal Zone,rare; starsea
+spear-lobster,shore,Spear Lobster,All Regions,All Day · Winter,0-24,Rare · 60/66/78D,Intertidal Zone · Recipes,hexia; rare; starsea; taffeh; winter
+three-spot-swimming-crab,shore,Three-Spot Swimming Crab,All Regions,06:00–18:00 · Winter/Spring,6-18,Rare · 60/66/78D,Intertidal Zone · Crab dishes,hexia; rare; spring; starsea; taffeh; timed; winter
+true-lobster,shore,True Lobster,All Regions,All Day · Year-Round,0-24,Rare · 60/66/78D,Intertidal Zone · Recipes,hexia; rare; starsea; taffeh
+deep-sea-clawed-lobster,shore,Deep-Sea Clawed Lobster,Starsea,All Day · Year-Round,0-24,Rare · 59/65/77D,Deep Sea Zone · Recipes,rare; starsea
+skunk-cleaner-shrimp,shore,Skunk Cleaner Shrimp,All Regions,All Day · Spring/Summer,0-24,Rare · 59/65/77D,Coral Zone · Shrimp soup,hexia; rare; spring; starsea; summer; taffeh
+strawberry-crab,shore,Strawberry Crab,All Regions,18:00–06:00 · Winter,18-6,Rare · 59/65/77D,Coral Zone · Crab dishes,hexia; rare; starsea; taffeh; timed; winter
+milky-fiddler-crab,shore,Milky Fiddler Crab,Hexia,All Day · Winter/Spring,0-24,Rare · 58/64/75D,Intertidal Zone · Crab dishes,hexia; rare; spring; winter
+tuxedo-sea-urchin,shore,Tuxedo Sea Urchin,All Regions,18:00–06:00 · Year-Round,18-6,Rare · 58/64/75D,Intertidal Zone · Bisque,hexia; rare; starsea; taffeh; timed
+candy-striped-shrimp,shore,Candy-Striped Shrimp,Hexia Zone H83,All Day · Year-Round,0-24,Rare · 57/63/74D,Coral Zone · Shrimp soup,rare; starsea
+six-rayed-star,shore,Six-Rayed Star,Hexia Zone H83,All Day · Year-Round,0-24,Rare · 56/62/73D,Intertidal Zone,rare; starsea
+sea-cactus,shore,Sea Cactus,All Regions,All Day · Year-Round · Rain,0-24,Rare · 52/57/68D,Intertidal Zone,hexia; rain; rare; starsea; taffeh
+pink-spiny-lobster,shore,Pink Spiny Lobster,Taffeh,All Day · Year-Round,0-24,Rare · 51/56/66D,Deep Sea Zone · Recipes,rare; taffeh
+striped-bumblebee-shrimp,shore,Striped Bumblebee Shrimp,All Regions,06:00–18:00 · Spring/Summer,6-18,Rare · 51/56/66D,Coral Zone · Shrimp soup,hexia; rare; spring; starsea; summer; taffeh; timed
+scalloped-spiny-lobster,shore,Scalloped Spiny Lobster,All Regions,All Day · Year-Round,0-24,Common · 29/32/38D,Intertidal Zone · Recipes,common; hexia; starsea; taffeh
+flower-crab,shore,Flower Crab,Taffeh Zone T31,All Day · Year-Round,0-24,Common · 28/31/36D,Intertidal Zone · Crab dishes,common; starsea
+red-egg-crab,shore,Red Egg Crab,All Regions,All Day · Year-Round,0-24,Common · 26/29/34D,Intertidal Zone · Crab dishes,common; hexia; starsea; taffeh
+bubble-tip-anemone,shore,Bubble-Tip Anemone,All Regions,06:00–18:00 · Winter · Snow,6-18,Common · 25/28/32D,Intertidal Zone,common; hexia; snow; starsea; taffeh; timed; winter
+calling-fiddler-crab,shore,Calling Fiddler Crab,Starsea,All Day · Year-Round,0-24,Common · 25/28/32D,Intertidal Zone · Crab dishes,common; starsea
+hermit-crab,shore,Hermit Crab,All Regions,All Day · Year-Round,0-24,Common · 25/28/32D,Intertidal Zone · Crab dishes,common; hexia; starsea; taffeh
+mantis-shrimp,shore,Mantis Shrimp,All Regions,18:00–06:00 · Spring,18-6,Common · 25/28/32D,Intertidal Zone · Shrimp soup,common; hexia; spring; starsea; taffeh; timed
+pearl-oyster,shore,Pearl Oyster,All Regions,All Day · Year-Round,0-24,Common · 25/28/32D,Intertidal Zone,common; hexia; starsea; taffeh
+razor-clam,shore,Razor Clam,All Regions,All Day · Spring/Summer,0-24,Common · 25/28/32D,Intertidal Zone · Congee,common; hexia; spring; starsea; summer; taffeh
+sea-pineapple,shore,Sea Pineapple,All Regions,06:00–18:00 · Winter/Spring,6-18,Common · 25/28/32D,Intertidal Zone,common; hexia; spring; starsea; taffeh; timed; winter
+tuberculate-pebble-crab,shore,Tuberculate Pebble Crab,All Regions,All Day · Year-Round · Rain,0-24,Common · 25/28/32D,Intertidal Zone · Crab dishes,common; hexia; rain; starsea; taffeh
+whiteleg-shrimp,shore,Whiteleg Shrimp,Starsea,All Day · Year-Round,0-24,Common · 25/28/32D,Coastal Reef Zone · Shrimp soup,common; starsea
+disk-abalone,shore,Disk Abalone,Taffeh Zone T31,06:00–18:00 · Year-Round,6-18,Common · 24/26/31D,Intertidal Zone,common; starsea; timed
+sea-urchin,shore,Sea Urchin,All Regions,All Day · Year-Round,0-24,Common · 24/26/31D,Intertidal Zone · Bisque for Rebella,common; hexia; starsea; taffeh
+blue-crab,shore,Blue Crab,All Regions,18:00–06:00 · Winter,18-6,Common · 23/25/30D,Intertidal Zone · Crab dishes,common; hexia; starsea; taffeh; timed; winter
+cushion-star,shore,Cushion Star,Hexia Zone H83,All Day · Year-Round,0-24,Common · 23/25/30D,Intertidal Zone,common; starsea
+moon-crab,shore,Moon Crab,All Regions,All Day · Year-Round,0-24,Common · 22/24/29D,Intertidal Zone · Crab dishes,common; hexia; starsea; taffeh
+tiger-prawn,shore,Tiger Prawn,All Regions,All Day · Year-Round,0-24,Common · 22/24/29D,Coastal Reef Zone,common; hexia; starsea; taffeh
+stained-collector-urchin,shore,Stained Collector Urchin,Starsea,All Day · Year-Round,0-24,Common · 21/23/27D,Intertidal Zone · Bisque,common; starsea
+black-crab,shore,Black Crab,Hexia Zone H83,All Day · Year-Round,0-24,Common · 20/22/26D,Intertidal Zone · Crab dishes,common; starsea

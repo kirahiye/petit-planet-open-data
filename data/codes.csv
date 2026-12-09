@@ -1,12 +1,14 @@
-﻿code,server,rewards,expires_utc8,status
-PTPL1204,Global,Curio Sea Whistle x10,2027-01-03 10:00,active
-EB6BZW2FK4YV,Global,"Sea Whistle x1, Lucasprouts x60",2027-02-24 23:59,active
-CUPTPL1204,Global,"Quartz x1, Stone x10, Dough x100",2027-02-24 23:59,active
-PTPL1204COZY,Global,Lucasprouts x60,2027-02-24 23:59,active
-PTPL1204LIFESIM,Global,"Dough x100, Broken Wood x10, Stone x8",TBA,active
-PTPL1204CHIITAN,Global,"Dough x100, Quartz x2",TBA,active
-PTPL1204SMURFS,Global,"Dough x100, Flamewood x10",2027-02-24 23:59,active
-PTPL1204MUFFIN,Global,"Dough x100, Broken Wood x10",2027-02-24 23:59,active
-PTPL1204WINX,Global,"Dough x100, Raw Timber x10",2027-02-24 23:59,active
-PTPL1204MIRALA,Global,"Dough x100, Broken Wood x10",2027-02-24 23:59,active
-PTPL1204LOOPY,Global,"Dough x100, Iron Ore x2",2027-02-24 23:59,active
+﻿code,server,source_type,rewards,expires_utc8,status
+PTPL1204,Global,Official Special Program,Curio Sea Whistle ×10 (10 Limited New Curios pulls),"Jan 3, 2027 (10:00 UTC+8)",active
+EB6BZW2FK4YV,Global,Official Launch Gift,"Sea Whistle ×1, Lucasprouts ×60 (Seasonal Picks pull + currency)","Feb 24, 2027 (23:59 UTC+8)",active
+CUPTPL1204,Global,Official Countdown Event,"Quartz ×1, Stone ×10, Dough ×100 (Early crafting & currency pack)","Feb 24, 2027 (23:59 UTC+8)",active
+PTPL1204COZY,Global,Partner Creator Code,Lucasprouts ×60 (Some distributions report +Quartz ×3),"Feb 24, 2027 (23:59 UTC+8)",active
+PTPL1204CHIITAN,Global,Partner Creator Code,"Dough ×100, Quartz ×2",Launch Window,active
+PTPL1204SMURFS,Global,Partner Creator Code,"Dough ×100, Flamewood ×10","Feb 24, 2027 (23:59 UTC+8)",active
+PTPL1204MUFFIN,Global,Partner Creator Code,"Dough ×100, Broken Wood ×10","Feb 24, 2027 (23:59 UTC+8)",active
+PTPL1204LIFESIM,Global,Partner Creator Code,"Dough ×100, Broken Wood ×10, Stone ×8",Launch Window,active
+PTPL1204WINX,Global,Partner Creator Code,"Dough ×100, Raw Timber ×10","Feb 24, 2027 (23:59 UTC+8)",active
+PTPL1204MIRALA,Global,Partner Creator Code,"Dough ×100, Broken Wood ×10","Feb 24, 2027 (23:59 UTC+8)",active
+PTPL1204LOOPY,Global,Partner Creator Code,"Dough ×100, Iron Ore ×2","Feb 24, 2027 (23:59 UTC+8)",active
+PTPL1204GA,Global,Partner Creator Code,"Dough ×100, Broken Wood ×10, Stone ×8",Launch Window,active
+PTPL1204PLANET,Global,Partner Creator Code,"Dough ×100, Broken Seashell ×10",Launch Window,active

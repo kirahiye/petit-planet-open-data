@@ -1,86 +1,113 @@
 {
   "source": "Petit Planet DB",
-  "url": "https://petitplanetdb.wiki/",
-  "game": "Petit Planet (HoYoverse / v1.0.0 Global)",
-  "verified_at": "2026-12-06",
+  "url": "https://petitplanetdb.wiki/codes",
+  "game": "Petit Planet (HoYoverse / v1.0.0 Global + Season of Snowfall S1)",
+  "verified_at": "2026-12-09",
   "license": "CC-BY-4.0",
-  "count": 11,
+  "count": 13,
   "items": [
     {
       "code": "PTPL1204",
       "server": "Global",
-      "rewards": "Curio Sea Whistle x10",
-      "expires_utc8": "2027-01-03 10:00",
+      "source_type": "Official Special Program",
+      "rewards": "Curio Sea Whistle ×10 (10 Limited New Curios pulls)",
+      "expires_utc8": "Jan 3, 2027 (10:00 UTC+8)",
       "status": "active"
     },
     {
       "code": "EB6BZW2FK4YV",
       "server": "Global",
-      "rewards": "Sea Whistle x1, Lucasprouts x60",
-      "expires_utc8": "2027-02-24 23:59",
+      "source_type": "Official Launch Gift",
+      "rewards": "Sea Whistle ×1, Lucasprouts ×60 (Seasonal Picks pull + currency)",
+      "expires_utc8": "Feb 24, 2027 (23:59 UTC+8)",
       "status": "active"
     },
     {
       "code": "CUPTPL1204",
       "server": "Global",
-      "rewards": "Quartz x1, Stone x10, Dough x100",
-      "expires_utc8": "2027-02-24 23:59",
+      "source_type": "Official Countdown Event",
+      "rewards": "Quartz ×1, Stone ×10, Dough ×100 (Early crafting & currency pack)",
+      "expires_utc8": "Feb 24, 2027 (23:59 UTC+8)",
       "status": "active"
     },
     {
       "code": "PTPL1204COZY",
       "server": "Global",
-      "rewards": "Lucasprouts x60",
-      "expires_utc8": "2027-02-24 23:59",
-      "status": "active"
-    },
-    {
-      "code": "PTPL1204LIFESIM",
-      "server": "Global",
-      "rewards": "Dough x100, Broken Wood x10, Stone x8",
-      "expires_utc8": "TBA",
+      "source_type": "Partner Creator Code",
+      "rewards": "Lucasprouts ×60 (Some distributions report +Quartz ×3)",
+      "expires_utc8": "Feb 24, 2027 (23:59 UTC+8)",
       "status": "active"
     },
     {
       "code": "PTPL1204CHIITAN",
       "server": "Global",
-      "rewards": "Dough x100, Quartz x2",
-      "expires_utc8": "TBA",
+      "source_type": "Partner Creator Code",
+      "rewards": "Dough ×100, Quartz ×2",
+      "expires_utc8": "Launch Window",
       "status": "active"
     },
     {
       "code": "PTPL1204SMURFS",
       "server": "Global",
-      "rewards": "Dough x100, Flamewood x10",
-      "expires_utc8": "2027-02-24 23:59",
+      "source_type": "Partner Creator Code",
+      "rewards": "Dough ×100, Flamewood ×10",
+      "expires_utc8": "Feb 24, 2027 (23:59 UTC+8)",
       "status": "active"
     },
     {
       "code": "PTPL1204MUFFIN",
       "server": "Global",
-      "rewards": "Dough x100, Broken Wood x10",
-      "expires_utc8": "2027-02-24 23:59",
+      "source_type": "Partner Creator Code",
+      "rewards": "Dough ×100, Broken Wood ×10",
+      "expires_utc8": "Feb 24, 2027 (23:59 UTC+8)",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204LIFESIM",
+      "server": "Global",
+      "source_type": "Partner Creator Code",
+      "rewards": "Dough ×100, Broken Wood ×10, Stone ×8",
+      "expires_utc8": "Launch Window",
       "status": "active"
     },
     {
       "code": "PTPL1204WINX",
       "server": "Global",
-      "rewards": "Dough x100, Raw Timber x10",
-      "expires_utc8": "2027-02-24 23:59",
+      "source_type": "Partner Creator Code",
+      "rewards": "Dough ×100, Raw Timber ×10",
+      "expires_utc8": "Feb 24, 2027 (23:59 UTC+8)",
       "status": "active"
     },
     {
       "code": "PTPL1204MIRALA",
       "server": "Global",
-      "rewards": "Dough x100, Broken Wood x10",
-      "expires_utc8": "2027-02-24 23:59",
+      "source_type": "Partner Creator Code",
+      "rewards": "Dough ×100, Broken Wood ×10",
+      "expires_utc8": "Feb 24, 2027 (23:59 UTC+8)",
       "status": "active"
     },
     {
       "code": "PTPL1204LOOPY",
       "server": "Global",
-      "rewards": "Dough x100, Iron Ore x2",
-      "expires_utc8": "2027-02-24 23:59",
+      "source_type": "Partner Creator Code",
+      "rewards": "Dough ×100, Iron Ore ×2",
+      "expires_utc8": "Feb 24, 2027 (23:59 UTC+8)",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204GA",
+      "server": "Global",
+      "source_type": "Partner Creator Code",
+      "rewards": "Dough ×100, Broken Wood ×10, Stone ×8",
+      "expires_utc8": "Launch Window",
+      "status": "active"
+    },
+    {
+      "code": "PTPL1204PLANET",
+      "server": "Global",
+      "source_type": "Partner Creator Code",
+      "rewards": "Dough ×100, Broken Seashell ×10",
+      "expires_utc8": "Launch Window",
       "status": "active"
     }
   ]

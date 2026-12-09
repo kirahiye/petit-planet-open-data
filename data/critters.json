@@ -1,0 +1,5033 @@
+{
+  "source": "Petit Planet DB",
+  "url": "https://petitplanetdb.wiki/omni-gallery",
+  "game": "Petit Planet (HoYoverse / v1.0.0 Global + Season of Snowfall S1)",
+  "verified_at": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "count": 317,
+  "breakdown": {
+    "fish": 139,
+    "bugs": 96,
+    "shore_dwellers": 82,
+    "giftarium_unlock_threshold": 35
+  },
+  "items": [
+    {
+      "id": "bluefin-tuna",
+      "category": "fish",
+      "name": "Bluefin Tuna",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 220/242/286D",
+      "exhibit_and_notes": "Large shadow · Pelagic Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "taimen",
+      "category": "fish",
+      "name": "Taimen",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 220/242/286D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "stellar",
+        "summer"
+      ]
+    },
+    {
+      "id": "orangeback-fairy-wrasse",
+      "category": "fish",
+      "name": "Orangeback Fairy-Wrasse",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 206/227/268D",
+      "exhibit_and_notes": "Small shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "stellar",
+        "winter"
+      ]
+    },
+    {
+      "id": "blackspot-tuskfish",
+      "category": "fish",
+      "name": "Blackspot Tuskfish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 197/217/256D",
+      "exhibit_and_notes": "Large shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "kaluga",
+      "category": "fish",
+      "name": "Kaluga",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 197/217/256D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "stellar",
+        "winter"
+      ]
+    },
+    {
+      "id": "sheepshead-wrasse",
+      "category": "fish",
+      "name": "Sheepshead Wrasse",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 192/211/250D",
+      "exhibit_and_notes": "Large shadow · Large Saltwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "blackspotted-pike",
+      "category": "fish",
+      "name": "Blackspotted Pike",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 191/210/248D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "peppermint-angelfish",
+      "category": "fish",
+      "name": "Peppermint Angelfish",
+      "region_zone": "Hexia",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Stellar · 190/209/247D",
+      "exhibit_and_notes": "Small shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "stellar",
+        "summer",
+        "timed"
+      ]
+    },
+    {
+      "id": "round-ribbontail-ray",
+      "category": "fish",
+      "name": "Round Ribbontail Ray",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 190/209/247D",
+      "exhibit_and_notes": "Large shadow · Large Saltwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "moonfish",
+      "category": "fish",
+      "name": "Moonfish",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 189/208/246D",
+      "exhibit_and_notes": "Large shadow · Pelagic Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "ornate-angelfish",
+      "category": "fish",
+      "name": "Ornate Angelfish",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Stellar · 189/208/246D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "giant-bluefin-tuna",
+      "category": "fish",
+      "name": "Giant Bluefin Tuna",
+      "region_zone": "Starsea",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 185/204/240D",
+      "exhibit_and_notes": "Pelagic Zone",
+      "tags": [
+        "starsea",
+        "stellar",
+        "timed"
+      ]
+    },
+    {
+      "id": "spaghetti-eel",
+      "category": "fish",
+      "name": "Spaghetti Eel",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 185/204/240D",
+      "exhibit_and_notes": "Large shadow · Warmwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "seagrass-wrasse",
+      "category": "fish",
+      "name": "Seagrass Wrasse",
+      "region_zone": "Taffeh",
+      "spawn_window": "18:00–06:00 · Winter/Spring",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 184/202/239D",
+      "exhibit_and_notes": "Small shadow · Coral Zone",
+      "tags": [
+        "spring",
+        "stellar",
+        "taffeh",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "orange-blotched-pacu",
+      "category": "fish",
+      "name": "Orange-Blotched Pacu",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 183/201/238D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "ocean-sunfish",
+      "category": "fish",
+      "name": "Ocean Sunfish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter · Snow",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 182/200/237D",
+      "exhibit_and_notes": "Large shadow · Large Saltwater Zone",
+      "tags": [
+        "hexia",
+        "snow",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "fairy-basslet",
+      "category": "fish",
+      "name": "Fairy Basslet",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Coral Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "golden-rainbow-trout",
+      "category": "fish",
+      "name": "Golden Rainbow Trout",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Large shadow · Coldwater Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "obscure-snakehead",
+      "category": "fish",
+      "name": "Obscure Snakehead",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Large shadow · Warmwater Zone",
+      "tags": [
+        "spring",
+        "stellar",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "redmoon-snakehead",
+      "category": "fish",
+      "name": "Redmoon Snakehead",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Large shadow · Warmwater Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "whiptail-stingray",
+      "category": "fish",
+      "name": "Whiptail Stingray",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Large shadow · Large Saltwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "yellowfin-tuna",
+      "category": "fish",
+      "name": "Yellowfin Tuna",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Large shadow · Pelagic Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "longtail-butterfly-ray",
+      "category": "fish",
+      "name": "Longtail Butterfly Ray",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 177/195/230D",
+      "exhibit_and_notes": "Large shadow · Large Saltwater Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "whitespotted-pike",
+      "category": "fish",
+      "name": "Whitespotted Pike",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 174/191/226D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "giant-freshwater-stingray",
+      "category": "fish",
+      "name": "Giant Freshwater Stingray",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 173/190/225D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "ropefish",
+      "category": "fish",
+      "name": "Ropefish",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 173/190/225D",
+      "exhibit_and_notes": "Medium shadow · Warmwater Zone",
+      "tags": [
+        "starsea",
+        "stellar",
+        "timed"
+      ]
+    },
+    {
+      "id": "river-trout",
+      "category": "fish",
+      "name": "River Trout",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 170/187/221D",
+      "exhibit_and_notes": "Large shadow · Coldwater Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "starsea",
+        "stellar",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "rainbow-parrotfish",
+      "category": "fish",
+      "name": "Rainbow Parrotfish",
+      "region_zone": "Starsea",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Stellar · 168/185/218D",
+      "exhibit_and_notes": "Large shadow · Coral Zone",
+      "tags": [
+        "starsea",
+        "stellar",
+        "timed"
+      ]
+    },
+    {
+      "id": "giant-snakehead",
+      "category": "fish",
+      "name": "Giant Snakehead",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 167/184/217D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "peacock-flounder",
+      "category": "fish",
+      "name": "Peacock Flounder",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 166/183/216D",
+      "exhibit_and_notes": "Large shadow · Coastal Reef Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "black-saddled-coral-grouper",
+      "category": "fish",
+      "name": "Black-Saddled Coral Grouper",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 162/178/211D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "starsea",
+        "stellar",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "royal-tetra",
+      "category": "fish",
+      "name": "Royal Tetra",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 161/177/209D",
+      "exhibit_and_notes": "Warmwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "dwarf-snakehead",
+      "category": "fish",
+      "name": "Dwarf Snakehead",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 160/176/208D",
+      "exhibit_and_notes": "Large shadow · Warmwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "bluecheek-butterflyfish",
+      "category": "fish",
+      "name": "Bluecheek Butterflyfish",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 156/172/203D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "spring",
+        "stellar",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "arapaima",
+      "category": "fish",
+      "name": "Arapaima",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 153/168/199D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "spring",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "alligator-gar",
+      "category": "fish",
+      "name": "Alligator Gar",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 152/167/198D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "silver-arowana",
+      "category": "fish",
+      "name": "Silver Arowana",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 152/167/198D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "river-tonguesole",
+      "category": "fish",
+      "name": "River Tonguesole",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 146/161/190D",
+      "exhibit_and_notes": "Warmwater Zone",
+      "tags": [
+        "starsea",
+        "stellar",
+        "timed"
+      ]
+    },
+    {
+      "id": "blue-neon-cichlid",
+      "category": "fish",
+      "name": "Blue Neon Cichlid",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 141/155/183D",
+      "exhibit_and_notes": "Small shadow · Warmwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "sockeye-salmon",
+      "category": "fish",
+      "name": "Sockeye Salmon",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Stellar · 130/143/169D",
+      "exhibit_and_notes": "Large shadow · Coldwater Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "leopard-whipray",
+      "category": "fish",
+      "name": "Leopard Whipray",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 122/134/159D",
+      "exhibit_and_notes": "Large shadow · Large Saltwater Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "mint-tetra",
+      "category": "fish",
+      "name": "Mint Tetra",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 45/50/58D",
+      "exhibit_and_notes": "Small shadow · Warmwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "pink-square-anthias",
+      "category": "fish",
+      "name": "Pink Square Anthias",
+      "region_zone": "Hexia",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 45/50/58D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "timed"
+      ]
+    },
+    {
+      "id": "blue-tang",
+      "category": "fish",
+      "name": "Blue Tang",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 44/48/57D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "regal-tang",
+      "category": "fish",
+      "name": "Regal Tang",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 44/48/57D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "spiny-hatchetfish",
+      "category": "fish",
+      "name": "Spiny Hatchetfish",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Spring/Summer",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 44/48/57D",
+      "exhibit_and_notes": "Small shadow · Deep Sea Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "cod",
+      "category": "fish",
+      "name": "Cod",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter · Snow",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 43/47/56D",
+      "exhibit_and_notes": "Large shadow · Pelagic Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "snow",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "red-line-torpedo-barb",
+      "category": "fish",
+      "name": "Red-Line Torpedo Barb",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 43/47/56D",
+      "exhibit_and_notes": "Small shadow · Warmwater Zone",
+      "tags": [
+        "hexia",
+        "rare"
+      ]
+    },
+    {
+      "id": "zebrafish",
+      "category": "fish",
+      "name": "Zebrafish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 43/47/56D",
+      "exhibit_and_notes": "Small shadow · Warmwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "redfin-pickerel",
+      "category": "fish",
+      "name": "Redfin Pickerel",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 42/46/55D",
+      "exhibit_and_notes": "Medium shadow · Coldwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "peacock-sole",
+      "category": "fish",
+      "name": "Peacock Sole",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 41/45/53D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "phoenix-barb",
+      "category": "fish",
+      "name": "Phoenix Barb",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 41/45/53D",
+      "exhibit_and_notes": "Large shadow · Coolwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "argus-snakehead",
+      "category": "fish",
+      "name": "Argus Snakehead",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 40/44/52D",
+      "exhibit_and_notes": "Large shadow · Coolwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "barred-spinefoot",
+      "category": "fish",
+      "name": "Barred Spinefoot",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 40/44/52D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "oscar",
+      "category": "fish",
+      "name": "Oscar",
+      "region_zone": "Taffeh",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 40/44/52D",
+      "exhibit_and_notes": "Medium shadow · Warmwater Zone",
+      "tags": [
+        "rare",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "rainbow-shiner",
+      "category": "fish",
+      "name": "Rainbow Shiner",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 40/44/52D",
+      "exhibit_and_notes": "Small shadow · Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "red-breasted-wrasse",
+      "category": "fish",
+      "name": "Red-Breasted Wrasse",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 40/44/52D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "gold-leopard-dojo-loach",
+      "category": "fish",
+      "name": "Gold Leopard Dojo Loach",
+      "region_zone": "Hexia",
+      "spawn_window": "18:00–06:00 · Winter/Spring",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 39/43/51D",
+      "exhibit_and_notes": "Medium shadow · Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "golden-wonder-killifish",
+      "category": "fish",
+      "name": "Golden Wonder Killifish",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 39/43/51D",
+      "exhibit_and_notes": "Small shadow · Warmwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "orangeside-triggerfish",
+      "category": "fish",
+      "name": "Orangeside Triggerfish",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 39/43/51D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "shadow-bass",
+      "category": "fish",
+      "name": "Shadow Bass",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 39/43/51D",
+      "exhibit_and_notes": "Medium shadow · Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "bluespotted-ribbontail-ray",
+      "category": "fish",
+      "name": "Bluespotted Ribbontail Ray",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Large shadow · Coastal Reef Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "canary-wrasse",
+      "category": "fish",
+      "name": "Canary Wrasse",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Small shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "four-line-wrasse",
+      "category": "fish",
+      "name": "Four-Line Wrasse",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Small shadow · Coral Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "hummingbird-tetra",
+      "category": "fish",
+      "name": "Hummingbird Tetra",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Warmwater Zone",
+      "tags": [
+        "rare",
+        "starsea",
+        "timed"
+      ]
+    },
+    {
+      "id": "king-salmon",
+      "category": "fish",
+      "name": "King Salmon",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Large shadow · Coral Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "large-yellow-croaker",
+      "category": "fish",
+      "name": "Large Yellow Croaker",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Large shadow · Coastal Reef Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "leatherjacket-fish",
+      "category": "fish",
+      "name": "Leatherjacket Fish",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Large shadow · Coastal Reef Zone",
+      "tags": [
+        "rare",
+        "spring",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "pond-smelt",
+      "category": "fish",
+      "name": "Pond Smelt",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter · Snow",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Small shadow · Coldwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "snow",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "rainbow-trout",
+      "category": "fish",
+      "name": "Rainbow Trout",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Large shadow · Coldwater Zone · Cook Smoked Trout for Msafiri",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "red-striped-perch",
+      "category": "fish",
+      "name": "Red-Striped Perch",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "rice-fish",
+      "category": "fish",
+      "name": "Rice Fish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Small shadow · Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "whitetail-dascyllus",
+      "category": "fish",
+      "name": "Whitetail Dascyllus",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Small shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "yellow-boxfish",
+      "category": "fish",
+      "name": "Yellow Boxfish",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Year-Round · Rain",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Coral Zone",
+      "tags": [
+        "hexia",
+        "rain",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "blue-trim-parrotfish",
+      "category": "fish",
+      "name": "Blue Trim Parrotfish",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Large shadow · Coral Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "burton-s-mouthbrooder",
+      "category": "fish",
+      "name": "Burton's Mouthbrooder",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Medium shadow · Warmwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "cherry-salmon",
+      "category": "fish",
+      "name": "Cherry Salmon",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Large shadow · Coldwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "emperor-angelfish",
+      "category": "fish",
+      "name": "Emperor Angelfish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "golden-puffer",
+      "category": "fish",
+      "name": "Golden Puffer",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Small shadow · Warmwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "half-and-half-chromis",
+      "category": "fish",
+      "name": "Half-And-Half Chromis",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Small shadow · Coral Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "neon-tetra",
+      "category": "fish",
+      "name": "Neon Tetra",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Small shadow · Warmwater Zone",
+      "tags": [
+        "rare",
+        "spring",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "rose-danio",
+      "category": "fish",
+      "name": "Rose Danio",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Small shadow · Warmwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "summer"
+      ]
+    },
+    {
+      "id": "royal-angelfish",
+      "category": "fish",
+      "name": "Royal Angelfish",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "shiro-utsuri-koi",
+      "category": "fish",
+      "name": "Shiro Utsuri Koi",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Large shadow · Coolwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "speckled-peacock-bass",
+      "category": "fish",
+      "name": "Speckled Peacock Bass",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Large shadow · Large Freshwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "target-puffer",
+      "category": "fish",
+      "name": "Target Puffer",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Medium shadow · Warmwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "bluegill",
+      "category": "fish",
+      "name": "Bluegill",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Medium shadow · Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "clownfish",
+      "category": "fish",
+      "name": "Clownfish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Coral Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "leopard-flounder",
+      "category": "fish",
+      "name": "Leopard Flounder",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "light-s-bitterling",
+      "category": "fish",
+      "name": "Light's Bitterling",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "red-hind",
+      "category": "fish",
+      "name": "Red Hind",
+      "region_zone": "Taffeh",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Large shadow · Coral Zone",
+      "tags": [
+        "rare",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "red-stingray",
+      "category": "fish",
+      "name": "Red Stingray",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Large shadow · Coastal Reef Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "red-spotted-loach",
+      "category": "fish",
+      "name": "Red-Spotted Loach",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round · Rain",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rain",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "silver-pacu",
+      "category": "fish",
+      "name": "Silver Pacu",
+      "region_zone": "Taffeh",
+      "spawn_window": "06:00–18:00 · Winter/Spring",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Medium shadow · Warmwater Zone",
+      "tags": [
+        "rare",
+        "spring",
+        "taffeh",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "calico-koi",
+      "category": "fish",
+      "name": "Calico Koi",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 35/39/45D",
+      "exhibit_and_notes": "Large shadow · Coolwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "fire-eel",
+      "category": "fish",
+      "name": "Fire Eel",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Spring/Summer",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 35/39/45D",
+      "exhibit_and_notes": "Large shadow · Warmwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "lyretail-killifish",
+      "category": "fish",
+      "name": "Lyretail Killifish",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 35/39/45D",
+      "exhibit_and_notes": "Medium shadow · Coolwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "smallscale-toothfish",
+      "category": "fish",
+      "name": "Smallscale Toothfish",
+      "region_zone": "Taffeh",
+      "spawn_window": "06:00–18:00 · Winter/Spring",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 34/37/44D",
+      "exhibit_and_notes": "Large shadow · Deep Sea Zone",
+      "tags": [
+        "rare",
+        "spring",
+        "taffeh",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "snowflake-moray",
+      "category": "fish",
+      "name": "Snowflake Moray",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Winter",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 34/37/44D",
+      "exhibit_and_notes": "Large shadow · Coastal Reef Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "yellow-dappled-koi",
+      "category": "fish",
+      "name": "Yellow Dappled Koi",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round · Rain",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 34/37/44D",
+      "exhibit_and_notes": "Large shadow · Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rain",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "blackfin-pearlfish",
+      "category": "fish",
+      "name": "Blackfin Pearlfish",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 33/36/43D",
+      "exhibit_and_notes": "Small shadow · Warmwater Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "chum-salmon",
+      "category": "fish",
+      "name": "Chum Salmon",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter · Snow",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 33/36/43D",
+      "exhibit_and_notes": "Large shadow · Coldwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "snow",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "leopard-coral-grouper",
+      "category": "fish",
+      "name": "Leopard Coral Grouper",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 33/36/43D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "spined-loach",
+      "category": "fish",
+      "name": "Spined Loach",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 33/36/43D",
+      "exhibit_and_notes": "Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "tiger-puffer",
+      "category": "fish",
+      "name": "Tiger Puffer",
+      "region_zone": "Hexia",
+      "spawn_window": "18:00–06:00 · Winter/Spring",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 33/36/43D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "unicorn-sole",
+      "category": "fish",
+      "name": "Unicorn Sole",
+      "region_zone": "Starsea",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 33/36/43D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "rare",
+        "starsea",
+        "timed"
+      ]
+    },
+    {
+      "id": "blue-blanquillo",
+      "category": "fish",
+      "name": "Blue Blanquillo",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 31/34/40D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "white-cloud-minnow",
+      "category": "fish",
+      "name": "White Cloud Minnow",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 31/34/40D",
+      "exhibit_and_notes": "Small shadow · Coolwater Zone",
+      "tags": [
+        "hexia",
+        "rare"
+      ]
+    },
+    {
+      "id": "golden-pinecone-fish",
+      "category": "fish",
+      "name": "Golden Pinecone Fish",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 30/33/39D",
+      "exhibit_and_notes": "Small shadow · Deep Sea Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "summer"
+      ]
+    },
+    {
+      "id": "brown-marbled-grouper",
+      "category": "fish",
+      "name": "Brown-Marbled Grouper",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 20/22/26D",
+      "exhibit_and_notes": "Large shadow · Coastal Reef Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "red-garra",
+      "category": "fish",
+      "name": "Red Garra",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 20/22/26D",
+      "exhibit_and_notes": "Small shadow · Coolwater Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "goldfish",
+      "category": "fish",
+      "name": "Goldfish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 17/19/22D",
+      "exhibit_and_notes": "Medium shadow · Coolwater Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "gray-angelfish",
+      "category": "fish",
+      "name": "Gray Angelfish",
+      "region_zone": "Starsea",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Common · 17/19/22D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "common",
+        "starsea",
+        "timed"
+      ]
+    },
+    {
+      "id": "anchovy",
+      "category": "fish",
+      "name": "Anchovy",
+      "region_zone": "Taffeh",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Small shadow · Pelagic Zone",
+      "tags": [
+        "common",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "black-carp",
+      "category": "fish",
+      "name": "Black Carp",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Large shadow · Coolwater Zone",
+      "tags": [
+        "common",
+        "hexia"
+      ]
+    },
+    {
+      "id": "bluelined-angelfish",
+      "category": "fish",
+      "name": "Bluelined Angelfish",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "common",
+        "hexia"
+      ]
+    },
+    {
+      "id": "eel-loach",
+      "category": "fish",
+      "name": "Eel Loach",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Warmwater Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "electric-yellow-cichlid",
+      "category": "fish",
+      "name": "Electric Yellow Cichlid",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Warmwater Zone",
+      "tags": [
+        "common",
+        "starsea",
+        "timed"
+      ]
+    },
+    {
+      "id": "golden-threadfin-bream",
+      "category": "fish",
+      "name": "Golden Threadfin Bream",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "hooksnout-carp",
+      "category": "fish",
+      "name": "Hooksnout Carp",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Coolwater Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "milkfish",
+      "category": "fish",
+      "name": "Milkfish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "noodlefish",
+      "category": "fish",
+      "name": "Noodlefish",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Small shadow · Coolwater Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "obscure-pufferfish",
+      "category": "fish",
+      "name": "Obscure Pufferfish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Medium shadow · Coolwater Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "pinktail-triggerfish",
+      "category": "fish",
+      "name": "Pinktail Triggerfish",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Medium shadow · Coral Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "piranha",
+      "category": "fish",
+      "name": "Piranha",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Medium shadow · Warmwater Zone",
+      "tags": [
+        "common",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "red-tilapia",
+      "category": "fish",
+      "name": "Red Tilapia",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Medium shadow · Warmwater Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "sharpbelly",
+      "category": "fish",
+      "name": "Sharpbelly",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Coolwater Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "silver-pomfret",
+      "category": "fish",
+      "name": "Silver Pomfret",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "small-yellow-croaker",
+      "category": "fish",
+      "name": "Small Yellow Croaker",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "sweetfish",
+      "category": "fish",
+      "name": "Sweetfish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Coolwater Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "yellowback-demoiselle",
+      "category": "fish",
+      "name": "Yellowback Demoiselle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Small shadow · Coral Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "mosquitofish",
+      "category": "fish",
+      "name": "Mosquitofish",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 15/17/19D",
+      "exhibit_and_notes": "Small shadow · Coolwater Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "sardine",
+      "category": "fish",
+      "name": "Sardine",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 15/17/19D",
+      "exhibit_and_notes": "Small shadow · Pelagic Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "yellowfin-seabream",
+      "category": "fish",
+      "name": "Yellowfin Seabream",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 15/17/19D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "bay-salmon",
+      "category": "fish",
+      "name": "Bay Salmon",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 14/15/18D",
+      "exhibit_and_notes": "Large shadow · Coastal Reef Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "black-tilapia",
+      "category": "fish",
+      "name": "Black Tilapia",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 14/15/18D",
+      "exhibit_and_notes": "Medium shadow · Warmwater Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "grass-carp",
+      "category": "fish",
+      "name": "Grass Carp",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 14/15/18D",
+      "exhibit_and_notes": "Large shadow · Coolwater Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "largetooth-flounder",
+      "category": "fish",
+      "name": "Largetooth Flounder",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 14/15/18D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "turbot",
+      "category": "fish",
+      "name": "Turbot",
+      "region_zone": "Starsea",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Common · 14/15/18D",
+      "exhibit_and_notes": "Medium shadow · Coastal Reef Zone",
+      "tags": [
+        "common",
+        "starsea",
+        "timed"
+      ]
+    },
+    {
+      "id": "stinky-giant-mountain-ant",
+      "category": "bug",
+      "name": "Stinky Giant Mountain Ant",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 199/219/259D",
+      "exhibit_and_notes": "Isopod Cave Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "orchid-mantis",
+      "category": "bug",
+      "name": "Orchid Mantis",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 194/213/252D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "stellar",
+        "summer"
+      ]
+    },
+    {
+      "id": "rosalia-longhorn-beetle",
+      "category": "bug",
+      "name": "Rosalia Longhorn Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter · Snow",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 194/213/252D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "snow",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "helena-morpho",
+      "category": "bug",
+      "name": "Helena Morpho",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 185/204/240D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "spring",
+        "stellar",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "guava-skipper",
+      "category": "bug",
+      "name": "Guava Skipper",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 184/202/239D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "leopard-gecko",
+      "category": "bug",
+      "name": "Leopard Gecko",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 182/200/237D",
+      "exhibit_and_notes": "Firefly Cave Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "aurora-swallowtail",
+      "category": "bug",
+      "name": "Aurora Swallowtail",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "hexia",
+        "stellar"
+      ]
+    },
+    {
+      "id": "blizzard-leopard-gecko",
+      "category": "bug",
+      "name": "Blizzard Leopard Gecko",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Firefly Cave Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "empress-butterfly",
+      "category": "bug",
+      "name": "Empress Butterfly",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Garden Zone · Frostia gift",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "great-purple-hairstreak",
+      "category": "bug",
+      "name": "Great Purple Hairstreak",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "metallic-comb-clawed-beetle",
+      "category": "bug",
+      "name": "Metallic Comb-Clawed beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 180/198/234D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "forest-caterpillar-hunter",
+      "category": "bug",
+      "name": "Forest Caterpillar Hunter",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 178/196/231D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "savagei-stag-beetle",
+      "category": "bug",
+      "name": "Savagei Stag Beetle",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 169/186/220D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "stellar",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "owl-butterfly",
+      "category": "bug",
+      "name": "Owl Butterfly",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 164/180/213D",
+      "exhibit_and_notes": "Garden Zone · Frostia gift",
+      "tags": [
+        "starsea",
+        "stellar",
+        "timed"
+      ]
+    },
+    {
+      "id": "hummingbird-hawkmoth",
+      "category": "bug",
+      "name": "Hummingbird Hawkmoth",
+      "region_zone": "Hexia",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Stellar · 159/175/207D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "hexia",
+        "stellar",
+        "timed"
+      ]
+    },
+    {
+      "id": "candy-red-pill-millipede",
+      "category": "bug",
+      "name": "Candy Red Pill Millipede",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 157/173/204D",
+      "exhibit_and_notes": "Isopod Cave Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "moon-moth",
+      "category": "bug",
+      "name": "Moon Moth",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Spring/Summer",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 153/168/199D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "starsea",
+        "stellar",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "veil-hook-moth",
+      "category": "bug",
+      "name": "Veil Hook Moth",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 146/161/190D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "jade-baron",
+      "category": "bug",
+      "name": "Jade Baron",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Stellar · 133/146/173D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "starsea",
+        "stellar",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "constable-butterfly",
+      "category": "bug",
+      "name": "Constable Butterfly",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 122/134/159D",
+      "exhibit_and_notes": "Garden Zone · Frostia gift",
+      "tags": [
+        "hexia",
+        "spring",
+        "starsea",
+        "stellar",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "coffee-clearwing-moth",
+      "category": "bug",
+      "name": "Coffee Clearwing Moth",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 45/50/58D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "red-false-acraea",
+      "category": "bug",
+      "name": "Red False Acraea",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 45/50/58D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "goliath-beetle",
+      "category": "bug",
+      "name": "Goliath Beetle",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 44/48/57D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "butterfly-dragonfly",
+      "category": "bug",
+      "name": "Butterfly Dragonfly",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 42/46/55D",
+      "exhibit_and_notes": "Waterside Zone · Frostia gift",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "winter"
+      ]
+    },
+    {
+      "id": "green-flat-horned-leaf-beetle",
+      "category": "bug",
+      "name": "Green Flat-Horned Leaf Beetle",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 42/46/55D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "snowy-window-firefly",
+      "category": "bug",
+      "name": "Snowy Window Firefly",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter · Snow",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 42/46/55D",
+      "exhibit_and_notes": "Firefly Cave Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "snow",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "common-flangetail",
+      "category": "bug",
+      "name": "Common Flangetail",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round · Rain",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 41/45/53D",
+      "exhibit_and_notes": "Waterside Zone",
+      "tags": [
+        "rain",
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "yeti-isopod",
+      "category": "bug",
+      "name": "Yeti Isopod",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter · Snow",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 41/45/53D",
+      "exhibit_and_notes": "Isopod Cave Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "snow",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "milu-stag-beetle",
+      "category": "bug",
+      "name": "Milu Stag Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 40/44/52D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "banded-skimmer",
+      "category": "bug",
+      "name": "Banded Skimmer",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Spring/Summer · Rain",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 39/43/51D",
+      "exhibit_and_notes": "Waterside Zone",
+      "tags": [
+        "hexia",
+        "rain",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "bumblebee",
+      "category": "bug",
+      "name": "Bumblebee",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "giant-flower-beetle",
+      "category": "bug",
+      "name": "Giant Flower Beetle",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "metallic-wood-boring-beetle",
+      "category": "bug",
+      "name": "Metallic Wood-Boring Beetle",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "spotless-ladybug",
+      "category": "bug",
+      "name": "Spotless Ladybug",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "yellow-headed-yellowjacket",
+      "category": "bug",
+      "name": "Yellow-Headed Yellowjacket",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 38/42/49D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "azure-metallic-hedge-blue",
+      "category": "bug",
+      "name": "Azure Metallic Hedge Blue",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "blue-riverdamselfly",
+      "category": "bug",
+      "name": "Blue Riverdamselfly",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round · Rain",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Waterside Zone",
+      "tags": [
+        "hexia",
+        "rain",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "blushing-snail",
+      "category": "bug",
+      "name": "Blushing Snail",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "bombardier-beetle",
+      "category": "bug",
+      "name": "Bombardier Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "common-mapwing",
+      "category": "bug",
+      "name": "Common Mapwing",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "common-red-stag-beetle",
+      "category": "bug",
+      "name": "Common Red Stag Beetle",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "ghostly-silkmoth",
+      "category": "bug",
+      "name": "Ghostly Silkmoth",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "rare",
+        "starsea",
+        "timed"
+      ]
+    },
+    {
+      "id": "gold-spotted-flower-chafer",
+      "category": "bug",
+      "name": "Gold-Spotted Flower Chafer",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "green-tortoise-beetle",
+      "category": "bug",
+      "name": "Green Tortoise Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "jupiter-isopod",
+      "category": "bug",
+      "name": "Jupiter Isopod",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Isopod Cave Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "odorous-house-ant",
+      "category": "bug",
+      "name": "Odorous House Ant",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Isopod Cave Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "satin-moth",
+      "category": "bug",
+      "name": "Satin Moth",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "spider-wasp",
+      "category": "bug",
+      "name": "Spider Wasp",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 37/41/48D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "blue-dasher",
+      "category": "bug",
+      "name": "Blue Dasher",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Waterside Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "green-banded-urania",
+      "category": "bug",
+      "name": "Green-Banded Urania",
+      "region_zone": "Taffeh",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "rare",
+        "spring",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "honey-bee",
+      "category": "bug",
+      "name": "Honey Bee",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "kabuto-beetle",
+      "category": "bug",
+      "name": "Kabuto Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Forest Zone · Loved: Isaki",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "rimmed-window-firefly",
+      "category": "bug",
+      "name": "Rimmed Window Firefly",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Spring/Summer",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 36/40/47D",
+      "exhibit_and_notes": "Firefly Cave Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "common-bluebottle",
+      "category": "bug",
+      "name": "Common Bluebottle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 35/39/45D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "corrugated-leaf-beetle",
+      "category": "bug",
+      "name": "Corrugated Leaf Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 35/39/45D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "golden-emperor-moth",
+      "category": "bug",
+      "name": "Golden Emperor Moth",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 35/39/45D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "jewel-beetle",
+      "category": "bug",
+      "name": "Jewel Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 35/39/45D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "squeaking-silkmoth",
+      "category": "bug",
+      "name": "Squeaking Silkmoth",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 35/39/45D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "winter"
+      ]
+    },
+    {
+      "id": "oleander-hawk-moth",
+      "category": "bug",
+      "name": "Oleander Hawk Moth",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Spring/Summer",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 34/37/44D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "clown-isopod",
+      "category": "bug",
+      "name": "Clown Isopod",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 33/36/43D",
+      "exhibit_and_notes": "Isopod Cave Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "crimson-marsh-glider",
+      "category": "bug",
+      "name": "Crimson Marsh Glider",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 33/36/43D",
+      "exhibit_and_notes": "Waterside Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "elephant-hawk-moth",
+      "category": "bug",
+      "name": "Elephant Hawk Moth",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 33/36/43D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "five-bar-swordtail",
+      "category": "bug",
+      "name": "Five-Bar Swordtail",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 33/36/43D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "army-ant",
+      "category": "bug",
+      "name": "Army Ant",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 32/35/42D",
+      "exhibit_and_notes": "Isopod Cave Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "sunset-moth",
+      "category": "bug",
+      "name": "Sunset Moth",
+      "region_zone": "Taffeh",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 32/35/42D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "rare",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "white-scarab-beetle",
+      "category": "bug",
+      "name": "White Scarab Beetle",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 20/22/26D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "common",
+        "starsea",
+        "summer"
+      ]
+    },
+    {
+      "id": "black-chafer-beetle",
+      "category": "bug",
+      "name": "Black Chafer Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 18/20/23D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "mantis",
+      "category": "bug",
+      "name": "Mantis",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 18/20/23D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "common",
+        "hexia"
+      ]
+    },
+    {
+      "id": "sixbar-swordtail",
+      "category": "bug",
+      "name": "Sixbar Swordtail",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 18/20/23D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "cape-honey-bee",
+      "category": "bug",
+      "name": "Cape Honey Bee",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 17/19/22D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "small-tortoiseshell",
+      "category": "bug",
+      "name": "Small Tortoiseshell",
+      "region_zone": "Hexia",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Common · 17/19/22D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "summer",
+        "timed"
+      ]
+    },
+    {
+      "id": "common-tiger",
+      "category": "bug",
+      "name": "Common Tiger",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "common-yellow-swallowtail",
+      "category": "bug",
+      "name": "Common Yellow Swallowtail",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "crimson-tip",
+      "category": "bug",
+      "name": "Crimson Tip",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "dark-bee",
+      "category": "bug",
+      "name": "Dark Bee",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "dark-stag-beetle",
+      "category": "bug",
+      "name": "Dark Stag Beetle",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "common",
+        "hexia"
+      ]
+    },
+    {
+      "id": "dung-beetle",
+      "category": "bug",
+      "name": "Dung Beetle",
+      "region_zone": "Taffeh",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Desert Zone",
+      "tags": [
+        "common",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "firefly",
+      "category": "bug",
+      "name": "Firefly",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Firefly Cave Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "giant-helicopter-damselfly",
+      "category": "bug",
+      "name": "Giant Helicopter Damselfly",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round · Rain",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Waterside Zone",
+      "tags": [
+        "common",
+        "rain",
+        "starsea"
+      ]
+    },
+    {
+      "id": "honeypot-ant",
+      "category": "bug",
+      "name": "Honeypot Ant",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Isopod Cave Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "morgan-s-sphinx-moth",
+      "category": "bug",
+      "name": "Morgan's Sphinx Moth",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "common",
+        "spring",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "red-necked-longhorn-beetle",
+      "category": "bug",
+      "name": "Red-Necked Longhorn Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round · Rain",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "rain",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "scarlet-skimmer",
+      "category": "bug",
+      "name": "Scarlet Skimmer",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Waterside Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "six-spot-ground-beetle",
+      "category": "bug",
+      "name": "Six-Spot Ground Beetle",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Desert Zone",
+      "tags": [
+        "common",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "unicolored-scarab-beetle",
+      "category": "bug",
+      "name": "Unicolored Scarab Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "wandering-glider",
+      "category": "bug",
+      "name": "Wandering Glider",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 16/18/21D",
+      "exhibit_and_notes": "Waterside Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "ground-beetle",
+      "category": "bug",
+      "name": "Ground Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 15/17/19D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "harvester-ant",
+      "category": "bug",
+      "name": "Harvester Ant",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 14/15/18D",
+      "exhibit_and_notes": "Isopod Cave Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "silk-moth",
+      "category": "bug",
+      "name": "Silk Moth",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Common · 14/15/18D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "giant-hornet",
+      "category": "bug",
+      "name": "Giant Hornet",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 13/14/17D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "giant-land-snail",
+      "category": "bug",
+      "name": "Giant Land Snail",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 13/14/17D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "redbase-jezebel",
+      "category": "bug",
+      "name": "Redbase Jezebel",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 13/14/17D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "indigo-beetle",
+      "category": "bug",
+      "name": "Indigo Beetle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 12/13/16D",
+      "exhibit_and_notes": "Forest Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "pale-grass-blue",
+      "category": "bug",
+      "name": "Pale Grass Blue",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 12/13/16D",
+      "exhibit_and_notes": "Garden Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "white-lipped-snail",
+      "category": "bug",
+      "name": "White-Lipped Snail",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round · Rain",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 12/13/16D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "rain",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "woolly-aphid",
+      "category": "bug",
+      "name": "Woolly Aphid",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter · Snow",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 12/13/16D",
+      "exhibit_and_notes": "Grassland Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "snow",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "ornate-rock-lobster",
+      "category": "shore",
+      "name": "Ornate Rock Lobster",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 277/305/360D",
+      "exhibit_and_notes": "Intertidal Zone · Recipes",
+      "tags": [
+        "hexia",
+        "stellar"
+      ]
+    },
+    {
+      "id": "neptune-lobster",
+      "category": "shore",
+      "name": "Neptune Lobster",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 263/289/342D",
+      "exhibit_and_notes": "Deep Sea Zone · Recipes",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "deep-sea-coral-crab",
+      "category": "shore",
+      "name": "Deep-Sea Coral Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 250/275/325D",
+      "exhibit_and_notes": "Deep Sea Zone · Crab dishes",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "argus-spiny-lobster",
+      "category": "shore",
+      "name": "Argus Spiny Lobster",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 228/251/296D",
+      "exhibit_and_notes": "Intertidal Zone · Recipes",
+      "tags": [
+        "spring",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "multicolored-spiny-oyster",
+      "category": "shore",
+      "name": "Multicolored Spiny Oyster",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 225/248/292D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "stellar",
+        "summer"
+      ]
+    },
+    {
+      "id": "fiddler-crab",
+      "category": "shore",
+      "name": "Fiddler Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Year-Round · Rain",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Stellar · 224/246/291D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "hexia",
+        "rain",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "giant-isopod",
+      "category": "shore",
+      "name": "Giant Isopod",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 222/244/289D",
+      "exhibit_and_notes": "Deep Sea Zone",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "melo-melo",
+      "category": "shore",
+      "name": "Melo Melo",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 220/242/286D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "painted-lobster",
+      "category": "shore",
+      "name": "Painted Lobster",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 220/242/286D",
+      "exhibit_and_notes": "Intertidal Zone · Recipes",
+      "tags": [
+        "hexia",
+        "spring",
+        "starsea",
+        "stellar",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "red-spiny-lobster",
+      "category": "shore",
+      "name": "Red Spiny Lobster",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 220/242/286D",
+      "exhibit_and_notes": "Intertidal Zone · Recipes",
+      "tags": [
+        "hexia",
+        "spring",
+        "stellar",
+        "winter"
+      ]
+    },
+    {
+      "id": "skeleton-panda-sea-squirt",
+      "category": "shore",
+      "name": "Skeleton Panda Sea Squirt",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 220/242/286D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "starsea",
+        "stellar",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "spiny-blind-lobster",
+      "category": "shore",
+      "name": "Spiny Blind Lobster",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 220/242/286D",
+      "exhibit_and_notes": "Deep Sea Zone · Recipes",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "thorny-oyster",
+      "category": "shore",
+      "name": "Thorny Oyster",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 220/242/286D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "rainbow-mantis-shrimp",
+      "category": "shore",
+      "name": "Rainbow Mantis Shrimp",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 217/239/282D",
+      "exhibit_and_notes": "Intertidal Zone · Shrimp soup",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "fire-urchin",
+      "category": "shore",
+      "name": "Fire Urchin",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Stellar · 214/235/278D",
+      "exhibit_and_notes": "Intertidal Zone · Bisque",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "pronghorn-spiny-lobster",
+      "category": "shore",
+      "name": "Pronghorn Spiny Lobster",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 213/234/277D",
+      "exhibit_and_notes": "Intertidal Zone · Recipes",
+      "tags": [
+        "starsea",
+        "stellar",
+        "timed"
+      ]
+    },
+    {
+      "id": "red-spotted-porcelain-crab",
+      "category": "shore",
+      "name": "Red Spotted Porcelain Crab",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 203/223/264D",
+      "exhibit_and_notes": "Coral Zone · Crab dishes",
+      "tags": [
+        "hexia",
+        "stellar"
+      ]
+    },
+    {
+      "id": "zebra-mantis-shrimp",
+      "category": "shore",
+      "name": "Zebra Mantis Shrimp",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 203/223/264D",
+      "exhibit_and_notes": "Intertidal Zone · Shrimp soup",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "round-bald-crab",
+      "category": "shore",
+      "name": "Round Bald Crab",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 198/218/257D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "starsea",
+        "stellar"
+      ]
+    },
+    {
+      "id": "green-rock-lobster",
+      "category": "shore",
+      "name": "Green Rock Lobster",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 197/217/256D",
+      "exhibit_and_notes": "Intertidal Zone · Recipes",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "ribbed-cockle",
+      "category": "shore",
+      "name": "Ribbed Cockle",
+      "region_zone": "Taffeh",
+      "spawn_window": "18:00–06:00 · Spring/Summer",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 194/213/252D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "spring",
+        "stellar",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "sand-striker",
+      "category": "shore",
+      "name": "Sand Striker",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Spring/Summer",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 191/210/248D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "hexia",
+        "spring",
+        "starsea",
+        "stellar",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "purple-reef-lobster",
+      "category": "shore",
+      "name": "Purple Reef Lobster",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Stellar · 173/190/225D",
+      "exhibit_and_notes": "Coral Zone · Recipes",
+      "tags": [
+        "hexia",
+        "starsea",
+        "stellar",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "peacock-mantis-shrimp",
+      "category": "shore",
+      "name": "Peacock Mantis Shrimp",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Stellar · 171/188/222D",
+      "exhibit_and_notes": "Intertidal Zone · Shrimp soup",
+      "tags": [
+        "starsea",
+        "stellar",
+        "timed"
+      ]
+    },
+    {
+      "id": "hingebeak-shrimp",
+      "category": "shore",
+      "name": "Hingebeak Shrimp",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 70/77/91D",
+      "exhibit_and_notes": "Coral Zone · Shrimp soup",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "sally-lightfoot-crab",
+      "category": "shore",
+      "name": "Sally Lightfoot Crab",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 69/76/90D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "rare",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "angel-red-shrimp",
+      "category": "shore",
+      "name": "Angel Red Shrimp",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 68/75/88D",
+      "exhibit_and_notes": "Deep Sea Zone · Shrimp soup",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "crystal-crab",
+      "category": "shore",
+      "name": "Crystal Crab",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 68/75/88D",
+      "exhibit_and_notes": "Coastal Reef Zone · Crab dishes",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "green-abalone",
+      "category": "shore",
+      "name": "Green Abalone",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 68/75/88D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "keeltail-mantis-shrimp",
+      "category": "shore",
+      "name": "Keeltail Mantis Shrimp",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Winter · Snow",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 65/72/84D",
+      "exhibit_and_notes": "Intertidal Zone · Shrimp soup",
+      "tags": [
+        "hexia",
+        "rare",
+        "snow",
+        "starsea",
+        "taffeh",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "royal-cloak-scallop",
+      "category": "shore",
+      "name": "Royal Cloak Scallop",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 65/72/84D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "rare",
+        "spring",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "heart-cockle",
+      "category": "shore",
+      "name": "Heart Cockle",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 64/70/83D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "striped-hermit-crab",
+      "category": "shore",
+      "name": "Striped Hermit Crab",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 61/67/79D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "banded-coral-shrimp",
+      "category": "shore",
+      "name": "Banded Coral Shrimp",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Coral Zone · Shrimp soup",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "blue-lobster",
+      "category": "shore",
+      "name": "Blue Lobster",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Spring/Summer",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Recipes",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "brown-crab",
+      "category": "shore",
+      "name": "Brown Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "calico-box-crab",
+      "category": "shore",
+      "name": "Calico Box Crab",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "electric-blue-hermit-crab",
+      "category": "shore",
+      "name": "Electric Blue Hermit Crab",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "flat-rock-crab",
+      "category": "shore",
+      "name": "Flat Rock Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "flatclawed-hermit-crab",
+      "category": "shore",
+      "name": "Flat‑Clawed Hermit Crab",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "golden-mantis-shrimp",
+      "category": "shore",
+      "name": "Golden Mantis Shrimp",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Shrimp soup",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "green-sea-urchin",
+      "category": "shore",
+      "name": "Green Sea Urchin",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Spring",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Bisque",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "langoustine",
+      "category": "shore",
+      "name": "Langoustine",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Coastal Reef Zone",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "magnificent-anemone-shrimp",
+      "category": "shore",
+      "name": "Magnificent Anemone Shrimp",
+      "region_zone": "Taffeh",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Coral Zone · Shrimp soup",
+      "tags": [
+        "rare",
+        "spring",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "morning-sun-star",
+      "category": "shore",
+      "name": "Morning Sun Star",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "rare",
+        "starsea",
+        "timed"
+      ]
+    },
+    {
+      "id": "pea-pebble-crab",
+      "category": "shore",
+      "name": "Pea Pebble Crab",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "summer"
+      ]
+    },
+    {
+      "id": "purple-scallop",
+      "category": "shore",
+      "name": "Purple Scallop",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "red-swimming-crab",
+      "category": "shore",
+      "name": "Red Swimming Crab",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "regal-thorny-oyster",
+      "category": "shore",
+      "name": "Regal Thorny Oyster",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "spear-lobster",
+      "category": "shore",
+      "name": "Spear Lobster",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Winter",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Recipes",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "winter"
+      ]
+    },
+    {
+      "id": "three-spot-swimming-crab",
+      "category": "shore",
+      "name": "Three-Spot Swimming Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Winter/Spring",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "taffeh",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "true-lobster",
+      "category": "shore",
+      "name": "True Lobster",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 60/66/78D",
+      "exhibit_and_notes": "Intertidal Zone · Recipes",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "deep-sea-clawed-lobster",
+      "category": "shore",
+      "name": "Deep-Sea Clawed Lobster",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 59/65/77D",
+      "exhibit_and_notes": "Deep Sea Zone · Recipes",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "skunk-cleaner-shrimp",
+      "category": "shore",
+      "name": "Skunk Cleaner Shrimp",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 59/65/77D",
+      "exhibit_and_notes": "Coral Zone · Shrimp soup",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "strawberry-crab",
+      "category": "shore",
+      "name": "Strawberry Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Winter",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 59/65/77D",
+      "exhibit_and_notes": "Coral Zone · Crab dishes",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "milky-fiddler-crab",
+      "category": "shore",
+      "name": "Milky Fiddler Crab",
+      "region_zone": "Hexia",
+      "spawn_window": "All Day · Winter/Spring",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 58/64/75D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "winter"
+      ]
+    },
+    {
+      "id": "tuxedo-sea-urchin",
+      "category": "shore",
+      "name": "Tuxedo Sea Urchin",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Year-Round",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Rare · 58/64/75D",
+      "exhibit_and_notes": "Intertidal Zone · Bisque",
+      "tags": [
+        "hexia",
+        "rare",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "candy-striped-shrimp",
+      "category": "shore",
+      "name": "Candy-Striped Shrimp",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 57/63/74D",
+      "exhibit_and_notes": "Coral Zone · Shrimp soup",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "six-rayed-star",
+      "category": "shore",
+      "name": "Six-Rayed Star",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 56/62/73D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "rare",
+        "starsea"
+      ]
+    },
+    {
+      "id": "sea-cactus",
+      "category": "shore",
+      "name": "Sea Cactus",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round · Rain",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 52/57/68D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "hexia",
+        "rain",
+        "rare",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "pink-spiny-lobster",
+      "category": "shore",
+      "name": "Pink Spiny Lobster",
+      "region_zone": "Taffeh",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Rare · 51/56/66D",
+      "exhibit_and_notes": "Deep Sea Zone · Recipes",
+      "tags": [
+        "rare",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "striped-bumblebee-shrimp",
+      "category": "shore",
+      "name": "Striped Bumblebee Shrimp",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Spring/Summer",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Rare · 51/56/66D",
+      "exhibit_and_notes": "Coral Zone · Shrimp soup",
+      "tags": [
+        "hexia",
+        "rare",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "scalloped-spiny-lobster",
+      "category": "shore",
+      "name": "Scalloped Spiny Lobster",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 29/32/38D",
+      "exhibit_and_notes": "Intertidal Zone · Recipes",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "flower-crab",
+      "category": "shore",
+      "name": "Flower Crab",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 28/31/36D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "red-egg-crab",
+      "category": "shore",
+      "name": "Red Egg Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 26/29/34D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "bubble-tip-anemone",
+      "category": "shore",
+      "name": "Bubble-Tip Anemone",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Winter · Snow",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Common · 25/28/32D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "snow",
+        "starsea",
+        "taffeh",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "calling-fiddler-crab",
+      "category": "shore",
+      "name": "Calling Fiddler Crab",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 25/28/32D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "hermit-crab",
+      "category": "shore",
+      "name": "Hermit Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 25/28/32D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "mantis-shrimp",
+      "category": "shore",
+      "name": "Mantis Shrimp",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Spring",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Common · 25/28/32D",
+      "exhibit_and_notes": "Intertidal Zone · Shrimp soup",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "starsea",
+        "taffeh",
+        "timed"
+      ]
+    },
+    {
+      "id": "pearl-oyster",
+      "category": "shore",
+      "name": "Pearl Oyster",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 25/28/32D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "razor-clam",
+      "category": "shore",
+      "name": "Razor Clam",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Spring/Summer",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 25/28/32D",
+      "exhibit_and_notes": "Intertidal Zone · Congee",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "starsea",
+        "summer",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "sea-pineapple",
+      "category": "shore",
+      "name": "Sea Pineapple",
+      "region_zone": "All Regions",
+      "spawn_window": "06:00–18:00 · Winter/Spring",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Common · 25/28/32D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "spring",
+        "starsea",
+        "taffeh",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "tuberculate-pebble-crab",
+      "category": "shore",
+      "name": "Tuberculate Pebble Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round · Rain",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 25/28/32D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "common",
+        "hexia",
+        "rain",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "whiteleg-shrimp",
+      "category": "shore",
+      "name": "Whiteleg Shrimp",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 25/28/32D",
+      "exhibit_and_notes": "Coastal Reef Zone · Shrimp soup",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "disk-abalone",
+      "category": "shore",
+      "name": "Disk Abalone",
+      "region_zone": "Taffeh Zone T31",
+      "spawn_window": "06:00–18:00 · Year-Round",
+      "hours_24h": "6-18",
+      "rarity_and_sell": "Common · 24/26/31D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "common",
+        "starsea",
+        "timed"
+      ]
+    },
+    {
+      "id": "sea-urchin",
+      "category": "shore",
+      "name": "Sea Urchin",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 24/26/31D",
+      "exhibit_and_notes": "Intertidal Zone · Bisque for Rebella",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "blue-crab",
+      "category": "shore",
+      "name": "Blue Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "18:00–06:00 · Winter",
+      "hours_24h": "18-6",
+      "rarity_and_sell": "Common · 23/25/30D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh",
+        "timed",
+        "winter"
+      ]
+    },
+    {
+      "id": "cushion-star",
+      "category": "shore",
+      "name": "Cushion Star",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 23/25/30D",
+      "exhibit_and_notes": "Intertidal Zone",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "moon-crab",
+      "category": "shore",
+      "name": "Moon Crab",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 22/24/29D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "tiger-prawn",
+      "category": "shore",
+      "name": "Tiger Prawn",
+      "region_zone": "All Regions",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 22/24/29D",
+      "exhibit_and_notes": "Coastal Reef Zone",
+      "tags": [
+        "common",
+        "hexia",
+        "starsea",
+        "taffeh"
+      ]
+    },
+    {
+      "id": "stained-collector-urchin",
+      "category": "shore",
+      "name": "Stained Collector Urchin",
+      "region_zone": "Starsea",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 21/23/27D",
+      "exhibit_and_notes": "Intertidal Zone · Bisque",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    },
+    {
+      "id": "black-crab",
+      "category": "shore",
+      "name": "Black Crab",
+      "region_zone": "Hexia Zone H83",
+      "spawn_window": "All Day · Year-Round",
+      "hours_24h": "0-24",
+      "rarity_and_sell": "Common · 20/22/26D",
+      "exhibit_and_notes": "Intertidal Zone · Crab dishes",
+      "tags": [
+        "common",
+        "starsea"
+      ]
+    }
+  ]
+}

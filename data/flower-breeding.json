@@ -1,0 +1,447 @@
+{
+  "source": "Petit Planet DB",
+  "url": "https://petitplanetdb.wiki/flower-breeding",
+  "game": "Petit Planet (HoYoverse / v1.0.0 Global + Season of Snowfall S1)",
+  "verified_at": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "count": 48,
+  "species_count": 13,
+  "base_variants": 39,
+  "hybrid_variants": 48,
+  "total_variants": 87,
+  "core_mechanic": "Each mature flower searches all 8 surrounding tiles for a compatible same-species mate, and requires at least 1 empty orthogonal tile (Up/Down/Left/Right) to trigger an overnight hybridization roll.",
+  "items": [
+    {
+      "species": "Daisy",
+      "category": "Permanent",
+      "target_hybrid": "Champagne",
+      "parent_1": "White",
+      "parent_2": "Yellow",
+      "stage": "Step 1",
+      "notes": "Intermediate for Violet"
+    },
+    {
+      "species": "Daisy",
+      "category": "Permanent",
+      "target_hybrid": "Lime",
+      "parent_1": "Teal",
+      "parent_2": "Teal",
+      "stage": "Step 1",
+      "notes": "Intermediate for Violet"
+    },
+    {
+      "species": "Daisy",
+      "category": "Permanent",
+      "target_hybrid": "Violet",
+      "parent_1": "Champagne",
+      "parent_2": "Lime",
+      "stage": "Ultimate (Step 2)",
+      "notes": "(White+Yellow) + (Teal+Teal); buds may look faint"
+    },
+    {
+      "species": "Lily",
+      "category": "Permanent",
+      "target_hybrid": "Golden Yellow",
+      "parent_1": "Yellow",
+      "parent_2": "White",
+      "stage": "Step 1",
+      "notes": "Direct base cross"
+    },
+    {
+      "species": "Lily",
+      "category": "Permanent",
+      "target_hybrid": "Mauve",
+      "parent_1": "Teal",
+      "parent_2": "Teal",
+      "stage": "Step 1",
+      "notes": "Intermediate for Black Velvet"
+    },
+    {
+      "species": "Lily",
+      "category": "Permanent",
+      "target_hybrid": "Black Velvet",
+      "parent_1": "Mauve",
+      "parent_2": "Mauve",
+      "stage": "Ultimate (Step 2)",
+      "notes": "Black Velvet #1 (fastest); isolate Mauve pair"
+    },
+    {
+      "species": "Sunflower",
+      "category": "Permanent",
+      "target_hybrid": "Tangerine",
+      "parent_1": "Yellow",
+      "parent_2": "Red",
+      "stage": "Step 1",
+      "notes": "Intermediate for Pastel Pink"
+    },
+    {
+      "species": "Sunflower",
+      "category": "Permanent",
+      "target_hybrid": "Cream",
+      "parent_1": "Green",
+      "parent_2": "Green",
+      "stage": "Step 1",
+      "notes": "Intermediate for Pastel Pink"
+    },
+    {
+      "species": "Sunflower",
+      "category": "Permanent",
+      "target_hybrid": "Pastel Pink",
+      "parent_1": "Tangerine",
+      "parent_2": "Cream",
+      "stage": "Ultimate (Step 2)",
+      "notes": "(Yellow+Red) + (Green+Green)"
+    },
+    {
+      "species": "Mooncycle Rose",
+      "category": "Permanent",
+      "target_hybrid": "Mauve",
+      "parent_1": "Pink",
+      "parent_2": "Blue",
+      "stage": "Step 1",
+      "notes": "Intermediate for Black Velvet"
+    },
+    {
+      "species": "Mooncycle Rose",
+      "category": "Permanent",
+      "target_hybrid": "Cream",
+      "parent_1": "Teal",
+      "parent_2": "Teal",
+      "stage": "Step 1",
+      "notes": "Direct base cross"
+    },
+    {
+      "species": "Mooncycle Rose",
+      "category": "Permanent",
+      "target_hybrid": "Black Velvet",
+      "parent_1": "Mauve",
+      "parent_2": "Mauve",
+      "stage": "Ultimate (Step 2)",
+      "notes": "Black Velvet #2; isolate Mauve pair"
+    },
+    {
+      "species": "King Protea",
+      "category": "Permanent",
+      "target_hybrid": "Blush",
+      "parent_1": "Purple",
+      "parent_2": "White",
+      "stage": "Step 1",
+      "notes": "Direct base cross"
+    },
+    {
+      "species": "King Protea",
+      "category": "Permanent",
+      "target_hybrid": "Russet",
+      "parent_1": "Red",
+      "parent_2": "Red",
+      "stage": "Step 1",
+      "notes": "Intermediate for Sunset"
+    },
+    {
+      "species": "King Protea",
+      "category": "Permanent",
+      "target_hybrid": "Sunset",
+      "parent_1": "Russet",
+      "parent_2": "Russet",
+      "stage": "Ultimate (Step 2)",
+      "notes": "Red+Red -> Russet+Russet (isolated)"
+    },
+    {
+      "species": "Amaryllis",
+      "category": "Permanent",
+      "target_hybrid": "Blush",
+      "parent_1": "Red",
+      "parent_2": "White",
+      "stage": "Step 1",
+      "notes": "Direct base cross"
+    },
+    {
+      "species": "Amaryllis",
+      "category": "Permanent",
+      "target_hybrid": "Canary",
+      "parent_1": "Orange",
+      "parent_2": "Orange",
+      "stage": "Step 1",
+      "notes": "Intermediate for Lime"
+    },
+    {
+      "species": "Amaryllis",
+      "category": "Permanent",
+      "target_hybrid": "Lime",
+      "parent_1": "Canary",
+      "parent_2": "Canary",
+      "stage": "Ultimate (Step 2)",
+      "notes": "Orange+Orange -> Canary+Canary (isolated)"
+    },
+    {
+      "species": "Dwarf Dahlia",
+      "category": "Starsea",
+      "target_hybrid": "Cream",
+      "parent_1": "Yellow",
+      "parent_2": "Teal",
+      "stage": "Step 1",
+      "notes": "Partner for Blush"
+    },
+    {
+      "species": "Dwarf Dahlia",
+      "category": "Starsea",
+      "target_hybrid": "Pastel Pink",
+      "parent_1": "Yellow",
+      "parent_2": "Orange",
+      "stage": "Step 1",
+      "notes": "Intermediate for Blush & Amethyst"
+    },
+    {
+      "species": "Dwarf Dahlia",
+      "category": "Starsea",
+      "target_hybrid": "Blush",
+      "parent_1": "Cream",
+      "parent_2": "Pastel Pink",
+      "stage": "Step 2",
+      "notes": "(Yellow+Teal) + (Yellow+Orange)"
+    },
+    {
+      "species": "Dwarf Dahlia",
+      "category": "Starsea",
+      "target_hybrid": "Amethyst",
+      "parent_1": "Pastel Pink",
+      "parent_2": "Pastel Pink",
+      "stage": "Ultimate (Step 2)",
+      "notes": "Isolate two Pastel Pink Dwarf Dahlias"
+    },
+    {
+      "species": "Bellflower",
+      "category": "Starsea",
+      "target_hybrid": "Coral",
+      "parent_1": "White",
+      "parent_2": "White",
+      "stage": "Step 1",
+      "notes": "Intermediate for Rose Pink"
+    },
+    {
+      "species": "Bellflower",
+      "category": "Starsea",
+      "target_hybrid": "Sky Blue",
+      "parent_1": "Yellow",
+      "parent_2": "Teal",
+      "stage": "Step 1",
+      "notes": "Required partner for Starlace"
+    },
+    {
+      "species": "Bellflower",
+      "category": "Starsea",
+      "target_hybrid": "Rose Pink",
+      "parent_1": "Yellow",
+      "parent_2": "Coral",
+      "stage": "Step 2",
+      "notes": "Required partner for Starlace"
+    },
+    {
+      "species": "Bellflower",
+      "category": "Starsea",
+      "target_hybrid": "Starlace",
+      "parent_1": "Rose Pink",
+      "parent_2": "Sky Blue",
+      "stage": "Ultimate (Step 3)",
+      "notes": "Stellar; strict Rose Pink + Sky Blue"
+    },
+    {
+      "species": "Violet",
+      "category": "Starsea",
+      "target_hybrid": "Fuchsia",
+      "parent_1": "Violet (Purple)",
+      "parent_2": "Pink",
+      "stage": "Step 1",
+      "notes": "Intermediate for Twilight"
+    },
+    {
+      "species": "Violet",
+      "category": "Starsea",
+      "target_hybrid": "Primrose",
+      "parent_1": "Pink",
+      "parent_2": "Teal",
+      "stage": "Step 1",
+      "notes": "Partner for Nightstar"
+    },
+    {
+      "species": "Violet",
+      "category": "Starsea",
+      "target_hybrid": "Twilight",
+      "parent_1": "Violet (Purple)",
+      "parent_2": "Fuchsia",
+      "stage": "Step 2",
+      "notes": "Parent for Black Velvet & Nightstar"
+    },
+    {
+      "species": "Violet",
+      "category": "Starsea",
+      "target_hybrid": "Black Velvet",
+      "parent_1": "Twilight",
+      "parent_2": "Twilight",
+      "stage": "Ultimate (Step 3)",
+      "notes": "Stellar; Black Velvet #4 (isolate Twilight pair)"
+    },
+    {
+      "species": "Violet",
+      "category": "Starsea",
+      "target_hybrid": "Nightstar",
+      "parent_1": "Primrose",
+      "parent_2": "Twilight",
+      "stage": "Ultimate (Step 3)",
+      "notes": "Stellar; (Pink+Teal) + (Violet+(Violet+Pink))"
+    },
+    {
+      "species": "Canna",
+      "category": "Starsea",
+      "target_hybrid": "Blush",
+      "parent_1": "Red",
+      "parent_2": "Orange",
+      "stage": "Step 1",
+      "notes": "Partner for Champagne"
+    },
+    {
+      "species": "Canna",
+      "category": "Starsea",
+      "target_hybrid": "Saffron",
+      "parent_1": "Yellow",
+      "parent_2": "Yellow",
+      "stage": "Step 1",
+      "notes": "Intermediate for Jade Gold"
+    },
+    {
+      "species": "Canna",
+      "category": "Starsea",
+      "target_hybrid": "Jade Gold",
+      "parent_1": "Saffron",
+      "parent_2": "Saffron",
+      "stage": "Step 2",
+      "notes": "Yellow+Yellow -> Saffron+Saffron"
+    },
+    {
+      "species": "Canna",
+      "category": "Starsea",
+      "target_hybrid": "Champagne",
+      "parent_1": "Blush",
+      "parent_2": "Jade Gold",
+      "stage": "Ultimate (Step 3)",
+      "notes": "Stellar; (Red+Orange) + ((Yellow+Yellow)x2)"
+    },
+    {
+      "species": "Moss Rose",
+      "category": "Starsea",
+      "target_hybrid": "Fuchsia",
+      "parent_1": "Purple",
+      "parent_2": "White",
+      "stage": "Step 1",
+      "notes": "Intermediate for Blush"
+    },
+    {
+      "species": "Moss Rose",
+      "category": "Starsea",
+      "target_hybrid": "Tangerine",
+      "parent_1": "Purple",
+      "parent_2": "Yellow",
+      "stage": "Step 1",
+      "notes": "Direct base cross"
+    },
+    {
+      "species": "Moss Rose",
+      "category": "Starsea",
+      "target_hybrid": "Blush",
+      "parent_1": "White",
+      "parent_2": "Fuchsia",
+      "stage": "Step 2",
+      "notes": "Parent for Sunset & Pink Sunset"
+    },
+    {
+      "species": "Moss Rose",
+      "category": "Starsea",
+      "target_hybrid": "Sunset",
+      "parent_1": "Yellow",
+      "parent_2": "Blush",
+      "stage": "Ultimate (Step 3)",
+      "notes": "Stellar; Yellow + (White+(Purple+White))"
+    },
+    {
+      "species": "Moss Rose",
+      "category": "Starsea",
+      "target_hybrid": "Pink Sunset",
+      "parent_1": "Blush",
+      "parent_2": "Blush",
+      "stage": "Ultimate (Step 3)",
+      "notes": "Stellar; isolate two Blush Moss Roses"
+    },
+    {
+      "species": "Agapanthus",
+      "category": "Starsea",
+      "target_hybrid": "Blue and White",
+      "parent_1": "Blue",
+      "parent_2": "White",
+      "stage": "Step 1",
+      "notes": "Intermediate for Baby Blue"
+    },
+    {
+      "species": "Agapanthus",
+      "category": "Starsea",
+      "target_hybrid": "Blush",
+      "parent_1": "Purple",
+      "parent_2": "White",
+      "stage": "Step 1",
+      "notes": "Intermediate for Black Velvet"
+    },
+    {
+      "species": "Agapanthus",
+      "category": "Starsea",
+      "target_hybrid": "Baby Blue",
+      "parent_1": "White",
+      "parent_2": "Blue and White",
+      "stage": "Step 2",
+      "notes": "White + (Blue+White)"
+    },
+    {
+      "species": "Agapanthus",
+      "category": "Starsea",
+      "target_hybrid": "Black Velvet",
+      "parent_1": "Purple",
+      "parent_2": "Blush",
+      "stage": "Ultimate (Step 2)",
+      "notes": "Black Velvet #3; Purple + (Purple+White)"
+    },
+    {
+      "species": "Winter Adonis",
+      "category": "Seasonal",
+      "target_hybrid": "Cream",
+      "parent_1": "Orange",
+      "parent_2": "White",
+      "stage": "Step 1",
+      "notes": "Intermediate for Sky Blue"
+    },
+    {
+      "species": "Winter Adonis",
+      "category": "Seasonal",
+      "target_hybrid": "Blush",
+      "parent_1": "Red",
+      "parent_2": "White",
+      "stage": "Step 1",
+      "notes": "Direct base cross"
+    },
+    {
+      "species": "Winter Adonis",
+      "category": "Seasonal",
+      "target_hybrid": "Sky Blue",
+      "parent_1": "White",
+      "parent_2": "Cream",
+      "stage": "Step 2",
+      "notes": "Intermediate for Frostwhite"
+    },
+    {
+      "species": "Winter Adonis",
+      "category": "Seasonal",
+      "target_hybrid": "Frostwhite",
+      "parent_1": "White",
+      "parent_2": "Sky Blue",
+      "stage": "Ultimate (Step 3)",
+      "notes": "Stellar; Orange+White -> White+Cream -> White+Sky Blue"
+    }
+  ]
+}

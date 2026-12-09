@@ -1,36 +1,156 @@
-﻿dish,station_category,ingredients,utility,best_use,tags,est_lv1_base_dough,est_raw_cost_dough
-Aromatic Fruit Tea,Cooking Pot · Drink,2× Any Fruit (e.g. Plum),+55 Strength,Early StarDash orders & cheap energy,tea; pot,120,95
-Blissful Floral & Fruit Tea,Cooking Pot · Drink,1× Flower + 1× Fruit,Stamina & Pre-Reg Item,Fast early crafting & cozy gifting,tea; pot,135,105
-Bamboo Apple Slushie,Blender · Drink,Bamboo + Apple,Refreshing Stamina Drink,Taught by Yunguo (Hexia),tea; blender,160,130
-Berry Rice Delight,Blender · Drink,1× Fruit + 1× Grain,Quick Stamina Blend,Easy fruit/grain harvest converter,tea; blender,145,115
-Sunlit Tomato Harvest Soup,Cooking Pot · Soup,2× Tomato + 1× Carrot,Hearty Energy Soup,Loved gift for Glenn,soup; pot,210,180
-Four Seasons Soup,Cooking Pot · Soup,1× Plum + 1× Turnip,Seasonal Energy Soup,Favored gift for Frostia,soup; pot,195,165
-Mushroom Soup,Cooking Pot · Soup,2× Lumina Mushroom,+95 Strength,High stamina restore; favored by Tika & Frostia,soup; pot,240,210
-Mushroom & Fish Broth,Cooking Pot · Broth,1× Mushroom + 1× Fish,Balanced Broth,Turns surplus common catches into energy,soup; pot,200,170
-Sea Urchin Lobster Bisque,Cooking Pot · Soup,Sea Urchin + Lobster (Seafood),Premium Sell Dish,Loved gift for Rebella; high Lv. 6 sell target,soup; pot,340,290
-Seafood Congee,Cooking Pot · Congee,1× Beach Clam / Seafood + 1× Rice,+75 Strength,Loved gift for Harpeno & Mors,congee; pot,185,160
-Country Style Congee,Cooking Pot · Congee,1× Rice + 1× Potato,+70 Strength,Budget staple; Loved gift (+4 Bond) for Glenn,congee; pot,150,125
-Baked Rice Pudding,Oven · Dessert,2× Rice,Grants Mighty Strike I buff,Useful before heavy ore/tree gathering runs,congee; oven,175,145
-Kabuto Rice Bun,Cooking Pot · Bun / Snack,1× Rice + 1× Onion,Quick Field Snack,Loved gift for Isaki,congee; pot,140,115
-Veggie Stir-Fry,Cooking Pot · Main,Assorted Farm Vegetables,Daily Farm Surplus Dish,Uses daily Glenn seed harvests efficiently,main; pot,165,135
-Fried Fish & Tomato Pizza,Oven · Main / Platter,Fish + Tomato + Grain (Wheat),+60 Strength · High-Tier Platter,Strong Proficiency Lv. 6 Dough earner,main; oven,290,245
-Cloud-Froth Wheat Milk,Blender · Drink,1× Grain [Rare] + 1× Milk,+50 Strength · Quick Tilling I,Speeds up large farm planting sessions,tea; blender,190,155
-Tranquil Fruity Rice Brew,Blender · Drink,1× Rice + 1× Fruit,Cozy Stamina Brew,Easy Hexia/Taffeh orchard + rice blend,tea; blender,150,120
-Veggie Rice Yogurt,Blender · Drink,1× Rice + 1× Vegetable,+35 Strength,Everyday garden harvest Blender recipe,tea; blender,140,115
-Vibrant Veggie Juice,Blender · Drink,Red Fruit + Green Vegetable + Yellow Fruit,+50 Strength,Colorful 3-ingredient stamina drink,tea; blender,185,155
-Homestyle Blend,Blender · Base Drink,2× Plant or 2× Animal Ingredient,Generic Freestyle Blend,Fallback result for unlisted Blender combos (Rare / Dreamy tiers with Purple / Gold inputs),tea; blender,110,90
-Wheat Cake,Oven · Dessert,1× Grain (Wheat) + 1× Egg,+35 Strength,Simple early Oven dessert & StarDash staple,congee; oven,150,125
-Cream Cheese Garlic Bun,Oven · Signature,1× Garlic [Rare] + 1× Grain + 1× Milk,+50 Strength · Quick Tilling II,Upgraded farming speed buff for big crop plots,main; oven,225,185
-Dreamy Miracle Garlic Lobster,Oven · Signature Platter,Lobster + Vegetable + Garlic + Shellfish,+140 Strength · Lightfoot III,Top-tier stamina & movement speed feast,main; oven,420,350
-Homestyle Mixed Grill,Oven · Base Bake,2× Plant or 2× Animal Ingredient,Generic Freestyle Bake,Fallback result for unlisted Oven combos (Rare / Dreamy tiers with Purple / Gold inputs),main; oven,115,95
-Catch of the Day Soup,Cooking Pot · Soup,2× Any Fish,+40 Strength,Converts surplus common fish catches into stamina,soup; pot,155,130
-Full Sail Shrimp & Fish Soup,Cooking Pot · Soup,1× Saltwater Fish + 1× Shrimp,Coastal Stamina Soup,Uses ocean catches & beachcombed shrimp,soup; pot,210,175
-Bamboo Infused Fish Soup,Cooking Pot · Soup,Bamboo Shoot + Vegetable + Fish,+80 Strength · Angler's Strength I,Strong fishing-buff soup for long coastal runs,soup; pot,245,205
-Fruit-Infused Fish Stew,Cooking Pot · Stew,1× Fruit + 1× Fish [Purple Quality],+70 Strength · Angler's Strength I,Great pre-fishing buff dish with rare fish,soup; pot,230,195
-Carrot & Meat Stew,Cooking Pot · Stew,1× Carrot [Rare] + 1× Meat,+50 Strength · Mighty Strike I,Alternative Pot dish for Mighty Strike gathering buff,soup; pot,200,165
-Braised Hodgepodge,Cooking Pot · Stew,Mushroom + Corn + Vegetable,+70 Strength · Quick Tilling I,Hearty garden stew with farm-tilling speed bonus,soup; pot,215,180
-Forager's Salad,Cooking Pot · Salad,1× Fruit or Flower + 1× Mushroom,+35 Strength,Zero-farming forage dish for Day-1 exploration,main; pot,130,105
-Grain Porridge,Cooking Pot · Main / Congee,2× Any Grain (Rice / Wheat),+40 Strength · Mighty Strike I,Cheapest Pot recipe granting Mighty Strike I,congee; pot,145,120
-Chilled Fruit Noodles,Cooking Pot · Main,1× Fruit + 1× Wheat,+60 Strength · Power Spread I,Area-gathering buff for wood & orchard runs,main; pot,195,160
-Blueberry Peach Bun,Cooking Pot · Dessert / Bun,1× Wheat + 1× Blue Fruit,+80 Strength · Power Spread I,High-stamina fruit bun with gathering spread buff,congee; pot,225,190
-Crab & Clam Stir-Fry,Cooking Pot · Stir-Fry,1× Crab / Hermit Crab + 1× Shellfish,Shoreline Seafood Main,Uses excess beachcombed crabs & clams after Mors settling,main; pot,195,165
+﻿id,slug,dish,station_category,ingredients,quality,utility,unlock_note,base_floor_dough,dynamic_pricing,tags
+2010024,blissful-floral-fruit-tea,Blissful Floral & Fruit Tea,Cooking Pot · from Chef Level 1 · Drink · Simple,Fruit / Flower + Flower,Uncommon,+30 Strength,,10,True,pot; simple
+2010025,chromabloom-melon-tea,Chromabloom Melon Tea,Cooking Pot · from Chef Level 6 · Drink · Signature,Melon + Flower + Melon,Rare,+70 Strength,,20,True,pot; signature
+2010026,aromatic-fruit-tea,Aromatic Fruit Tea,Cooking Pot · from Chef Level 1 · Drink · Simple,Fruit + Fruit,Uncommon,+30 Strength,,10,True,pot; simple
+2010027,catch-of-the-day-soup,Catch of the Day Soup,Cooking Pot · from Chef Level 1 · Soup · Simple,Fish + Fish,Uncommon,+40 Strength,,10,True,pot; simple
+2010028,steamed-seafood,Steamed Seafood,Cooking Pot · from Chef Level 2 · Stew · Simple,Seafood + Seafood,Uncommon,+45 Strength,,10,True,pot; simple
+2010029,veggie-stir-fry,Veggie Stir-Fry,Cooking Pot · from Chef Level 3 · Stir-Fry · Simple,Vegetables + Vegetables,Uncommon,+40 Strength · Power Spread I,,10,True,pot; simple
+2010030,grain-porridge,Grain Porridge,Cooking Pot · from Chef Level 2 · Main Dish · Simple,Grains + Grains,Uncommon,+40 Strength,,10,True,pot; simple
+2010031,seabreeze-lobster-stew,Seabreeze Lobster Stew,Cooking Pot · from Chef Level 8 · Stew · Banquet,Lobster + Freshwater Fish + Shellfish + Mushroom,Rare,+120 Strength · Angler's Strength II,,20,True,pot; banquet
+2010032,tomato-lobster-bisque,Tomato Lobster Bisque,Cooking Pot · from Chef Level 3 · Soup · Simple,Tomato + Lobster,Uncommon,+40 Strength,,10,True,pot; simple
+2010033,field-orchard-salad,Field & Orchard Salad,Cooking Pot · from Chef Level 7 · Main Dish · Signature,Fruit + Cucumber + Carrot,Uncommon,+60 Strength,,10,True,pot; signature
+2010034,country-style-congee,Country-Style Congee,Cooking Pot · from Chef Level 3 · Main Dish · Simple,Vegetables + Grains,Uncommon,+40 Strength,,10,True,pot; simple
+2010035,jumbo-fish-temaki,Jumbo Fish Temaki,Cooking Pot · from Chef Level 5 · Main Dish · Signature,Saltwater Fish + Vegetables + Rice,Rare,+90 Strength · Quick Tilling II,,20,True,pot; signature
+2010036,crab-clam-stir-fry,Crab & Clam Stir-Fry,Cooking Pot · from Chef Level 2 · Stir-Fry · Simple,Crab + Shellfish,Uncommon,+45 Strength,,10,True,pot; simple
+2010037,full-sail-shrimp-fish-soup,Full Sail Shrimp & Fish Soup,Cooking Pot · from Chef Level 2 · Soup · Simple,Saltwater Fish + Shrimp,Uncommon,+40 Strength,,10,True,pot; simple
+2010038,dreamy-coast-seafood-feast,Dreamy Coast Seafood Feast,Cooking Pot · from Chef Level 8 · Stir-Fry · Banquet,Shrimp + Fish + Vegetables + Mushroom,Stellar,+170 Strength · Lightfoot III,,50,True,pot; banquet
+2010039,shellfish-congee,Shellfish Congee,Cooking Pot · from Chef Level 3 · Main Dish · Simple,Shellfish + Grains,Uncommon,+45 Strength,,10,True,pot; simple
+2010040,urchin-shell-steamed-egg,Urchin Shell Steamed Egg,Cooking Pot · from Chef Level 7 · Stir-Fry · Signature,Sea Urchin + Crab,Rare,+70 Strength · Lightfoot I,,20,True,pot; signature
+2010041,mushroom-fish-broth,Mushroom & Fish Broth,Cooking Pot · from Chef Level 2 · Soup · Simple,Mushroom + Fish,Uncommon,+40 Strength,,10,True,pot; simple
+2010042,seafood-congee,Seafood Congee,Cooking Pot · from Chef Level 2 · Main Dish · Simple,Seafood + Grains,Uncommon,+45 Strength,,10,True,pot; simple
+2010043,hearty-mixed-stew,Hearty Mixed Stew,Cooking Pot · from Chef Level 6 · Stir-Fry · Signature,Mushroom + Corn + Vegetables,Rare,+70 Strength · Quick Tilling I,,20,True,pot; signature
+2010044,rainbow-fruit-rice-bowl,Rainbow Fruit Rice Bowl,Cooking Pot · from Chef Level 8 · Main Dish · Banquet,Yellow Fruit + Green Fruit + Red Fruit + Grains,Rare,"+110 Strength · Spreading Joy II, Spreading Joy II",,20,True,pot; banquet
+2010045,crystal-glazed-fish-with-rice,Crystal-Glazed Fish with Rice,Cooking Pot · from Chef Level 5 · Main Dish · Signature,Freshwater Fish + Rice + Vegetables,Rare,+90 Strength,,20,True,pot; signature
+2010046,tomato-braised-fish,Tomato Braised Fish,Cooking Pot · from Chef Level 2 · Stir-Fry · Simple,Tomato + Freshwater Fish,Uncommon,+45 Strength,,10,True,pot; simple
+2010047,dreamy-garden-s-bounty-feast,Dreamy Garden's Bounty Feast,Cooking Pot · from Chef Level 7 · Stir-Fry · Signature,Vegetables + Flower,Stellar,+140 Strength · Quick Tilling II,,50,True,pot; signature
+2010048,floral-melon-pie,Floral Melon Pie,Oven · from Chef Level 6 · Dessert · Signature,Melon + Wheat + Flower,Rare,+70 Strength,,20,True,oven; signature
+2010049,fruit-infused-fish-stew,Fruit-Infused Fish Stew,Cooking Pot · from Chef Level 3 · Stew · Simple,Fruit + Fish,Rare,+70 Strength · Angler's Strength I,,20,True,pot; simple
+2010050,dreamy-ruby-emerald-fish-feast,Dreamy Ruby & Emerald Fish Feast,Cooking Pot · from Chef Level 8 · Stew · Banquet,Freshwater Fish + Green Vegetable + Red Vegetable,Stellar,+140 Strength,,50,True,pot; banquet
+2010051,dreamy-shellfish-seafood-platter,Dreamy Shellfish & Seafood Platter,Oven · from Chef Level 8 · Stew · Banquet,Lobster + Mushroom + Crab + Shellfish,Stellar,+170 Strength · Lightfoot III,,50,True,oven; banquet
+2010052,simmered-fish-and-bamboo-soup,Simmered Fish and Bamboo Soup,Cooking Pot · from Chef Level 6 · Soup · Signature,Vegetables + Fish,Rare,+80 Strength · Angler's Strength I,,20,True,pot; signature
+2010053,shrimp-fish-tempura,Shrimp & Fish Tempura,Cooking Pot · from Chef Level 5 · Fried Food · Signature,Fish + Grains + Shrimp,Rare,+80 Strength · Angler's Strength I,,20,True,pot; signature
+2010054,rare-crab-spring-bamboo-broth,Rare Crab & Spring Bamboo Broth,Cooking Pot · from Chef Level 6 · Soup · Signature,Crab,Rare,+80 Strength · Mighty Strike I,,20,True,pot; signature
+2010055,dreamy-fish-trio,Dreamy Fish Trio,Cooking Pot · from Chef Level 7 · Fried Food · Signature,Saltwater Fish + Mushroom + Tomato,Stellar,+130 Strength,,50,True,pot; signature
+2010056,bamboo-apple-slushie,Bamboo Apple Slushie,Cooking Pot · Dessert · Secret,Fruit,Rare,+60 Strength · Mighty Strike I,Secret recipe,20,True,pot; secret
+2010057,kabuto-rice-bun,Kabuto Rice Bun,Cooking Pot · Dessert · Secret,Rice + Fruit,Rare,+80 Strength,Secret recipe,20,True,pot; secret
+2010058,bbq-meatshrooms,BBQ Meatshrooms,Cooking Pot · Fried Food · Secret,Mushroom + Seafood,Rare,+90 Strength,Secret recipe,20,True,pot; secret
+2010059,caterpillar-fungus-herbal-remedy,Caterpillar Fungus Herbal Remedy,Cooking Pot · Stew · Secret,Mushroom + Vegetables,Rare,+80 Strength · Power Spread I,Secret recipe,20,True,pot; secret
+2010060,glistening-fruit-pie,Glistening Fruit Pie,Oven · Dessert · Secret,Wheat + Fruit,Rare,+80 Strength,Secret recipe,20,True,oven; secret
+2010061,tomato-bamboo-shoot-borscht,Tomato & Bamboo Shoot Borscht,Cooking Pot · from Chef Level 7 · Stew · Signature,Tomato + Potato,Rare,+70 Strength,,20,True,pot; signature
+2010062,granny-s-veggie-fried-rice,Granny's Veggie Fried Rice,Cooking Pot · from Chef Level 8 · Main Dish · Banquet,Carrot + Tomato + Cabbage + Grains,Rare,+110 Strength,,20,True,pot; banquet
+2010063,dreamy-fresh-catch-sushi,Dreamy Fresh-Catch Sushi,Cooking Pot · from Chef Level 8 · Main Dish · Banquet,Fish + Rice + Rice + Vegetables,Stellar,+180 Strength · Angler's Strength III,,50,True,pot; banquet
+2010064,homestyle-claypot-medley,Homestyle Claypot Medley,Cooking Pot · Stew · Simple,Veggie / Meat Dish + Veggie / Meat Dish,Uncommon,+30 Strength,,10,True,pot; simple
+2010065,mushroom-soup,Mushroom Soup,Cooking Pot · from Chef Level 1 · Soup · Simple,Mushroom + Mushroom,Uncommon,+30 Strength,,10,True,pot; simple
+2010066,rare-claypot-medley,Rare Claypot Medley,Cooking Pot · Stew · Simple,Veggie Meat Dish + Veggie / Meat Dish,Rare,+50 Strength,,20,True,pot; simple
+2010067,dreamy-claypot-medley,Dreamy Claypot Medley,Cooking Pot · Stew · Simple,Veggie Meat Dish + Veggie / Meat Dish,Stellar,+110 Strength · Lightfoot II,,50,True,pot; simple
+2010068,carapulcra-stew,Carapulcra Stew,Cooking Pot · Stew · Secret,Meat Dish + Grains,Rare,+90 Strength · Quick Tilling II,Secret recipe,20,True,pot; secret
+2010069,waffle-fruit-tea,Waffle Fruit Tea,Cooking Pot · Drink · Secret,Wheat + Fruit,Uncommon,+35 Strength,Secret recipe,10,True,pot; secret
+2010072,baa-rilliant-cake,Baa-rilliant Cake,Cooking Pot · Dessert · Secret,Fruit + Rice,Uncommon,+50 Strength,Secret recipe,10,True,pot; secret
+2010073,net-fortune-braised-fish,Net Fortune Braised Fish,Cooking Pot · Soup · Secret,Fish + Rice,Uncommon,+60 Strength,Secret recipe,10,True,pot; secret
+2010074,pineapple-risotto,Pineapple Risotto,Cooking Pot · from Chef Level 4 · Main Dish · Simple,Pineapple + Grains,Rare,+60 Strength · Quick Tilling I,,20,True,pot; simple
+2010075,di-san-xian,Di San Xian,Cooking Pot · Stir-Fry · Secret,Potato + Eggplant + Pepper,Rare,+80 Strength,Secret recipe,20,True,pot; secret
+2010076,sea-urchin-lobster-bisque,Sea Urchin Lobster Bisque,Cooking Pot · from Chef Level 2 · Soup · Simple,Sea Urchin + Lobster,Uncommon,+40 Strength,,10,True,pot; simple
+2010077,carrot-meat-stew,Carrot & Meat Stew,Cooking Pot · from Chef Level 4 · Stew · Simple,Carrot,Rare,+50 Strength,,20,True,pot; simple
+2010078,spicy-smashatouille-rice,Spicy Smashatouille Rice,Cooking Pot · from Chef Level 6 · Main Dish · Signature,Eggplant + Pepper + Rice,Rare,+70 Strength,,20,True,pot; signature
+2010079,golden-jade-salad,Golden Jade Salad,Cooking Pot · from Chef Level 6 · Main Dish · Signature,Tomato + Cucumber + Cabbage,Rare,+80 Strength · Power Spread I,,20,True,pot; signature
+2010080,pitaya-berry-bowl,Pitaya Berry Bowl,Cooking Pot · from Chef Level 7 · Dessert · Signature,Dragon Fruit + Blueberry,Uncommon,+50 Strength · Spreading Joy I,,10,True,pot; signature
+2010081,dreamy-urchin-jungle-feast,Dreamy Urchin Jungle Feast,Cooking Pot · from Chef Level 8 · Main Dish · Banquet,Vegetables + Fruit + Potato + Sea Urchin,Stellar,+150 Strength,,50,True,pot; banquet
+2010082,dreamy-carrot-borscht,Dreamy Carrot Borscht,Cooking Pot · from Chef Level 9 · Soup · Banquet,Potato + Tomato + Carrot,Stellar,+170 Strength,,50,True,pot; banquet
+2010083,dreamy-eggplant-meatball-feast,Dreamy Eggplant Meatball Feast,Cooking Pot · from Chef Level 9 · Fried Food · Banquet,Mushroom + Eggplant,Stellar,+170 Strength,,50,True,pot; banquet
+2010084,dreamy-golden-fried-rice,Dreamy Golden Fried Rice,Cooking Pot · from Chef Level 9 · Main Dish · Banquet,Vegetables + Rice,Stellar,+170 Strength,,50,True,pot; banquet
+2010085,dreamy-cabbage-spring-rolls,Dreamy Cabbage Spring Rolls,Cooking Pot · from Chef Level 9 · Main Dish · Banquet,Vegetables + Cabbage,Stellar,+160 Strength,,50,True,pot; banquet
+2010086,dreamy-volcano-seafood-rice,Dreamy Volcano Seafood Rice,Cooking Pot · from Chef Level 9 · Main Dish · Banquet,Seafood + Vegetables + Rice + Pepper,Stellar,+190 Strength,,50,True,pot; banquet
+2010087,dreamy-all-in-one-taco,Dreamy All-in-One Taco,Cooking Pot · from Chef Level 9 · Main Dish · Banquet,Shrimp + Vegetables + Corn,Stellar,+180 Strength · Lightfoot III,,50,True,pot; banquet
+2010088,dreamy-light-salad,Dreamy Light Salad,Cooking Pot · from Chef Level 9 · Main Dish · Banquet,Pepper + Shrimp + Cucumber,Stellar,+180 Strength,,50,True,pot; banquet
+2010089,dreamy-chili-garlic-crab-pot,Dreamy Chili-Garlic Crab Pot,Cooking Pot · from Chef Level 8 · Stew · Banquet,Garlic + Pepper + Crab,Stellar,+190 Strength · Lightfoot III,,50,True,pot; banquet
+2010090,chakalaka-clam-chowder,Chakalaka Clam Chowder,Cooking Pot · from Chef Level 5 · Soup · Signature,Pepper + Vegetables + Shellfish,Rare,+80 Strength · Quick Tilling I,,20,True,pot; signature
+2010091,steamed-eggs-with-meat-patty,Steamed Eggs with Meat Patty,Cooking Pot · from Chef Level 4 · Soup · Simple,,Uncommon,+35 Strength,,10,True,pot; simple
+2010092,spicy-salsa-wrap,Spicy Salsa Wrap,Cooking Pot · from Chef Level 5 · Main Dish · Signature,Pepper + Grains,Rare,+70 Strength,,20,True,pot; signature
+2010093,mount-veggie-mash,Mount Veggie Mash,Cooking Pot · from Chef Level 4 · Main Dish · Simple,Potato + Vegetables,Rare,+60 Strength,,20,True,pot; simple
+2010094,forager-s-salad,Forager's Salad,Cooking Pot · from Chef Level 1 · Main Dish · Simple,Fruit / Flower + Mushroom,Uncommon,+35 Strength,,10,True,pot; simple
+2010095,mille-feuille-cabbage-pot,Mille-Feuille Cabbage Pot,Cooking Pot · from Chef Level 6 · Soup · Signature,Cabbage + Garlic,Rare,+60 Strength · Quick Tilling I,,20,True,pot; signature
+2010096,fruity-seafood-laksa,Fruity Seafood Laksa,Cooking Pot · from Chef Level 2 · Stir-Fry · Simple,Fruit + Seafood,Uncommon,+45 Strength,,10,True,pot; simple
+2010097,citrus-peach-bun,Citrus Peach Bun,Cooking Pot · Dessert · Secret,Wheat + Yellow Fruit,Rare,+80 Strength · Power Spread I,Secret recipe,20,True,pot; secret
+2010098,pandan-peach-bun,Pandan Peach Bun,Cooking Pot · Dessert · Secret,Wheat + Green Fruit,Rare,+80 Strength · Quick Tilling I,Secret recipe,20,True,pot; secret
+2010099,blueberry-peach-bun,Blueberry Peach Bun,Cooking Pot · Dessert · Secret,Wheat + Blue Fruit,Rare,+80 Strength · Power Spread I,Secret recipe,20,True,pot; secret
+2010100,dazzling-juice,Dazzling Juice,Blender · from Chef Level 3 · Drink · Simple,Fruit + Fruit,Uncommon,+30 Strength,,10,True,blender; simple
+2010101,fruity-wheat-milk,Fruity Wheat Milk,Blender · from Chef Level 5 · Drink · Signature,Fruit + Wheat,Rare,"+60 Strength · Spreading Joy I, Spreading Joy I",,20,True,blender; signature
+2010102,tranquil-fruity-rice-brew,Tranquil Fruity Rice Brew,Blender · from Chef Level 3 · Drink · Simple,Fruit + Grains,Uncommon,+35 Strength,,10,True,blender; simple
+2010103,fruit-veggie-juice,Fruit & Veggie Juice,Blender · from Chef Level 3 · Drink · Simple,Fruit + Vegetables,Uncommon,+35 Strength,,10,True,blender; simple
+2010104,cloud-froth-wheat-milk,Cloud-Froth Wheat Milk,Blender · from Chef Level 4 · Drink · Simple,Grains,Rare,+50 Strength · Quick Tilling I,,20,True,blender; simple
+2010105,hexian-rice-wheat-milk,Hexian Rice & Wheat Milk,Blender · from Chef Level 5 · Drink · Signature,Wheat + Rice,Uncommon,+45 Strength,,10,True,blender; signature
+2010106,prime-veggie-wheat-blend,Prime Veggie Wheat Blend,Blender · from Chef Level 5 · Drink · Signature,Wheat + Vegetables + Wheat,Rare,+70 Strength,,20,True,blender; signature
+2010107,hexian-fruity-rice-drink,Hexian Fruity Rice Drink,Blender · from Chef Level 6 · Drink · Signature,Rice,Uncommon,+50 Strength,,10,True,blender; signature
+2010108,veggie-rice-yogurt,Veggie Rice Yogurt,Blender · from Chef Level 3 · Drink · Simple,Rice + Vegetables,Uncommon,+35 Strength,,10,True,blender; simple
+2010109,vibrant-veggie-juice,Vibrant Veggie Juice,Blender · from Chef Level 5 · Drink · Signature,Red Fruit + Green Vegetable + Yellow Fruit,Uncommon,+50 Strength,,10,True,blender; signature
+2010110,tidal-wave-yogurt,Tidal Wave Yogurt,Blender · Drink · Secret,Fruit + Shellfish,Rare,+90 Strength,Secret recipe,20,True,blender; secret
+2010111,hexian-fruit-blend,Hexian Fruit Blend,Blender · from Chef Level 6 · Drink · Signature,Melon,Uncommon,+40 Strength,,10,True,blender; signature
+2010112,floral-fruit-claypot-milk,Floral Fruit Claypot Milk,Blender · from Chef Level 4 · Drink · Simple,Fruit / Flower,Uncommon,+35 Strength,,10,True,blender; simple
+2010113,dragon-fruit-mango-yogurt,Dragon Fruit & Mango Yogurt,Blender · from Chef Level 7 · Drink · Signature,Dragon Fruit,Rare,+60 Strength,,20,True,blender; signature
+2010114,pinecarrot-blaze,Pinecarrot Blaze,Blender · from Chef Level 4 · Drink · Simple,Pineapple + Carrot,Uncommon,+35 Strength,,10,True,blender; simple
+2010115,berry-bloom-milk,Berry Bloom Milk,Blender · from Chef Level 6 · Drink · Signature,Strawberry + Flower,Rare,"+60 Strength · Spreading Joy I, Spreading Joy I",,20,True,blender; signature
+2010116,dreamy-passionfruit-splash,Dreamy Passionfruit Splash,Blender · from Chef Level 9 · Drink · Banquet,Blueberry + Melon + Passion Fruit,Stellar,+170 Strength · Power Spread II,,50,True,blender; banquet
+2010117,dreamy-sugarberry-juice,Dreamy Sugarberry Juice,Blender · from Chef Level 9 · Drink · Banquet,Strawberry + Blueberry + Melon,Stellar,+170 Strength,,50,True,blender; banquet
+2010118,orchard-party-no-1,Orchard Party No. 1,Blender · from Chef Level 8 · Drink · Banquet,,Uncommon,+60 Strength,,10,True,blender; banquet
+2010119,taffean-fruit-blend,Taffean Fruit Blend,Blender · from Chef Level 6 · Drink · Signature,,Uncommon,+40 Strength,,10,True,blender; signature
+2010300,fruit-crusted-baked-fish,Fruit-Crusted Baked Fish,Oven · from Chef Level 4 · Grilled Dish · Simple,Fruit + Fish,Rare,+70 Strength,,20,True,oven; simple
+2010301,seared-seafood-platter,Seared Seafood Platter,Oven · from Chef Level 5 · Grilled Dish · Signature,Saltwater Fish + Shrimp + Shellfish,Rare,+80 Strength,,20,True,oven; signature
+2010302,pineapple-fish-skewers,Pineapple Fish Skewers,Oven · from Chef Level 4 · Grilled Dish · Simple,Fish + Pineapple,Uncommon,+45 Strength,,10,True,oven; simple
+2010303,fried-fish-tomato-pizza,Fried Fish & Tomato Pizza,Oven · from Chef Level 5 · Main Dish · Signature,Tomato + Fish + Wheat,Uncommon,+60 Strength · Angler's Strength I,,10,True,oven; signature
+2010304,fish-baked-clay-pot-rice,Fish Baked Clay Pot Rice,Oven · from Chef Level 4 · Main Dish · Simple,Fish + Grains,Uncommon,+45 Strength,,10,True,oven; simple
+2010305,grilled-fish-veggies,Grilled Fish & Veggies,Oven · from Chef Level 4 · Grilled Dish · Simple,Freshwater Fish + Vegetables,Uncommon,+45 Strength,,10,True,oven; simple
+2010306,dreamy-grilled-shrimp-with-fruit,Dreamy Grilled Shrimp with Fruit,Oven · from Chef Level 8 · Grilled Dish · Banquet,Fruit + Shrimp + Shrimp,Stellar,+140 Strength · Lightfoot II,,50,True,oven; banquet
+2010307,seaside-skewers,Seaside Skewers,Oven · from Chef Level 5 · Grilled Dish · Signature,Seafood + Fruit,Rare,+70 Strength · Lightfoot I,,20,True,oven; signature
+2010308,ocean-breeze-pizza,Ocean Breeze Pizza,Oven · from Chef Level 7 · Main Dish · Signature,Seafood + Vegetables + Wheat,Rare,+110 Strength,,20,True,oven; signature
+2010309,seafood-clay-pot-rice,Seafood Clay Pot Rice,Oven · from Chef Level 4 · Main Dish · Simple,Seafood + Grains,Rare,+70 Strength · Lightfoot I,,20,True,oven; simple
+2010310,dreamy-miracle-garlic-lobster,Dreamy Miracle Garlic Lobster,Oven · from Chef Level 7 · Grilled Dish · Signature,Lobster + Vegetables + Garlic,Stellar,+140 Strength · Lightfoot III,,50,True,oven; signature
+2010311,sizzling-mixed-fruit-skewers,Sizzling Mixed Fruit Skewers,Oven · from Chef Level 4 · Grilled Dish · Simple,Fruit + Fruit,Uncommon,+30 Strength,,10,True,oven; simple
+2010312,strawberry-shortcake,Strawberry Shortcake,Oven · from Chef Level 6 · Dessert · Signature,Wheat + Strawberry,Uncommon,"+50 Strength · Spreading Joy I, Spreading Joy I",,10,True,oven; signature
+2010313,fruity-rice-cake-trio,Fruity Rice Cake Trio,Oven · from Chef Level 8 · Dessert · Banquet,Rice + Green Fruit + Red Fruit + Yellow Fruit,Rare,+100 Strength,,20,True,oven; banquet
+2010314,mushroom-fruit-veggie-skewers,"Mushroom, Fruit & Veggie Skewers",Oven · from Chef Level 5 · Grilled Dish · Signature,Mushroom + Vegetables + Fruit,Uncommon,+40 Strength,,10,True,oven; signature
+2010315,wheat-cake,Wheat Cake,Oven · from Chef Level 4 · Dessert · Simple,Grains,Uncommon,+35 Strength,,10,True,oven; simple
+2010316,steamed-rice-cake,Steamed Rice Cake,Oven · from Chef Level 5 · Dessert · Signature,Grains + Rice,Uncommon,+50 Strength · Spreading Joy I,,10,True,oven; signature
+2010317,garden-fresh-pizza,Garden Fresh Pizza,Oven · from Chef Level 6 · Main Dish · Signature,Mushroom + Wheat + Cucumber,Uncommon,+60 Strength,,10,True,oven; signature
+2010318,baked-rice-pudding,Baked Rice Pudding,Oven · from Chef Level 4 · Dessert · Simple,Rice,Uncommon,+35 Strength · Mighty Strike I,,10,True,oven; simple
+2010319,tricolor-veggie-rice-bake,Tricolor Veggie Rice Bake,Oven · from Chef Level 8 · Main Dish · Banquet,Grains + Green Vegetable + Red Vegetable + Yellow Vegetable,Rare,+110 Strength,,20,True,oven; banquet
+2010320,seasonal-veggie-bbq-party,Seasonal Veggie BBQ Party,Oven · from Chef Level 8 · Grilled Dish · Banquet,Potato + Tomato + Carrot + Cucumber,Rare,+100 Strength · Quick Tilling II,,20,True,oven; banquet
+2010321,campfire-grilled-fish,Campfire-Grilled Fish,Oven · Grilled Dish · Secret,Fish + Fish,Rare,+90 Strength · Angler's Strength II,Secret recipe,20,True,oven; secret
+2010322,cloudlet-cookies,Cloudlet Cookies,Oven · Dessert · Secret,Wheat,Rare,"+70 Strength · Spreading Joy II, Spreading Joy II",Secret recipe,20,True,oven; secret
+2010323,fruit-fiesta-donut,Fruit Fiesta Donut,Oven · Dessert · Secret,Wheat + Fruit,Rare,+80 Strength · Spreading Joy II,Secret recipe,20,True,oven; secret
+2010324,tomato-potato-cakes,Tomato Potato Cakes,Oven · from Chef Level 4 · Fried Food · Simple,Potato + Tomato,Uncommon,+35 Strength,,10,True,oven; simple
+2010325,fruity-popcorn,Fruity Popcorn,Oven · from Chef Level 5 · Dessert · Signature,Corn + Red Fruit + Yellow Fruit,Uncommon,+50 Strength,,10,True,oven; signature
+2010326,crimson-tassel-peach-bun,Crimson Tassel Peach Bun,Oven · Dessert · Secret,Wheat + Red Fruit,Rare,+80 Strength · Power Spread I,Secret recipe,20,True,oven; secret
+2010327,blueberry-souffle,Blueberry Souffle,Oven · from Chef Level 7 · Dessert · Signature,Blueberry + Wheat,Rare,+70 Strength · Quick Tilling I,,20,True,oven; signature
+2010328,dreamy-strawberry-shortcake,Dreamy Strawberry Shortcake,Oven · from Chef Level 9 · Dessert · Banquet,Wheat + Strawberry,Stellar,+170 Strength · Mighty Strike III,,50,True,oven; banquet
+2010329,dreamy-cottage-pie,Dreamy Cottage Pie,Oven · from Chef Level 9 · Dessert · Banquet,Grains + Potato,Stellar,+180 Strength,,50,True,oven; banquet
+2010330,dreamy-pineapple-lava-tart,Dreamy Pineapple Lava Tart,Oven · from Chef Level 9 · Dessert · Banquet,Wheat + Pineapple,Stellar,+180 Strength · Power Spread III,,50,True,oven; banquet
+2010331,dreamy-dragon-lava-cake,Dreamy Dragon Lava Cake,Oven · from Chef Level 9 · Dessert · Banquet,Wheat + Dragon Fruit,Stellar,+180 Strength · Power Spread III,,50,True,oven; banquet
+2010332,dreamy-wheatstack-burger,Dreamy Wheatstack Burger,Oven · from Chef Level 9 · Main Dish · Banquet,Cabbage + Wheat,Stellar,+170 Strength,,50,True,oven; banquet
+2010333,dreamy-minced-garlic-seafood-platter,Dreamy Minced Garlic Seafood Platter,Oven · from Chef Level 9 · Grilled Dish · Banquet,Lobster + Seafood + Crab + Garlic,Stellar,+170 Strength · Lightfoot III,,50,True,oven; banquet
+2010334,dreamy-stargazy-blueberry-pie,Dreamy Stargazy Blueberry Pie,Oven · from Chef Level 9 · Dessert · Banquet,Fish + Wheat + Shellfish + Blueberry,Stellar,+170 Strength · Mighty Strike III,,50,True,oven; banquet
+2010335,crispy-stuffed-eggplant,Crispy Stuffed Eggplant,Oven · from Chef Level 6 · Fried Food · Signature,Eggplant + Grains,Uncommon,+45 Strength,,10,True,oven; signature
+2010336,cream-cheese-garlic-bun,Cream Cheese Garlic Bun,Oven · from Chef Level 7 · Dessert · Signature,Garlic + Grains,Rare,+50 Strength,,20,True,oven; signature
+2010340,gingerbread-cookie,Gingerbread Cookie,Oven · Dessert · Secret,Wheat,Uncommon,+50 Strength,Secret recipe,10,True,oven; secret
+2010500,hearty-fish-veggie-ramen,Hearty Fish & Veggie Ramen,Cooking Pot · from Chef Level 5 · Main Dish · Signature,Fish + Vegetables + Wheat,Rare,+90 Strength,,20,True,pot; signature
+2010501,seafood-combo-noodle-soup,Seafood Combo Noodle Soup,Cooking Pot · from Chef Level 3 · Main Dish · Simple,Seafood + Wheat,Rare,+70 Strength · Lightfoot I,,20,True,pot; simple
+2010502,spicy-lobster-soup,Spicy Lobster Soup,Cooking Pot · from Chef Level 6 · Stew · Signature,Fruit + Pepper + Lobster,Rare,+90 Strength · Lightfoot II,,20,True,pot; signature
+2010503,chilled-fruit-noodles,Chilled Fruit Noodles,Cooking Pot · from Chef Level 4 · Main Dish · Simple,Fruit + Wheat,Rare,+60 Strength · Power Spread I,,20,True,pot; simple
+2010504,four-seasons-soup,Four Seasons Soup,Cooking Pot · from Chef Level 4 · Soup · Simple,Fruit + Vegetables,Rare,+50 Strength · Quick Tilling I,,20,True,pot; simple
+2010505,spring-noodle-soup,Spring Noodle Soup,Cooking Pot · from Chef Level 3 · Main Dish · Simple,Wheat + Wheat,Uncommon,+40 Strength,,10,True,pot; simple
+2010506,rice-cake-noodles-with-veggies-mushrooms,Rice Cake Noodles with Veggies & Mushrooms,Cooking Pot · from Chef Level 8 · Main Dish · Banquet,Wheat + Rice + Mushroom + Vegetables,Uncommon,+80 Strength · Mighty Strike I,,10,True,pot; banquet
+2010507,veggie-soba,Veggie Soba,Cooking Pot · from Chef Level 3 · Main Dish · Simple,Wheat + Vegetables,Uncommon,+40 Strength,,10,True,pot; simple
+2010508,dreamy-tomato-noodle-soup,Dreamy Tomato Noodle Soup,Cooking Pot · from Chef Level 9 · Main Dish · Banquet,Garlic + Wheat + Tomato,Stellar,+190 Strength · Quick Tilling III,,50,True,pot; banquet
+2040010,homestyle-blend,Homestyle Blend,Blender · Drink · Simple,Veggie / Meat Dish + Veggie / Meat Dish,Uncommon,+30 Strength,,10,True,blender; simple
+2040011,rare-blend,Rare Blend,Blender · Drink · Simple,Veggie Meat Dish + Veggie / Meat Dish,Rare,+50 Strength · Mighty Strike I,,20,True,blender; simple
+2040012,dreamy-blend,Dreamy Blend,Blender · Drink · Simple,Veggie Meat Dish + Veggie / Meat Dish,Stellar,+110 Strength · Power Spread II,,50,True,blender; simple
+2040013,homestyle-mixed-grill,Homestyle Mixed Grill,Oven · Grilled Dish · Simple,Veggie / Meat Dish + Veggie / Meat Dish,Uncommon,+30 Strength,,10,True,oven; simple
+2040014,rare-mixed-grill,Rare Mixed Grill,Oven · Grilled Dish · Simple,Veggie Meat Dish + Veggie / Meat Dish,Rare,+50 Strength · Angler's Strength I,,20,True,oven; simple
+2040015,dreamy-mixed-grill,Dreamy Mixed Grill,Oven · Grilled Dish · Simple,Veggie Meat Dish + Veggie / Meat Dish,Stellar,+110 Strength · Quick Tilling II,,50,True,oven; simple
+2040020,miracle-feast-stew,Miracle Feast Stew,Stew · Miracle Feast,,Stellar,+180 Strength,,200,False,miracle; feast
+2040021,miracle-feast-mega-skewer,Miracle Feast Mega Skewer,Grilled Dish · Miracle Feast,,Stellar,+180 Strength,,200,False,miracle; feast
+2040022,miracle-feast-bountiful-rice,Miracle Feast Bountiful Rice,Main Dish · Miracle Feast,,Stellar,+180 Strength,,200,False,miracle; feast
+2040023,miracle-feast-blazing-stir-fry,Miracle Feast Blazing Stir-Fry,Stir-Fry · Miracle Feast,,Stellar,+180 Strength,,200,False,miracle; feast
+2040024,miracle-feast-dessert-tower,Miracle Feast Dessert Tower,Dessert · Miracle Feast,,Stellar,+180 Strength,,200,False,miracle; feast
+2040025,miracle-feast-claypot-soup,Miracle Feast Claypot Soup,Soup · Miracle Feast,,Stellar,+180 Strength,,200,False,miracle; feast
+2040026,miracle-feast-golden-fry-bowl,Miracle Feast Golden Fry Bowl,Fried Food · Miracle Feast,,Stellar,+180 Strength,,200,False,miracle; feast
+2040027,miracle-feast-barrel-punch,Miracle Feast Barrel Punch,Drink · Miracle Feast,,Stellar,+180 Strength,,200,False,miracle; feast

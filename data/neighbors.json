@@ -1,17 +1,18 @@
 {
   "source": "Petit Planet DB",
-  "url": "https://petitplanetdb.wiki/",
-  "game": "Petit Planet (HoYoverse / v1.0.0 Global)",
-  "verified_at": "2026-12-06",
+  "url": "https://petitplanetdb.wiki/neighbors",
+  "game": "Petit Planet (HoYoverse / v1.0.0 Global + Season of Snowfall S1)",
+  "verified_at": "2026-12-09",
   "license": "CC-BY-4.0",
-  "count": 17,
+  "count": 18,
   "items": [
     {
       "name": "Yunguo",
       "galaxy_wave": "Hexia · Launch",
-      "species": "Red Panda",
-      "role": "Cultivator (Farmer)",
-      "loved_gifts_and_notes": "Apple, Bamboo Log, Sunburst Carrots, Harvest Veggie Soup (+4 Bond); teaches Bamboo Apple Slushie",
+      "birthday": "Sep 19",
+      "species_role_and_talents": "Red Panda · Cultivator · Lv.5 Auto-Water · Lv.8 Crop Box",
+      "loved_gifts_and_notes": "Apple, Bamboo Log, Granny's Veggie Fried Rice, Bamboo Apple Slushie, Sunburst Carrots (avoid black/plastic)",
+      "giftable": true,
       "tags": [
         "hexia",
         "launch"
@@ -21,9 +22,10 @@
     {
       "name": "Isaki",
       "galaxy_wave": "Hexia · Launch",
-      "species": "Shiba Inu",
-      "role": "Battle Beetle Trainer",
-      "loved_gifts_and_notes": "Kabuto Beetle, Kabuto Rice Bun, Rustic Dog House (Size S clothes; avoid aquatic creatures)",
+      "birthday": "Jul 22",
+      "species_role_and_talents": "Shiba Inu · Beetle Trainer · Lv.8 Daily Beetle Battle",
+      "loved_gifts_and_notes": "Kabuto Beetle, Kabuto Rice Bun, Rustic Dog House, Golden Daikabutomaru Statue (Size S; avoid aquatic)",
+      "giftable": true,
       "tags": [
         "hexia",
         "launch"
@@ -33,9 +35,10 @@
     {
       "name": "Dorjelang",
       "galaxy_wave": "Hexia · Launch",
-      "species": "Bull",
-      "role": "Hatmaker",
-      "loved_gifts_and_notes": "Cloudherder's Hatmaking Chest, headwear & grilled dishes; gives wearable hats daily (avoid metal & beetles)",
+      "birthday": "May 2",
+      "species_role_and_talents": "Bull / Yak · Hatmaker · Lv.2+ Daily Hat Box",
+      "loved_gifts_and_notes": "Caterpillar Fungus Herbal Remedy, Cloudherder's Hatmaking Chest & headwear (avoid metal/beetles)",
+      "giftable": true,
       "tags": [
         "hexia",
         "launch"
@@ -45,9 +48,10 @@
     {
       "name": "Manna",
       "galaxy_wave": "Hexia · Launch",
-      "species": "Golden Snub-nosed Monkey",
-      "role": "Action Actor (Wing Chun)",
-      "loved_gifts_and_notes": "Fruit-based dishes, slippers, black/white & martial-arts decor (avoid cream dishes & recycling bins)",
+      "birthday": "Feb 22",
+      "species_role_and_talents": "Golden Monkey · Action Actor · Lv.6+ Wing Chun Sparring",
+      "loved_gifts_and_notes": "Peach Grove Master Wooden Dummy, Plum Blossom Poles, Professional Projector, fruit dishes (avoid cream/bins)",
+      "giftable": true,
       "tags": [
         "hexia",
         "launch"
@@ -56,22 +60,24 @@
     },
     {
       "name": "Heyu",
-      "galaxy_wave": "Hexia · Dec 11 Snowfall",
-      "species": "Red-Crowned Crane",
-      "role": "Hot Spring Innkeeper",
-      "loved_gifts_and_notes": "Crane of Longevity Calligraphy Set, Di San Xian, Leisurely Pause Tea Stove",
+      "galaxy_wave": "Hexia · Dec 11 S1",
+      "birthday": "Feb 15",
+      "species_role_and_talents": "Red-Crowned Crane · Innkeeper · S1 Travel Pass Keepsakes",
+      "loved_gifts_and_notes": "Preview: Crane of Longevity Calligraphy Set, Di San Xian, Leisurely Pause Tea Stove, Welcoming Pine Seed (avoid fish)",
+      "giftable": true,
       "tags": [
         "hexia",
         "snowfall"
       ],
-      "guide_url": "https://petitplanetdb.wiki/neighbors"
+      "guide_url": "https://petitplanetdb.wiki/neighbors/heyu"
     },
     {
       "name": "Msafiri",
       "galaxy_wave": "Taffeh · Launch",
-      "species": "Snow Leopard",
-      "role": "Adventure Guide",
-      "loved_gifts_and_notes": "Yellowbloom Potted Cactus, Spicy Potato & Cabbage Skillet, Grilled Sunset Perch, Smoked Trout",
+      "birthday": "Aug 8",
+      "species_role_and_talents": "Snow Leopard · Guide · Lv.5 Starsea Expedition Aid",
+      "loved_gifts_and_notes": "Yellowbloom Potted Cactus, Grainharvester's Haystacks, Tabby Cat Plushie, Sunny Orange Sneakers, Grilled Sunset Perch (avoid drinks/bathtubs)",
+      "giftable": true,
       "tags": [
         "taffeh",
         "launch"
@@ -81,9 +87,10 @@
     {
       "name": "Harpeno",
       "galaxy_wave": "Taffeh · Launch",
-      "species": "Harpy Eagle",
-      "role": "Starsea Route Patrol Officer",
-      "loved_gifts_and_notes": "Harborlight Signal Mood Light, Seafood Congee, Carapulcra Stew (avoid laptops & glass items)",
+      "birthday": "Dec 7",
+      "species_role_and_talents": "Harpy Eagle · Patrol Officer · Lv.6+ Starsea Traffic Quiz",
+      "loved_gifts_and_notes": "EV Charging Station, Harborlight Signal Mood Light, Charging Bookcase, Carapulcra Stew, Seafood Congee (avoid laptops/glass)",
+      "giftable": true,
       "tags": [
         "taffeh",
         "launch"
@@ -93,9 +100,10 @@
     {
       "name": "Tika",
       "galaxy_wave": "Taffeh · Launch",
-      "species": "Alpaca",
-      "role": "Agriculture Student",
-      "loved_gifts_and_notes": "Avocado (palta botany research), Mushroom Soup & fresh specialty crops",
+      "birthday": "Aug 16",
+      "species_role_and_talents": "Alpaca · Agriculture Student · Lv.4+ Wildgrass Collection",
+      "loved_gifts_and_notes": "Avocado, Fruit Fiesta Donut, Chic Black Cat-Eye Sunglasses, Avocuddle Planter Box, Mushroom Soup",
+      "giftable": true,
       "tags": [
         "taffeh",
         "launch"
@@ -104,22 +112,37 @@
     },
     {
       "name": "Medowlyn",
-      "galaxy_wave": "Norvanya · Dec 11 Snowfall",
-      "species": "Sheep",
-      "role": "Plushie Designer",
-      "loved_gifts_and_notes": "Cloudlet Cookies, Fluffy Clouds Plushie, Cloud Cotton",
+      "galaxy_wave": "Norvanya · Dec 11 S1",
+      "birthday": "Jul 5",
+      "species_role_and_talents": "Sheep · Plushie Designer · S1 Travel Pass Keepsakes",
+      "loved_gifts_and_notes": "Preview: Wildgrass (free forage!), Cloudlet Cookies, Sleepymoon Nightgown, Fluffy Clouds Plushie (avoid metal/spicy)",
+      "giftable": true,
       "tags": [
         "norvanya",
         "snowfall"
       ],
-      "guide_url": "https://petitplanetdb.wiki/neighbors"
+      "guide_url": "https://petitplanetdb.wiki/neighbors/medowlyn"
+    },
+    {
+      "name": "Rebella",
+      "galaxy_wave": "Norvanya · Dec 11 S1",
+      "birthday": "Feb 9",
+      "species_role_and_talents": "Snow Leopard · Gemsmith · S1 Travel Pass Keepsakes",
+      "loved_gifts_and_notes": "Preview: Goldflux Ore, BBQ Meatshrooms, Sea Urchin Lobster Bisque, Cloudlet Cookies",
+      "giftable": true,
+      "tags": [
+        "norvanya",
+        "snowfall"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors/rebella"
     },
     {
       "name": "Frostia",
       "galaxy_wave": "Norvanya · Post-Launch",
-      "species": "Fox",
-      "role": "Mystic Scholar",
-      "loved_gifts_and_notes": "Four Seasons Soup, Blissful Floral & Fruit Tea, Mushroom Soup, butterflies",
+      "birthday": "Sep 9",
+      "species_role_and_talents": "Fox · Mystic Scholar",
+      "loved_gifts_and_notes": "Beta-logged: Four Seasons Soup, Blissful Floral & Fruit Tea, Mushroom Soup, butterflies (avoid spicy)",
+      "giftable": true,
       "tags": [
         "norvanya",
         "postlaunch"
@@ -127,23 +150,12 @@
       "guide_url": "https://petitplanetdb.wiki/neighbors"
     },
     {
-      "name": "Rebella",
-      "galaxy_wave": "Norvanya · Dec 11 Snowfall",
-      "species": "Snow Leopard",
-      "role": "Gemsmith",
-      "loved_gifts_and_notes": "Goldflux Ore, BBQ Meatshrooms, Cloudlet Cookies, Sea Urchin Lobster Bisque",
-      "tags": [
-        "norvanya",
-        "snowfall"
-      ],
-      "guide_url": "https://petitplanetdb.wiki/neighbors"
-    },
-    {
       "name": "Nerina",
       "galaxy_wave": "Pashah · Post-Launch",
-      "species": "Jellyfish",
-      "role": "Composer",
-      "loved_gifts_and_notes": "Pashah galaxy melodic Neighbor with music & shore-aligned themes",
+      "birthday": "Jun 8",
+      "species_role_and_talents": "Jellyfish · Composer",
+      "loved_gifts_and_notes": "Post-launch Pashah Neighbor; teaches Tidal Wave Yogurt (Secret Blender recipe)",
+      "giftable": true,
       "tags": [
         "pashah",
         "postlaunch"
@@ -151,47 +163,64 @@
       "guide_url": "https://petitplanetdb.wiki/neighbors"
     },
     {
-      "name": "Esassani",
-      "galaxy_wave": "Starsea · Launch",
-      "species": "Pink Rabbit",
-      "role": "Starsea Racer & Chauffeur",
-      "loved_gifts_and_notes": "Guides your Starsea Voyages to uncharted Hexia, Taffeh & Norvanya islets; JP VA Misaki Kuno",
+      "name": "Glenn",
+      "galaxy_wave": "Home Planet · Launch",
+      "birthday": "May 1",
+      "species_role_and_talents": "Squirrel · Glenn's Goods",
+      "loved_gifts_and_notes": "Permanent NPC · Shopkeeper; Country-Style Congee & Sunlit Tomato Harvest Soup affinity",
+      "giftable": false,
       "tags": [
         "planet",
         "launch"
       ],
-      "guide_url": "https://petitplanetdb.wiki/neighbors"
+      "guide_url": "https://petitplanetdb.wiki/neighbors/glenn"
+    },
+    {
+      "name": "Elsasani (Esassani)",
+      "galaxy_wave": "Starsea · Launch",
+      "birthday": "Feb 14",
+      "species_role_and_talents": "Hare · Starsea Racer",
+      "loved_gifts_and_notes": "Permanent NPC · Pilots Starsea Voyages with Star Anchors; JP Misaki Kuno / EN Jackie Lastra · Profile →",
+      "giftable": false,
+      "tags": [
+        "planet",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors/esassani"
     },
     {
       "name": "Mobai",
       "galaxy_wave": "Home Planet · Launch",
-      "species": "Fluffy White Dog",
-      "role": "Life Coordinator (Loomi.co)",
-      "loved_gifts_and_notes": "Permanent Planet NPC; distributes Luca Water & Loomi permits, loves tea & baking",
+      "birthday": "Feb 19",
+      "species_role_and_talents": "Komondor Dog · Coordinator",
+      "loved_gifts_and_notes": "Permanent NPC · Loomi.co Housing Services, permits & Luca milestones · Profile →",
+      "giftable": false,
       "tags": [
         "planet",
         "launch"
       ],
-      "guide_url": "https://petitplanetdb.wiki/neighbors"
-    },
-    {
-      "name": "Glenn",
-      "galaxy_wave": "Home Planet · Launch",
-      "species": "Squirrel",
-      "role": "Shopkeeper (Glenn's Goods)",
-      "loved_gifts_and_notes": "Permanent Planet NPC; Country Style Congee, Sunlit Tomato Harvest Soup & Acorn Chestnuts",
-      "tags": [
-        "planet",
-        "launch"
-      ],
-      "guide_url": "https://petitplanetdb.wiki/neighbors"
+      "guide_url": "https://petitplanetdb.wiki/neighbors/mobai"
     },
     {
       "name": "Mors",
       "galaxy_wave": "Home Planet · Launch",
-      "species": "Ecologist Curator",
-      "role": "Omni-Gallery Curator",
-      "loved_gifts_and_notes": "Permanent Planet NPC; Seafood Congee affinity; settle every first catch here for Omni-Vouchers",
+      "birthday": "Dec 8",
+      "species_role_and_talents": "Ecologist · Omni-Gallery",
+      "loved_gifts_and_notes": "Permanent NPC · Donate 35 species for Giftarium & Omni-Vouchers; Seafood Congee affinity",
+      "giftable": false,
+      "tags": [
+        "planet",
+        "launch"
+      ],
+      "guide_url": "https://petitplanetdb.wiki/neighbors/mors"
+    },
+    {
+      "name": "Trixie",
+      "galaxy_wave": "Home Planet · Launch",
+      "birthday": "Apr 1",
+      "species_role_and_talents": "Resident NPC · Events",
+      "loved_gifts_and_notes": "Permanent Launch NPC (does not count toward Neighbor housing cap); JP Yume Miyamoto / EN Chelsea Krause · VA Cast →",
+      "giftable": false,
       "tags": [
         "planet",
         "launch"
@@ -201,9 +230,10 @@
     {
       "name": "Nalo",
       "galaxy_wave": "Galactic Bazaar · Launch",
-      "species": "Bazaar Café Host",
-      "role": "AI Café Host (Cafe Untamed)",
-      "loved_gifts_and_notes": "Conversational AI-powered café host at the Galactic Bazaar who remembers past chats",
+      "birthday": "—",
+      "species_role_and_talents": "Bazaar Café Host",
+      "loved_gifts_and_notes": "Optional conversational AI host at Cafe Untamed (opt-out toggle in settings) · AI FAQ →",
+      "giftable": false,
       "tags": [
         "planet",
         "launch"

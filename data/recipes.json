@@ -1,465 +1,2512 @@
 {
   "source": "Petit Planet DB",
-  "url": "https://petitplanetdb.wiki/",
-  "game": "Petit Planet (HoYoverse / v1.0.0 Global)",
-  "verified_at": "2026-12-06",
+  "url": "https://petitplanetdb.wiki/recipes",
+  "game": "Petit Planet (HoYoverse / v1.0.0 Global + Season of Snowfall S1)",
+  "verified_at": "2026-12-09",
   "license": "CC-BY-4.0",
-  "count": 35,
+  "count": 155,
+  "proficiency_tiers": {
+    "lv1": {
+      "proficiency": 0,
+      "sell_bonus_pct": 0
+    },
+    "lv2": {
+      "proficiency": 10,
+      "sell_bonus_pct": 10,
+      "perk": "Batch Cook"
+    },
+    "lv3": {
+      "proficiency": 50,
+      "sell_bonus_pct": 15,
+      "two_star_chance_pct": 10
+    },
+    "lv4_max": {
+      "proficiency": 100,
+      "sell_bonus_pct": 20,
+      "two_star_chance_pct": 15
+    }
+  },
+  "scope_note": "155 verified cookbook dishes (+ 9 Freestyle & 4 Mystery = 165 full client list)",
   "items": [
     {
-      "dish": "Aromatic Fruit Tea",
-      "station_category": "Cooking Pot · Drink",
-      "ingredients": "2× Any Fruit (e.g. Plum)",
-      "utility": "+55 Strength",
-      "best_use": "Early StarDash orders & cheap energy",
-      "tags": [
-        "tea",
-        "pot"
-      ],
-      "est_lv1_base_dough": 120,
-      "est_raw_cost_dough": 95
-    },
-    {
+      "id": 2010024,
+      "slug": "blissful-floral-fruit-tea",
       "dish": "Blissful Floral & Fruit Tea",
-      "station_category": "Cooking Pot · Drink",
-      "ingredients": "1× Flower + 1× Fruit",
-      "utility": "Stamina & Pre-Reg Item",
-      "best_use": "Fast early crafting & cozy gifting",
+      "station_category": "Cooking Pot · from Chef Level 1 · Drink · Simple",
+      "ingredients": "Fruit / Flower + Flower",
+      "quality": "Uncommon",
+      "utility": "+30 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
       "tags": [
-        "tea",
-        "pot"
-      ],
-      "est_lv1_base_dough": 135,
-      "est_raw_cost_dough": 105
+        "pot",
+        "simple"
+      ]
     },
     {
-      "dish": "Bamboo Apple Slushie",
-      "station_category": "Blender · Drink",
-      "ingredients": "Bamboo + Apple",
-      "utility": "Refreshing Stamina Drink",
-      "best_use": "Taught by Yunguo (Hexia)",
-      "tags": [
-        "tea",
-        "blender"
-      ],
-      "est_lv1_base_dough": 160,
-      "est_raw_cost_dough": 130
-    },
-    {
-      "dish": "Berry Rice Delight",
-      "station_category": "Blender · Drink",
-      "ingredients": "1× Fruit + 1× Grain",
-      "utility": "Quick Stamina Blend",
-      "best_use": "Easy fruit/grain harvest converter",
-      "tags": [
-        "tea",
-        "blender"
-      ],
-      "est_lv1_base_dough": 145,
-      "est_raw_cost_dough": 115
-    },
-    {
-      "dish": "Sunlit Tomato Harvest Soup",
-      "station_category": "Cooking Pot · Soup",
-      "ingredients": "2× Tomato + 1× Carrot",
-      "utility": "Hearty Energy Soup",
-      "best_use": "Loved gift for Glenn",
-      "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 210,
-      "est_raw_cost_dough": 180
-    },
-    {
-      "dish": "Four Seasons Soup",
-      "station_category": "Cooking Pot · Soup",
-      "ingredients": "1× Plum + 1× Turnip",
-      "utility": "Seasonal Energy Soup",
-      "best_use": "Favored gift for Frostia",
-      "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 195,
-      "est_raw_cost_dough": 165
-    },
-    {
-      "dish": "Mushroom Soup",
-      "station_category": "Cooking Pot · Soup",
-      "ingredients": "2× Lumina Mushroom",
-      "utility": "+95 Strength",
-      "best_use": "High stamina restore; favored by Tika & Frostia",
-      "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 240,
-      "est_raw_cost_dough": 210
-    },
-    {
-      "dish": "Mushroom & Fish Broth",
-      "station_category": "Cooking Pot · Broth",
-      "ingredients": "1× Mushroom + 1× Fish",
-      "utility": "Balanced Broth",
-      "best_use": "Turns surplus common catches into energy",
-      "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 200,
-      "est_raw_cost_dough": 170
-    },
-    {
-      "dish": "Sea Urchin Lobster Bisque",
-      "station_category": "Cooking Pot · Soup",
-      "ingredients": "Sea Urchin + Lobster (Seafood)",
-      "utility": "Premium Sell Dish",
-      "best_use": "Loved gift for Rebella; high Lv. 6 sell target",
-      "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 340,
-      "est_raw_cost_dough": 290
-    },
-    {
-      "dish": "Seafood Congee",
-      "station_category": "Cooking Pot · Congee",
-      "ingredients": "1× Beach Clam / Seafood + 1× Rice",
-      "utility": "+75 Strength",
-      "best_use": "Loved gift for Harpeno & Mors",
-      "tags": [
-        "congee",
-        "pot"
-      ],
-      "est_lv1_base_dough": 185,
-      "est_raw_cost_dough": 160
-    },
-    {
-      "dish": "Country Style Congee",
-      "station_category": "Cooking Pot · Congee",
-      "ingredients": "1× Rice + 1× Potato",
+      "id": 2010025,
+      "slug": "chromabloom-melon-tea",
+      "dish": "Chromabloom Melon Tea",
+      "station_category": "Cooking Pot · from Chef Level 6 · Drink · Signature",
+      "ingredients": "Melon + Flower + Melon",
+      "quality": "Rare",
       "utility": "+70 Strength",
-      "best_use": "Budget staple; Loved gift (+4 Bond) for Glenn",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
       "tags": [
-        "congee",
-        "pot"
-      ],
-      "est_lv1_base_dough": 150,
-      "est_raw_cost_dough": 125
+        "pot",
+        "signature"
+      ]
     },
     {
-      "dish": "Baked Rice Pudding",
-      "station_category": "Oven · Dessert",
-      "ingredients": "2× Rice",
-      "utility": "Grants Mighty Strike I buff",
-      "best_use": "Useful before heavy ore/tree gathering runs",
+      "id": 2010026,
+      "slug": "aromatic-fruit-tea",
+      "dish": "Aromatic Fruit Tea",
+      "station_category": "Cooking Pot · from Chef Level 1 · Drink · Simple",
+      "ingredients": "Fruit + Fruit",
+      "quality": "Uncommon",
+      "utility": "+30 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
       "tags": [
-        "congee",
-        "oven"
-      ],
-      "est_lv1_base_dough": 175,
-      "est_raw_cost_dough": 145
+        "pot",
+        "simple"
+      ]
     },
     {
-      "dish": "Kabuto Rice Bun",
-      "station_category": "Cooking Pot · Bun / Snack",
-      "ingredients": "1× Rice + 1× Onion",
-      "utility": "Quick Field Snack",
-      "best_use": "Loved gift for Isaki",
-      "tags": [
-        "congee",
-        "pot"
-      ],
-      "est_lv1_base_dough": 140,
-      "est_raw_cost_dough": 115
-    },
-    {
-      "dish": "Veggie Stir-Fry",
-      "station_category": "Cooking Pot · Main",
-      "ingredients": "Assorted Farm Vegetables",
-      "utility": "Daily Farm Surplus Dish",
-      "best_use": "Uses daily Glenn seed harvests efficiently",
-      "tags": [
-        "main",
-        "pot"
-      ],
-      "est_lv1_base_dough": 165,
-      "est_raw_cost_dough": 135
-    },
-    {
-      "dish": "Fried Fish & Tomato Pizza",
-      "station_category": "Oven · Main / Platter",
-      "ingredients": "Fish + Tomato + Grain (Wheat)",
-      "utility": "+60 Strength · High-Tier Platter",
-      "best_use": "Strong Proficiency Lv. 6 Dough earner",
-      "tags": [
-        "main",
-        "oven"
-      ],
-      "est_lv1_base_dough": 290,
-      "est_raw_cost_dough": 245
-    },
-    {
-      "dish": "Cloud-Froth Wheat Milk",
-      "station_category": "Blender · Drink",
-      "ingredients": "1× Grain [Rare] + 1× Milk",
-      "utility": "+50 Strength · Quick Tilling I",
-      "best_use": "Speeds up large farm planting sessions",
-      "tags": [
-        "tea",
-        "blender"
-      ],
-      "est_lv1_base_dough": 190,
-      "est_raw_cost_dough": 155
-    },
-    {
-      "dish": "Tranquil Fruity Rice Brew",
-      "station_category": "Blender · Drink",
-      "ingredients": "1× Rice + 1× Fruit",
-      "utility": "Cozy Stamina Brew",
-      "best_use": "Easy Hexia/Taffeh orchard + rice blend",
-      "tags": [
-        "tea",
-        "blender"
-      ],
-      "est_lv1_base_dough": 150,
-      "est_raw_cost_dough": 120
-    },
-    {
-      "dish": "Veggie Rice Yogurt",
-      "station_category": "Blender · Drink",
-      "ingredients": "1× Rice + 1× Vegetable",
-      "utility": "+35 Strength",
-      "best_use": "Everyday garden harvest Blender recipe",
-      "tags": [
-        "tea",
-        "blender"
-      ],
-      "est_lv1_base_dough": 140,
-      "est_raw_cost_dough": 115
-    },
-    {
-      "dish": "Vibrant Veggie Juice",
-      "station_category": "Blender · Drink",
-      "ingredients": "Red Fruit + Green Vegetable + Yellow Fruit",
-      "utility": "+50 Strength",
-      "best_use": "Colorful 3-ingredient stamina drink",
-      "tags": [
-        "tea",
-        "blender"
-      ],
-      "est_lv1_base_dough": 185,
-      "est_raw_cost_dough": 155
-    },
-    {
-      "dish": "Homestyle Blend",
-      "station_category": "Blender · Base Drink",
-      "ingredients": "2× Plant or 2× Animal Ingredient",
-      "utility": "Generic Freestyle Blend",
-      "best_use": "Fallback result for unlisted Blender combos (Rare / Dreamy tiers with Purple / Gold inputs)",
-      "tags": [
-        "tea",
-        "blender"
-      ],
-      "est_lv1_base_dough": 110,
-      "est_raw_cost_dough": 90
-    },
-    {
-      "dish": "Wheat Cake",
-      "station_category": "Oven · Dessert",
-      "ingredients": "1× Grain (Wheat) + 1× Egg",
-      "utility": "+35 Strength",
-      "best_use": "Simple early Oven dessert & StarDash staple",
-      "tags": [
-        "congee",
-        "oven"
-      ],
-      "est_lv1_base_dough": 150,
-      "est_raw_cost_dough": 125
-    },
-    {
-      "dish": "Cream Cheese Garlic Bun",
-      "station_category": "Oven · Signature",
-      "ingredients": "1× Garlic [Rare] + 1× Grain + 1× Milk",
-      "utility": "+50 Strength · Quick Tilling II",
-      "best_use": "Upgraded farming speed buff for big crop plots",
-      "tags": [
-        "main",
-        "oven"
-      ],
-      "est_lv1_base_dough": 225,
-      "est_raw_cost_dough": 185
-    },
-    {
-      "dish": "Dreamy Miracle Garlic Lobster",
-      "station_category": "Oven · Signature Platter",
-      "ingredients": "Lobster + Vegetable + Garlic + Shellfish",
-      "utility": "+140 Strength · Lightfoot III",
-      "best_use": "Top-tier stamina & movement speed feast",
-      "tags": [
-        "main",
-        "oven"
-      ],
-      "est_lv1_base_dough": 420,
-      "est_raw_cost_dough": 350
-    },
-    {
-      "dish": "Homestyle Mixed Grill",
-      "station_category": "Oven · Base Bake",
-      "ingredients": "2× Plant or 2× Animal Ingredient",
-      "utility": "Generic Freestyle Bake",
-      "best_use": "Fallback result for unlisted Oven combos (Rare / Dreamy tiers with Purple / Gold inputs)",
-      "tags": [
-        "main",
-        "oven"
-      ],
-      "est_lv1_base_dough": 115,
-      "est_raw_cost_dough": 95
-    },
-    {
+      "id": 2010027,
+      "slug": "catch-of-the-day-soup",
       "dish": "Catch of the Day Soup",
-      "station_category": "Cooking Pot · Soup",
-      "ingredients": "2× Any Fish",
+      "station_category": "Cooking Pot · from Chef Level 1 · Soup · Simple",
+      "ingredients": "Fish + Fish",
+      "quality": "Uncommon",
       "utility": "+40 Strength",
-      "best_use": "Converts surplus common fish catches into stamina",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
       "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 155,
-      "est_raw_cost_dough": 130
+        "pot",
+        "simple"
+      ]
     },
     {
-      "dish": "Full Sail Shrimp & Fish Soup",
-      "station_category": "Cooking Pot · Soup",
-      "ingredients": "1× Saltwater Fish + 1× Shrimp",
-      "utility": "Coastal Stamina Soup",
-      "best_use": "Uses ocean catches & beachcombed shrimp",
+      "id": 2010028,
+      "slug": "steamed-seafood",
+      "dish": "Steamed Seafood",
+      "station_category": "Cooking Pot · from Chef Level 2 · Stew · Simple",
+      "ingredients": "Seafood + Seafood",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
       "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 210,
-      "est_raw_cost_dough": 175
+        "pot",
+        "simple"
+      ]
     },
     {
-      "dish": "Bamboo Infused Fish Soup",
-      "station_category": "Cooking Pot · Soup",
-      "ingredients": "Bamboo Shoot + Vegetable + Fish",
-      "utility": "+80 Strength · Angler's Strength I",
-      "best_use": "Strong fishing-buff soup for long coastal runs",
+      "id": 2010029,
+      "slug": "veggie-stir-fry",
+      "dish": "Veggie Stir-Fry",
+      "station_category": "Cooking Pot · from Chef Level 3 · Stir-Fry · Simple",
+      "ingredients": "Vegetables + Vegetables",
+      "quality": "Uncommon",
+      "utility": "+40 Strength · Power Spread I",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
       "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 245,
-      "est_raw_cost_dough": 205
+        "pot",
+        "simple"
+      ]
     },
     {
-      "dish": "Fruit-Infused Fish Stew",
-      "station_category": "Cooking Pot · Stew",
-      "ingredients": "1× Fruit + 1× Fish [Purple Quality]",
-      "utility": "+70 Strength · Angler's Strength I",
-      "best_use": "Great pre-fishing buff dish with rare fish",
-      "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 230,
-      "est_raw_cost_dough": 195
-    },
-    {
-      "dish": "Carrot & Meat Stew",
-      "station_category": "Cooking Pot · Stew",
-      "ingredients": "1× Carrot [Rare] + 1× Meat",
-      "utility": "+50 Strength · Mighty Strike I",
-      "best_use": "Alternative Pot dish for Mighty Strike gathering buff",
-      "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 200,
-      "est_raw_cost_dough": 165
-    },
-    {
-      "dish": "Braised Hodgepodge",
-      "station_category": "Cooking Pot · Stew",
-      "ingredients": "Mushroom + Corn + Vegetable",
-      "utility": "+70 Strength · Quick Tilling I",
-      "best_use": "Hearty garden stew with farm-tilling speed bonus",
-      "tags": [
-        "soup",
-        "pot"
-      ],
-      "est_lv1_base_dough": 215,
-      "est_raw_cost_dough": 180
-    },
-    {
-      "dish": "Forager's Salad",
-      "station_category": "Cooking Pot · Salad",
-      "ingredients": "1× Fruit or Flower + 1× Mushroom",
-      "utility": "+35 Strength",
-      "best_use": "Zero-farming forage dish for Day-1 exploration",
-      "tags": [
-        "main",
-        "pot"
-      ],
-      "est_lv1_base_dough": 130,
-      "est_raw_cost_dough": 105
-    },
-    {
+      "id": 2010030,
+      "slug": "grain-porridge",
       "dish": "Grain Porridge",
-      "station_category": "Cooking Pot · Main / Congee",
-      "ingredients": "2× Any Grain (Rice / Wheat)",
-      "utility": "+40 Strength · Mighty Strike I",
-      "best_use": "Cheapest Pot recipe granting Mighty Strike I",
+      "station_category": "Cooking Pot · from Chef Level 2 · Main Dish · Simple",
+      "ingredients": "Grains + Grains",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
       "tags": [
-        "congee",
-        "pot"
-      ],
-      "est_lv1_base_dough": 145,
-      "est_raw_cost_dough": 120
+        "pot",
+        "simple"
+      ]
     },
     {
-      "dish": "Chilled Fruit Noodles",
-      "station_category": "Cooking Pot · Main",
-      "ingredients": "1× Fruit + 1× Wheat",
-      "utility": "+60 Strength · Power Spread I",
-      "best_use": "Area-gathering buff for wood & orchard runs",
+      "id": 2010031,
+      "slug": "seabreeze-lobster-stew",
+      "dish": "Seabreeze Lobster Stew",
+      "station_category": "Cooking Pot · from Chef Level 8 · Stew · Banquet",
+      "ingredients": "Lobster + Freshwater Fish + Shellfish + Mushroom",
+      "quality": "Rare",
+      "utility": "+120 Strength · Angler's Strength II",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
       "tags": [
-        "main",
-        "pot"
-      ],
-      "est_lv1_base_dough": 195,
-      "est_raw_cost_dough": 160
+        "pot",
+        "banquet"
+      ]
     },
     {
-      "dish": "Blueberry Peach Bun",
-      "station_category": "Cooking Pot · Dessert / Bun",
-      "ingredients": "1× Wheat + 1× Blue Fruit",
-      "utility": "+80 Strength · Power Spread I",
-      "best_use": "High-stamina fruit bun with gathering spread buff",
+      "id": 2010032,
+      "slug": "tomato-lobster-bisque",
+      "dish": "Tomato Lobster Bisque",
+      "station_category": "Cooking Pot · from Chef Level 3 · Soup · Simple",
+      "ingredients": "Tomato + Lobster",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
       "tags": [
-        "congee",
-        "pot"
-      ],
-      "est_lv1_base_dough": 225,
-      "est_raw_cost_dough": 190
+        "pot",
+        "simple"
+      ]
     },
     {
+      "id": 2010033,
+      "slug": "field-orchard-salad",
+      "dish": "Field & Orchard Salad",
+      "station_category": "Cooking Pot · from Chef Level 7 · Main Dish · Signature",
+      "ingredients": "Fruit + Cucumber + Carrot",
+      "quality": "Uncommon",
+      "utility": "+60 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010034,
+      "slug": "country-style-congee",
+      "dish": "Country-Style Congee",
+      "station_category": "Cooking Pot · from Chef Level 3 · Main Dish · Simple",
+      "ingredients": "Vegetables + Grains",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010035,
+      "slug": "jumbo-fish-temaki",
+      "dish": "Jumbo Fish Temaki",
+      "station_category": "Cooking Pot · from Chef Level 5 · Main Dish · Signature",
+      "ingredients": "Saltwater Fish + Vegetables + Rice",
+      "quality": "Rare",
+      "utility": "+90 Strength · Quick Tilling II",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010036,
+      "slug": "crab-clam-stir-fry",
       "dish": "Crab & Clam Stir-Fry",
-      "station_category": "Cooking Pot · Stir-Fry",
-      "ingredients": "1× Crab / Hermit Crab + 1× Shellfish",
-      "utility": "Shoreline Seafood Main",
-      "best_use": "Uses excess beachcombed crabs & clams after Mors settling",
+      "station_category": "Cooking Pot · from Chef Level 2 · Stir-Fry · Simple",
+      "ingredients": "Crab + Shellfish",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
       "tags": [
-        "main",
-        "pot"
-      ],
-      "est_lv1_base_dough": 195,
-      "est_raw_cost_dough": 165
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010037,
+      "slug": "full-sail-shrimp-fish-soup",
+      "dish": "Full Sail Shrimp & Fish Soup",
+      "station_category": "Cooking Pot · from Chef Level 2 · Soup · Simple",
+      "ingredients": "Saltwater Fish + Shrimp",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010038,
+      "slug": "dreamy-coast-seafood-feast",
+      "dish": "Dreamy Coast Seafood Feast",
+      "station_category": "Cooking Pot · from Chef Level 8 · Stir-Fry · Banquet",
+      "ingredients": "Shrimp + Fish + Vegetables + Mushroom",
+      "quality": "Stellar",
+      "utility": "+170 Strength · Lightfoot III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010039,
+      "slug": "shellfish-congee",
+      "dish": "Shellfish Congee",
+      "station_category": "Cooking Pot · from Chef Level 3 · Main Dish · Simple",
+      "ingredients": "Shellfish + Grains",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010040,
+      "slug": "urchin-shell-steamed-egg",
+      "dish": "Urchin Shell Steamed Egg",
+      "station_category": "Cooking Pot · from Chef Level 7 · Stir-Fry · Signature",
+      "ingredients": "Sea Urchin + Crab",
+      "quality": "Rare",
+      "utility": "+70 Strength · Lightfoot I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010041,
+      "slug": "mushroom-fish-broth",
+      "dish": "Mushroom & Fish Broth",
+      "station_category": "Cooking Pot · from Chef Level 2 · Soup · Simple",
+      "ingredients": "Mushroom + Fish",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010042,
+      "slug": "seafood-congee",
+      "dish": "Seafood Congee",
+      "station_category": "Cooking Pot · from Chef Level 2 · Main Dish · Simple",
+      "ingredients": "Seafood + Grains",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010043,
+      "slug": "hearty-mixed-stew",
+      "dish": "Hearty Mixed Stew",
+      "station_category": "Cooking Pot · from Chef Level 6 · Stir-Fry · Signature",
+      "ingredients": "Mushroom + Corn + Vegetables",
+      "quality": "Rare",
+      "utility": "+70 Strength · Quick Tilling I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010044,
+      "slug": "rainbow-fruit-rice-bowl",
+      "dish": "Rainbow Fruit Rice Bowl",
+      "station_category": "Cooking Pot · from Chef Level 8 · Main Dish · Banquet",
+      "ingredients": "Yellow Fruit + Green Fruit + Red Fruit + Grains",
+      "quality": "Rare",
+      "utility": "+110 Strength · Spreading Joy II, Spreading Joy II",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010045,
+      "slug": "crystal-glazed-fish-with-rice",
+      "dish": "Crystal-Glazed Fish with Rice",
+      "station_category": "Cooking Pot · from Chef Level 5 · Main Dish · Signature",
+      "ingredients": "Freshwater Fish + Rice + Vegetables",
+      "quality": "Rare",
+      "utility": "+90 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010046,
+      "slug": "tomato-braised-fish",
+      "dish": "Tomato Braised Fish",
+      "station_category": "Cooking Pot · from Chef Level 2 · Stir-Fry · Simple",
+      "ingredients": "Tomato + Freshwater Fish",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010047,
+      "slug": "dreamy-garden-s-bounty-feast",
+      "dish": "Dreamy Garden's Bounty Feast",
+      "station_category": "Cooking Pot · from Chef Level 7 · Stir-Fry · Signature",
+      "ingredients": "Vegetables + Flower",
+      "quality": "Stellar",
+      "utility": "+140 Strength · Quick Tilling II",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010048,
+      "slug": "floral-melon-pie",
+      "dish": "Floral Melon Pie",
+      "station_category": "Oven · from Chef Level 6 · Dessert · Signature",
+      "ingredients": "Melon + Wheat + Flower",
+      "quality": "Rare",
+      "utility": "+70 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010049,
+      "slug": "fruit-infused-fish-stew",
+      "dish": "Fruit-Infused Fish Stew",
+      "station_category": "Cooking Pot · from Chef Level 3 · Stew · Simple",
+      "ingredients": "Fruit + Fish",
+      "quality": "Rare",
+      "utility": "+70 Strength · Angler's Strength I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010050,
+      "slug": "dreamy-ruby-emerald-fish-feast",
+      "dish": "Dreamy Ruby & Emerald Fish Feast",
+      "station_category": "Cooking Pot · from Chef Level 8 · Stew · Banquet",
+      "ingredients": "Freshwater Fish + Green Vegetable + Red Vegetable",
+      "quality": "Stellar",
+      "utility": "+140 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010051,
+      "slug": "dreamy-shellfish-seafood-platter",
+      "dish": "Dreamy Shellfish & Seafood Platter",
+      "station_category": "Oven · from Chef Level 8 · Stew · Banquet",
+      "ingredients": "Lobster + Mushroom + Crab + Shellfish",
+      "quality": "Stellar",
+      "utility": "+170 Strength · Lightfoot III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010052,
+      "slug": "simmered-fish-and-bamboo-soup",
+      "dish": "Simmered Fish and Bamboo Soup",
+      "station_category": "Cooking Pot · from Chef Level 6 · Soup · Signature",
+      "ingredients": "Vegetables + Fish",
+      "quality": "Rare",
+      "utility": "+80 Strength · Angler's Strength I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010053,
+      "slug": "shrimp-fish-tempura",
+      "dish": "Shrimp & Fish Tempura",
+      "station_category": "Cooking Pot · from Chef Level 5 · Fried Food · Signature",
+      "ingredients": "Fish + Grains + Shrimp",
+      "quality": "Rare",
+      "utility": "+80 Strength · Angler's Strength I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010054,
+      "slug": "rare-crab-spring-bamboo-broth",
+      "dish": "Rare Crab & Spring Bamboo Broth",
+      "station_category": "Cooking Pot · from Chef Level 6 · Soup · Signature",
+      "ingredients": "Crab",
+      "quality": "Rare",
+      "utility": "+80 Strength · Mighty Strike I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010055,
+      "slug": "dreamy-fish-trio",
+      "dish": "Dreamy Fish Trio",
+      "station_category": "Cooking Pot · from Chef Level 7 · Fried Food · Signature",
+      "ingredients": "Saltwater Fish + Mushroom + Tomato",
+      "quality": "Stellar",
+      "utility": "+130 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010056,
+      "slug": "bamboo-apple-slushie",
+      "dish": "Bamboo Apple Slushie",
+      "station_category": "Cooking Pot · Dessert · Secret",
+      "ingredients": "Fruit",
+      "quality": "Rare",
+      "utility": "+60 Strength · Mighty Strike I",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010057,
+      "slug": "kabuto-rice-bun",
+      "dish": "Kabuto Rice Bun",
+      "station_category": "Cooking Pot · Dessert · Secret",
+      "ingredients": "Rice + Fruit",
+      "quality": "Rare",
+      "utility": "+80 Strength",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010058,
+      "slug": "bbq-meatshrooms",
+      "dish": "BBQ Meatshrooms",
+      "station_category": "Cooking Pot · Fried Food · Secret",
+      "ingredients": "Mushroom + Seafood",
+      "quality": "Rare",
+      "utility": "+90 Strength",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010059,
+      "slug": "caterpillar-fungus-herbal-remedy",
+      "dish": "Caterpillar Fungus Herbal Remedy",
+      "station_category": "Cooking Pot · Stew · Secret",
+      "ingredients": "Mushroom + Vegetables",
+      "quality": "Rare",
+      "utility": "+80 Strength · Power Spread I",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010060,
+      "slug": "glistening-fruit-pie",
+      "dish": "Glistening Fruit Pie",
+      "station_category": "Oven · Dessert · Secret",
+      "ingredients": "Wheat + Fruit",
+      "quality": "Rare",
+      "utility": "+80 Strength",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010061,
+      "slug": "tomato-bamboo-shoot-borscht",
+      "dish": "Tomato & Bamboo Shoot Borscht",
+      "station_category": "Cooking Pot · from Chef Level 7 · Stew · Signature",
+      "ingredients": "Tomato + Potato",
+      "quality": "Rare",
+      "utility": "+70 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010062,
+      "slug": "granny-s-veggie-fried-rice",
+      "dish": "Granny's Veggie Fried Rice",
+      "station_category": "Cooking Pot · from Chef Level 8 · Main Dish · Banquet",
+      "ingredients": "Carrot + Tomato + Cabbage + Grains",
+      "quality": "Rare",
+      "utility": "+110 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010063,
+      "slug": "dreamy-fresh-catch-sushi",
+      "dish": "Dreamy Fresh-Catch Sushi",
+      "station_category": "Cooking Pot · from Chef Level 8 · Main Dish · Banquet",
+      "ingredients": "Fish + Rice + Rice + Vegetables",
+      "quality": "Stellar",
+      "utility": "+180 Strength · Angler's Strength III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010064,
+      "slug": "homestyle-claypot-medley",
+      "dish": "Homestyle Claypot Medley",
+      "station_category": "Cooking Pot · Stew · Simple",
+      "ingredients": "Veggie / Meat Dish + Veggie / Meat Dish",
+      "quality": "Uncommon",
+      "utility": "+30 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010065,
+      "slug": "mushroom-soup",
+      "dish": "Mushroom Soup",
+      "station_category": "Cooking Pot · from Chef Level 1 · Soup · Simple",
+      "ingredients": "Mushroom + Mushroom",
+      "quality": "Uncommon",
+      "utility": "+30 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010066,
+      "slug": "rare-claypot-medley",
+      "dish": "Rare Claypot Medley",
+      "station_category": "Cooking Pot · Stew · Simple",
+      "ingredients": "Veggie Meat Dish + Veggie / Meat Dish",
+      "quality": "Rare",
+      "utility": "+50 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010067,
+      "slug": "dreamy-claypot-medley",
+      "dish": "Dreamy Claypot Medley",
+      "station_category": "Cooking Pot · Stew · Simple",
+      "ingredients": "Veggie Meat Dish + Veggie / Meat Dish",
+      "quality": "Stellar",
+      "utility": "+110 Strength · Lightfoot II",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010068,
+      "slug": "carapulcra-stew",
+      "dish": "Carapulcra Stew",
+      "station_category": "Cooking Pot · Stew · Secret",
+      "ingredients": "Meat Dish + Grains",
+      "quality": "Rare",
+      "utility": "+90 Strength · Quick Tilling II",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010069,
+      "slug": "waffle-fruit-tea",
+      "dish": "Waffle Fruit Tea",
+      "station_category": "Cooking Pot · Drink · Secret",
+      "ingredients": "Wheat + Fruit",
+      "quality": "Uncommon",
+      "utility": "+35 Strength",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010072,
+      "slug": "baa-rilliant-cake",
+      "dish": "Baa-rilliant Cake",
+      "station_category": "Cooking Pot · Dessert · Secret",
+      "ingredients": "Fruit + Rice",
+      "quality": "Uncommon",
+      "utility": "+50 Strength",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010073,
+      "slug": "net-fortune-braised-fish",
+      "dish": "Net Fortune Braised Fish",
+      "station_category": "Cooking Pot · Soup · Secret",
+      "ingredients": "Fish + Rice",
+      "quality": "Uncommon",
+      "utility": "+60 Strength",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010074,
+      "slug": "pineapple-risotto",
+      "dish": "Pineapple Risotto",
+      "station_category": "Cooking Pot · from Chef Level 4 · Main Dish · Simple",
+      "ingredients": "Pineapple + Grains",
+      "quality": "Rare",
+      "utility": "+60 Strength · Quick Tilling I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010075,
+      "slug": "di-san-xian",
+      "dish": "Di San Xian",
+      "station_category": "Cooking Pot · Stir-Fry · Secret",
+      "ingredients": "Potato + Eggplant + Pepper",
+      "quality": "Rare",
+      "utility": "+80 Strength",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010076,
+      "slug": "sea-urchin-lobster-bisque",
+      "dish": "Sea Urchin Lobster Bisque",
+      "station_category": "Cooking Pot · from Chef Level 2 · Soup · Simple",
+      "ingredients": "Sea Urchin + Lobster",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010077,
+      "slug": "carrot-meat-stew",
+      "dish": "Carrot & Meat Stew",
+      "station_category": "Cooking Pot · from Chef Level 4 · Stew · Simple",
+      "ingredients": "Carrot",
+      "quality": "Rare",
+      "utility": "+50 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010078,
+      "slug": "spicy-smashatouille-rice",
+      "dish": "Spicy Smashatouille Rice",
+      "station_category": "Cooking Pot · from Chef Level 6 · Main Dish · Signature",
+      "ingredients": "Eggplant + Pepper + Rice",
+      "quality": "Rare",
+      "utility": "+70 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010079,
+      "slug": "golden-jade-salad",
+      "dish": "Golden Jade Salad",
+      "station_category": "Cooking Pot · from Chef Level 6 · Main Dish · Signature",
+      "ingredients": "Tomato + Cucumber + Cabbage",
+      "quality": "Rare",
+      "utility": "+80 Strength · Power Spread I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010080,
+      "slug": "pitaya-berry-bowl",
+      "dish": "Pitaya Berry Bowl",
+      "station_category": "Cooking Pot · from Chef Level 7 · Dessert · Signature",
+      "ingredients": "Dragon Fruit + Blueberry",
+      "quality": "Uncommon",
+      "utility": "+50 Strength · Spreading Joy I",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010081,
+      "slug": "dreamy-urchin-jungle-feast",
+      "dish": "Dreamy Urchin Jungle Feast",
+      "station_category": "Cooking Pot · from Chef Level 8 · Main Dish · Banquet",
+      "ingredients": "Vegetables + Fruit + Potato + Sea Urchin",
+      "quality": "Stellar",
+      "utility": "+150 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010082,
+      "slug": "dreamy-carrot-borscht",
+      "dish": "Dreamy Carrot Borscht",
+      "station_category": "Cooking Pot · from Chef Level 9 · Soup · Banquet",
+      "ingredients": "Potato + Tomato + Carrot",
+      "quality": "Stellar",
+      "utility": "+170 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010083,
+      "slug": "dreamy-eggplant-meatball-feast",
+      "dish": "Dreamy Eggplant Meatball Feast",
+      "station_category": "Cooking Pot · from Chef Level 9 · Fried Food · Banquet",
+      "ingredients": "Mushroom + Eggplant",
+      "quality": "Stellar",
+      "utility": "+170 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010084,
+      "slug": "dreamy-golden-fried-rice",
+      "dish": "Dreamy Golden Fried Rice",
+      "station_category": "Cooking Pot · from Chef Level 9 · Main Dish · Banquet",
+      "ingredients": "Vegetables + Rice",
+      "quality": "Stellar",
+      "utility": "+170 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010085,
+      "slug": "dreamy-cabbage-spring-rolls",
+      "dish": "Dreamy Cabbage Spring Rolls",
+      "station_category": "Cooking Pot · from Chef Level 9 · Main Dish · Banquet",
+      "ingredients": "Vegetables + Cabbage",
+      "quality": "Stellar",
+      "utility": "+160 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010086,
+      "slug": "dreamy-volcano-seafood-rice",
+      "dish": "Dreamy Volcano Seafood Rice",
+      "station_category": "Cooking Pot · from Chef Level 9 · Main Dish · Banquet",
+      "ingredients": "Seafood + Vegetables + Rice + Pepper",
+      "quality": "Stellar",
+      "utility": "+190 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010087,
+      "slug": "dreamy-all-in-one-taco",
+      "dish": "Dreamy All-in-One Taco",
+      "station_category": "Cooking Pot · from Chef Level 9 · Main Dish · Banquet",
+      "ingredients": "Shrimp + Vegetables + Corn",
+      "quality": "Stellar",
+      "utility": "+180 Strength · Lightfoot III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010088,
+      "slug": "dreamy-light-salad",
+      "dish": "Dreamy Light Salad",
+      "station_category": "Cooking Pot · from Chef Level 9 · Main Dish · Banquet",
+      "ingredients": "Pepper + Shrimp + Cucumber",
+      "quality": "Stellar",
+      "utility": "+180 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010089,
+      "slug": "dreamy-chili-garlic-crab-pot",
+      "dish": "Dreamy Chili-Garlic Crab Pot",
+      "station_category": "Cooking Pot · from Chef Level 8 · Stew · Banquet",
+      "ingredients": "Garlic + Pepper + Crab",
+      "quality": "Stellar",
+      "utility": "+190 Strength · Lightfoot III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010090,
+      "slug": "chakalaka-clam-chowder",
+      "dish": "Chakalaka Clam Chowder",
+      "station_category": "Cooking Pot · from Chef Level 5 · Soup · Signature",
+      "ingredients": "Pepper + Vegetables + Shellfish",
+      "quality": "Rare",
+      "utility": "+80 Strength · Quick Tilling I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010091,
+      "slug": "steamed-eggs-with-meat-patty",
+      "dish": "Steamed Eggs with Meat Patty",
+      "station_category": "Cooking Pot · from Chef Level 4 · Soup · Simple",
+      "ingredients": "",
+      "quality": "Uncommon",
+      "utility": "+35 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010092,
+      "slug": "spicy-salsa-wrap",
+      "dish": "Spicy Salsa Wrap",
+      "station_category": "Cooking Pot · from Chef Level 5 · Main Dish · Signature",
+      "ingredients": "Pepper + Grains",
+      "quality": "Rare",
+      "utility": "+70 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010093,
+      "slug": "mount-veggie-mash",
+      "dish": "Mount Veggie Mash",
+      "station_category": "Cooking Pot · from Chef Level 4 · Main Dish · Simple",
+      "ingredients": "Potato + Vegetables",
+      "quality": "Rare",
+      "utility": "+60 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010094,
+      "slug": "forager-s-salad",
+      "dish": "Forager's Salad",
+      "station_category": "Cooking Pot · from Chef Level 1 · Main Dish · Simple",
+      "ingredients": "Fruit / Flower + Mushroom",
+      "quality": "Uncommon",
+      "utility": "+35 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010095,
+      "slug": "mille-feuille-cabbage-pot",
+      "dish": "Mille-Feuille Cabbage Pot",
+      "station_category": "Cooking Pot · from Chef Level 6 · Soup · Signature",
+      "ingredients": "Cabbage + Garlic",
+      "quality": "Rare",
+      "utility": "+60 Strength · Quick Tilling I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010096,
+      "slug": "fruity-seafood-laksa",
+      "dish": "Fruity Seafood Laksa",
+      "station_category": "Cooking Pot · from Chef Level 2 · Stir-Fry · Simple",
+      "ingredients": "Fruit + Seafood",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010097,
+      "slug": "citrus-peach-bun",
+      "dish": "Citrus Peach Bun",
+      "station_category": "Cooking Pot · Dessert · Secret",
+      "ingredients": "Wheat + Yellow Fruit",
+      "quality": "Rare",
+      "utility": "+80 Strength · Power Spread I",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010098,
+      "slug": "pandan-peach-bun",
+      "dish": "Pandan Peach Bun",
+      "station_category": "Cooking Pot · Dessert · Secret",
+      "ingredients": "Wheat + Green Fruit",
+      "quality": "Rare",
+      "utility": "+80 Strength · Quick Tilling I",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010099,
+      "slug": "blueberry-peach-bun",
+      "dish": "Blueberry Peach Bun",
+      "station_category": "Cooking Pot · Dessert · Secret",
+      "ingredients": "Wheat + Blue Fruit",
+      "quality": "Rare",
+      "utility": "+80 Strength · Power Spread I",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010100,
+      "slug": "dazzling-juice",
+      "dish": "Dazzling Juice",
+      "station_category": "Blender · from Chef Level 3 · Drink · Simple",
+      "ingredients": "Fruit + Fruit",
+      "quality": "Uncommon",
+      "utility": "+30 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010101,
+      "slug": "fruity-wheat-milk",
+      "dish": "Fruity Wheat Milk",
+      "station_category": "Blender · from Chef Level 5 · Drink · Signature",
+      "ingredients": "Fruit + Wheat",
+      "quality": "Rare",
+      "utility": "+60 Strength · Spreading Joy I, Spreading Joy I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010102,
+      "slug": "tranquil-fruity-rice-brew",
+      "dish": "Tranquil Fruity Rice Brew",
+      "station_category": "Blender · from Chef Level 3 · Drink · Simple",
+      "ingredients": "Fruit + Grains",
+      "quality": "Uncommon",
+      "utility": "+35 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010103,
+      "slug": "fruit-veggie-juice",
+      "dish": "Fruit & Veggie Juice",
+      "station_category": "Blender · from Chef Level 3 · Drink · Simple",
+      "ingredients": "Fruit + Vegetables",
+      "quality": "Uncommon",
+      "utility": "+35 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010104,
+      "slug": "cloud-froth-wheat-milk",
+      "dish": "Cloud-Froth Wheat Milk",
+      "station_category": "Blender · from Chef Level 4 · Drink · Simple",
+      "ingredients": "Grains",
+      "quality": "Rare",
+      "utility": "+50 Strength · Quick Tilling I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010105,
+      "slug": "hexian-rice-wheat-milk",
+      "dish": "Hexian Rice & Wheat Milk",
+      "station_category": "Blender · from Chef Level 5 · Drink · Signature",
+      "ingredients": "Wheat + Rice",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010106,
+      "slug": "prime-veggie-wheat-blend",
+      "dish": "Prime Veggie Wheat Blend",
+      "station_category": "Blender · from Chef Level 5 · Drink · Signature",
+      "ingredients": "Wheat + Vegetables + Wheat",
+      "quality": "Rare",
+      "utility": "+70 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010107,
+      "slug": "hexian-fruity-rice-drink",
+      "dish": "Hexian Fruity Rice Drink",
+      "station_category": "Blender · from Chef Level 6 · Drink · Signature",
+      "ingredients": "Rice",
+      "quality": "Uncommon",
+      "utility": "+50 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010108,
+      "slug": "veggie-rice-yogurt",
+      "dish": "Veggie Rice Yogurt",
+      "station_category": "Blender · from Chef Level 3 · Drink · Simple",
+      "ingredients": "Rice + Vegetables",
+      "quality": "Uncommon",
+      "utility": "+35 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010109,
+      "slug": "vibrant-veggie-juice",
+      "dish": "Vibrant Veggie Juice",
+      "station_category": "Blender · from Chef Level 5 · Drink · Signature",
+      "ingredients": "Red Fruit + Green Vegetable + Yellow Fruit",
+      "quality": "Uncommon",
+      "utility": "+50 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010110,
+      "slug": "tidal-wave-yogurt",
+      "dish": "Tidal Wave Yogurt",
+      "station_category": "Blender · Drink · Secret",
+      "ingredients": "Fruit + Shellfish",
+      "quality": "Rare",
+      "utility": "+90 Strength",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010111,
+      "slug": "hexian-fruit-blend",
+      "dish": "Hexian Fruit Blend",
+      "station_category": "Blender · from Chef Level 6 · Drink · Signature",
+      "ingredients": "Melon",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010112,
+      "slug": "floral-fruit-claypot-milk",
+      "dish": "Floral Fruit Claypot Milk",
+      "station_category": "Blender · from Chef Level 4 · Drink · Simple",
+      "ingredients": "Fruit / Flower",
+      "quality": "Uncommon",
+      "utility": "+35 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010113,
+      "slug": "dragon-fruit-mango-yogurt",
+      "dish": "Dragon Fruit & Mango Yogurt",
+      "station_category": "Blender · from Chef Level 7 · Drink · Signature",
+      "ingredients": "Dragon Fruit",
+      "quality": "Rare",
+      "utility": "+60 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010114,
+      "slug": "pinecarrot-blaze",
+      "dish": "Pinecarrot Blaze",
+      "station_category": "Blender · from Chef Level 4 · Drink · Simple",
+      "ingredients": "Pineapple + Carrot",
+      "quality": "Uncommon",
+      "utility": "+35 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010115,
+      "slug": "berry-bloom-milk",
+      "dish": "Berry Bloom Milk",
+      "station_category": "Blender · from Chef Level 6 · Drink · Signature",
+      "ingredients": "Strawberry + Flower",
+      "quality": "Rare",
+      "utility": "+60 Strength · Spreading Joy I, Spreading Joy I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010116,
+      "slug": "dreamy-passionfruit-splash",
+      "dish": "Dreamy Passionfruit Splash",
+      "station_category": "Blender · from Chef Level 9 · Drink · Banquet",
+      "ingredients": "Blueberry + Melon + Passion Fruit",
+      "quality": "Stellar",
+      "utility": "+170 Strength · Power Spread II",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010117,
+      "slug": "dreamy-sugarberry-juice",
+      "dish": "Dreamy Sugarberry Juice",
+      "station_category": "Blender · from Chef Level 9 · Drink · Banquet",
+      "ingredients": "Strawberry + Blueberry + Melon",
+      "quality": "Stellar",
+      "utility": "+170 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010118,
+      "slug": "orchard-party-no-1",
+      "dish": "Orchard Party No. 1",
+      "station_category": "Blender · from Chef Level 8 · Drink · Banquet",
+      "ingredients": "",
+      "quality": "Uncommon",
+      "utility": "+60 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010119,
+      "slug": "taffean-fruit-blend",
+      "dish": "Taffean Fruit Blend",
+      "station_category": "Blender · from Chef Level 6 · Drink · Signature",
+      "ingredients": "",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010300,
+      "slug": "fruit-crusted-baked-fish",
+      "dish": "Fruit-Crusted Baked Fish",
+      "station_category": "Oven · from Chef Level 4 · Grilled Dish · Simple",
+      "ingredients": "Fruit + Fish",
+      "quality": "Rare",
+      "utility": "+70 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010301,
+      "slug": "seared-seafood-platter",
+      "dish": "Seared Seafood Platter",
+      "station_category": "Oven · from Chef Level 5 · Grilled Dish · Signature",
+      "ingredients": "Saltwater Fish + Shrimp + Shellfish",
+      "quality": "Rare",
+      "utility": "+80 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010302,
+      "slug": "pineapple-fish-skewers",
+      "dish": "Pineapple Fish Skewers",
+      "station_category": "Oven · from Chef Level 4 · Grilled Dish · Simple",
+      "ingredients": "Fish + Pineapple",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010303,
+      "slug": "fried-fish-tomato-pizza",
+      "dish": "Fried Fish & Tomato Pizza",
+      "station_category": "Oven · from Chef Level 5 · Main Dish · Signature",
+      "ingredients": "Tomato + Fish + Wheat",
+      "quality": "Uncommon",
+      "utility": "+60 Strength · Angler's Strength I",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010304,
+      "slug": "fish-baked-clay-pot-rice",
+      "dish": "Fish Baked Clay Pot Rice",
+      "station_category": "Oven · from Chef Level 4 · Main Dish · Simple",
+      "ingredients": "Fish + Grains",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010305,
+      "slug": "grilled-fish-veggies",
+      "dish": "Grilled Fish & Veggies",
+      "station_category": "Oven · from Chef Level 4 · Grilled Dish · Simple",
+      "ingredients": "Freshwater Fish + Vegetables",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010306,
+      "slug": "dreamy-grilled-shrimp-with-fruit",
+      "dish": "Dreamy Grilled Shrimp with Fruit",
+      "station_category": "Oven · from Chef Level 8 · Grilled Dish · Banquet",
+      "ingredients": "Fruit + Shrimp + Shrimp",
+      "quality": "Stellar",
+      "utility": "+140 Strength · Lightfoot II",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010307,
+      "slug": "seaside-skewers",
+      "dish": "Seaside Skewers",
+      "station_category": "Oven · from Chef Level 5 · Grilled Dish · Signature",
+      "ingredients": "Seafood + Fruit",
+      "quality": "Rare",
+      "utility": "+70 Strength · Lightfoot I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010308,
+      "slug": "ocean-breeze-pizza",
+      "dish": "Ocean Breeze Pizza",
+      "station_category": "Oven · from Chef Level 7 · Main Dish · Signature",
+      "ingredients": "Seafood + Vegetables + Wheat",
+      "quality": "Rare",
+      "utility": "+110 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010309,
+      "slug": "seafood-clay-pot-rice",
+      "dish": "Seafood Clay Pot Rice",
+      "station_category": "Oven · from Chef Level 4 · Main Dish · Simple",
+      "ingredients": "Seafood + Grains",
+      "quality": "Rare",
+      "utility": "+70 Strength · Lightfoot I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010310,
+      "slug": "dreamy-miracle-garlic-lobster",
+      "dish": "Dreamy Miracle Garlic Lobster",
+      "station_category": "Oven · from Chef Level 7 · Grilled Dish · Signature",
+      "ingredients": "Lobster + Vegetables + Garlic",
+      "quality": "Stellar",
+      "utility": "+140 Strength · Lightfoot III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010311,
+      "slug": "sizzling-mixed-fruit-skewers",
+      "dish": "Sizzling Mixed Fruit Skewers",
+      "station_category": "Oven · from Chef Level 4 · Grilled Dish · Simple",
+      "ingredients": "Fruit + Fruit",
+      "quality": "Uncommon",
+      "utility": "+30 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010312,
+      "slug": "strawberry-shortcake",
+      "dish": "Strawberry Shortcake",
+      "station_category": "Oven · from Chef Level 6 · Dessert · Signature",
+      "ingredients": "Wheat + Strawberry",
+      "quality": "Uncommon",
+      "utility": "+50 Strength · Spreading Joy I, Spreading Joy I",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010313,
+      "slug": "fruity-rice-cake-trio",
+      "dish": "Fruity Rice Cake Trio",
+      "station_category": "Oven · from Chef Level 8 · Dessert · Banquet",
+      "ingredients": "Rice + Green Fruit + Red Fruit + Yellow Fruit",
+      "quality": "Rare",
+      "utility": "+100 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010314,
+      "slug": "mushroom-fruit-veggie-skewers",
+      "dish": "Mushroom, Fruit & Veggie Skewers",
+      "station_category": "Oven · from Chef Level 5 · Grilled Dish · Signature",
+      "ingredients": "Mushroom + Vegetables + Fruit",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010315,
+      "slug": "wheat-cake",
+      "dish": "Wheat Cake",
+      "station_category": "Oven · from Chef Level 4 · Dessert · Simple",
+      "ingredients": "Grains",
+      "quality": "Uncommon",
+      "utility": "+35 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010316,
+      "slug": "steamed-rice-cake",
+      "dish": "Steamed Rice Cake",
+      "station_category": "Oven · from Chef Level 5 · Dessert · Signature",
+      "ingredients": "Grains + Rice",
+      "quality": "Uncommon",
+      "utility": "+50 Strength · Spreading Joy I",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010317,
+      "slug": "garden-fresh-pizza",
+      "dish": "Garden Fresh Pizza",
+      "station_category": "Oven · from Chef Level 6 · Main Dish · Signature",
+      "ingredients": "Mushroom + Wheat + Cucumber",
+      "quality": "Uncommon",
+      "utility": "+60 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010318,
+      "slug": "baked-rice-pudding",
+      "dish": "Baked Rice Pudding",
+      "station_category": "Oven · from Chef Level 4 · Dessert · Simple",
+      "ingredients": "Rice",
+      "quality": "Uncommon",
+      "utility": "+35 Strength · Mighty Strike I",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010319,
+      "slug": "tricolor-veggie-rice-bake",
+      "dish": "Tricolor Veggie Rice Bake",
+      "station_category": "Oven · from Chef Level 8 · Main Dish · Banquet",
+      "ingredients": "Grains + Green Vegetable + Red Vegetable + Yellow Vegetable",
+      "quality": "Rare",
+      "utility": "+110 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010320,
+      "slug": "seasonal-veggie-bbq-party",
+      "dish": "Seasonal Veggie BBQ Party",
+      "station_category": "Oven · from Chef Level 8 · Grilled Dish · Banquet",
+      "ingredients": "Potato + Tomato + Carrot + Cucumber",
+      "quality": "Rare",
+      "utility": "+100 Strength · Quick Tilling II",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010321,
+      "slug": "campfire-grilled-fish",
+      "dish": "Campfire-Grilled Fish",
+      "station_category": "Oven · Grilled Dish · Secret",
+      "ingredients": "Fish + Fish",
+      "quality": "Rare",
+      "utility": "+90 Strength · Angler's Strength II",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010322,
+      "slug": "cloudlet-cookies",
+      "dish": "Cloudlet Cookies",
+      "station_category": "Oven · Dessert · Secret",
+      "ingredients": "Wheat",
+      "quality": "Rare",
+      "utility": "+70 Strength · Spreading Joy II, Spreading Joy II",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010323,
+      "slug": "fruit-fiesta-donut",
+      "dish": "Fruit Fiesta Donut",
+      "station_category": "Oven · Dessert · Secret",
+      "ingredients": "Wheat + Fruit",
+      "quality": "Rare",
+      "utility": "+80 Strength · Spreading Joy II",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010324,
+      "slug": "tomato-potato-cakes",
+      "dish": "Tomato Potato Cakes",
+      "station_category": "Oven · from Chef Level 4 · Fried Food · Simple",
+      "ingredients": "Potato + Tomato",
+      "quality": "Uncommon",
+      "utility": "+35 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010325,
+      "slug": "fruity-popcorn",
+      "dish": "Fruity Popcorn",
+      "station_category": "Oven · from Chef Level 5 · Dessert · Signature",
+      "ingredients": "Corn + Red Fruit + Yellow Fruit",
+      "quality": "Uncommon",
+      "utility": "+50 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010326,
+      "slug": "crimson-tassel-peach-bun",
+      "dish": "Crimson Tassel Peach Bun",
+      "station_category": "Oven · Dessert · Secret",
+      "ingredients": "Wheat + Red Fruit",
+      "quality": "Rare",
+      "utility": "+80 Strength · Power Spread I",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010327,
+      "slug": "blueberry-souffle",
+      "dish": "Blueberry Souffle",
+      "station_category": "Oven · from Chef Level 7 · Dessert · Signature",
+      "ingredients": "Blueberry + Wheat",
+      "quality": "Rare",
+      "utility": "+70 Strength · Quick Tilling I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010328,
+      "slug": "dreamy-strawberry-shortcake",
+      "dish": "Dreamy Strawberry Shortcake",
+      "station_category": "Oven · from Chef Level 9 · Dessert · Banquet",
+      "ingredients": "Wheat + Strawberry",
+      "quality": "Stellar",
+      "utility": "+170 Strength · Mighty Strike III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010329,
+      "slug": "dreamy-cottage-pie",
+      "dish": "Dreamy Cottage Pie",
+      "station_category": "Oven · from Chef Level 9 · Dessert · Banquet",
+      "ingredients": "Grains + Potato",
+      "quality": "Stellar",
+      "utility": "+180 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010330,
+      "slug": "dreamy-pineapple-lava-tart",
+      "dish": "Dreamy Pineapple Lava Tart",
+      "station_category": "Oven · from Chef Level 9 · Dessert · Banquet",
+      "ingredients": "Wheat + Pineapple",
+      "quality": "Stellar",
+      "utility": "+180 Strength · Power Spread III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010331,
+      "slug": "dreamy-dragon-lava-cake",
+      "dish": "Dreamy Dragon Lava Cake",
+      "station_category": "Oven · from Chef Level 9 · Dessert · Banquet",
+      "ingredients": "Wheat + Dragon Fruit",
+      "quality": "Stellar",
+      "utility": "+180 Strength · Power Spread III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010332,
+      "slug": "dreamy-wheatstack-burger",
+      "dish": "Dreamy Wheatstack Burger",
+      "station_category": "Oven · from Chef Level 9 · Main Dish · Banquet",
+      "ingredients": "Cabbage + Wheat",
+      "quality": "Stellar",
+      "utility": "+170 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010333,
+      "slug": "dreamy-minced-garlic-seafood-platter",
+      "dish": "Dreamy Minced Garlic Seafood Platter",
+      "station_category": "Oven · from Chef Level 9 · Grilled Dish · Banquet",
+      "ingredients": "Lobster + Seafood + Crab + Garlic",
+      "quality": "Stellar",
+      "utility": "+170 Strength · Lightfoot III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010334,
+      "slug": "dreamy-stargazy-blueberry-pie",
+      "dish": "Dreamy Stargazy Blueberry Pie",
+      "station_category": "Oven · from Chef Level 9 · Dessert · Banquet",
+      "ingredients": "Fish + Wheat + Shellfish + Blueberry",
+      "quality": "Stellar",
+      "utility": "+170 Strength · Mighty Strike III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010335,
+      "slug": "crispy-stuffed-eggplant",
+      "dish": "Crispy Stuffed Eggplant",
+      "station_category": "Oven · from Chef Level 6 · Fried Food · Signature",
+      "ingredients": "Eggplant + Grains",
+      "quality": "Uncommon",
+      "utility": "+45 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010336,
+      "slug": "cream-cheese-garlic-bun",
+      "dish": "Cream Cheese Garlic Bun",
+      "station_category": "Oven · from Chef Level 7 · Dessert · Signature",
+      "ingredients": "Garlic + Grains",
+      "quality": "Rare",
+      "utility": "+50 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010340,
+      "slug": "gingerbread-cookie",
+      "dish": "Gingerbread Cookie",
+      "station_category": "Oven · Dessert · Secret",
+      "ingredients": "Wheat",
+      "quality": "Uncommon",
+      "utility": "+50 Strength",
+      "unlock_note": "Secret recipe",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "secret"
+      ]
+    },
+    {
+      "id": 2010500,
+      "slug": "hearty-fish-veggie-ramen",
+      "dish": "Hearty Fish & Veggie Ramen",
+      "station_category": "Cooking Pot · from Chef Level 5 · Main Dish · Signature",
+      "ingredients": "Fish + Vegetables + Wheat",
+      "quality": "Rare",
+      "utility": "+90 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010501,
+      "slug": "seafood-combo-noodle-soup",
+      "dish": "Seafood Combo Noodle Soup",
+      "station_category": "Cooking Pot · from Chef Level 3 · Main Dish · Simple",
+      "ingredients": "Seafood + Wheat",
+      "quality": "Rare",
+      "utility": "+70 Strength · Lightfoot I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010502,
+      "slug": "spicy-lobster-soup",
+      "dish": "Spicy Lobster Soup",
+      "station_category": "Cooking Pot · from Chef Level 6 · Stew · Signature",
+      "ingredients": "Fruit + Pepper + Lobster",
+      "quality": "Rare",
+      "utility": "+90 Strength · Lightfoot II",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "signature"
+      ]
+    },
+    {
+      "id": 2010503,
+      "slug": "chilled-fruit-noodles",
+      "dish": "Chilled Fruit Noodles",
+      "station_category": "Cooking Pot · from Chef Level 4 · Main Dish · Simple",
+      "ingredients": "Fruit + Wheat",
+      "quality": "Rare",
+      "utility": "+60 Strength · Power Spread I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010504,
+      "slug": "four-seasons-soup",
+      "dish": "Four Seasons Soup",
+      "station_category": "Cooking Pot · from Chef Level 4 · Soup · Simple",
+      "ingredients": "Fruit + Vegetables",
+      "quality": "Rare",
+      "utility": "+50 Strength · Quick Tilling I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010505,
+      "slug": "spring-noodle-soup",
+      "dish": "Spring Noodle Soup",
+      "station_category": "Cooking Pot · from Chef Level 3 · Main Dish · Simple",
+      "ingredients": "Wheat + Wheat",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010506,
+      "slug": "rice-cake-noodles-with-veggies-mushrooms",
+      "dish": "Rice Cake Noodles with Veggies & Mushrooms",
+      "station_category": "Cooking Pot · from Chef Level 8 · Main Dish · Banquet",
+      "ingredients": "Wheat + Rice + Mushroom + Vegetables",
+      "quality": "Uncommon",
+      "utility": "+80 Strength · Mighty Strike I",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2010507,
+      "slug": "veggie-soba",
+      "dish": "Veggie Soba",
+      "station_category": "Cooking Pot · from Chef Level 3 · Main Dish · Simple",
+      "ingredients": "Wheat + Vegetables",
+      "quality": "Uncommon",
+      "utility": "+40 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "simple"
+      ]
+    },
+    {
+      "id": 2010508,
+      "slug": "dreamy-tomato-noodle-soup",
+      "dish": "Dreamy Tomato Noodle Soup",
+      "station_category": "Cooking Pot · from Chef Level 9 · Main Dish · Banquet",
+      "ingredients": "Garlic + Wheat + Tomato",
+      "quality": "Stellar",
+      "utility": "+190 Strength · Quick Tilling III",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "pot",
+        "banquet"
+      ]
+    },
+    {
+      "id": 2040010,
+      "slug": "homestyle-blend",
+      "dish": "Homestyle Blend",
+      "station_category": "Blender · Drink · Simple",
+      "ingredients": "Veggie / Meat Dish + Veggie / Meat Dish",
+      "quality": "Uncommon",
+      "utility": "+30 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "simple"
+      ]
+    },
+    {
+      "id": 2040011,
+      "slug": "rare-blend",
+      "dish": "Rare Blend",
+      "station_category": "Blender · Drink · Simple",
+      "ingredients": "Veggie Meat Dish + Veggie / Meat Dish",
+      "quality": "Rare",
+      "utility": "+50 Strength · Mighty Strike I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "simple"
+      ]
+    },
+    {
+      "id": 2040012,
+      "slug": "dreamy-blend",
+      "dish": "Dreamy Blend",
+      "station_category": "Blender · Drink · Simple",
+      "ingredients": "Veggie Meat Dish + Veggie / Meat Dish",
+      "quality": "Stellar",
+      "utility": "+110 Strength · Power Spread II",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "blender",
+        "simple"
+      ]
+    },
+    {
+      "id": 2040013,
+      "slug": "homestyle-mixed-grill",
+      "dish": "Homestyle Mixed Grill",
+      "station_category": "Oven · Grilled Dish · Simple",
+      "ingredients": "Veggie / Meat Dish + Veggie / Meat Dish",
+      "quality": "Uncommon",
+      "utility": "+30 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 10,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2040014,
+      "slug": "rare-mixed-grill",
+      "dish": "Rare Mixed Grill",
+      "station_category": "Oven · Grilled Dish · Simple",
+      "ingredients": "Veggie Meat Dish + Veggie / Meat Dish",
+      "quality": "Rare",
+      "utility": "+50 Strength · Angler's Strength I",
+      "unlock_note": "",
+      "base_floor_dough": 20,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2040015,
+      "slug": "dreamy-mixed-grill",
+      "dish": "Dreamy Mixed Grill",
+      "station_category": "Oven · Grilled Dish · Simple",
+      "ingredients": "Veggie Meat Dish + Veggie / Meat Dish",
+      "quality": "Stellar",
+      "utility": "+110 Strength · Quick Tilling II",
+      "unlock_note": "",
+      "base_floor_dough": 50,
+      "dynamic_pricing": true,
+      "tags": [
+        "oven",
+        "simple"
+      ]
+    },
+    {
+      "id": 2040020,
+      "slug": "miracle-feast-stew",
+      "dish": "Miracle Feast Stew",
+      "station_category": "Stew · Miracle Feast",
+      "ingredients": "",
+      "quality": "Stellar",
+      "utility": "+180 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 200,
+      "dynamic_pricing": false,
+      "tags": [
+        "miracle",
+        "feast"
+      ]
+    },
+    {
+      "id": 2040021,
+      "slug": "miracle-feast-mega-skewer",
+      "dish": "Miracle Feast Mega Skewer",
+      "station_category": "Grilled Dish · Miracle Feast",
+      "ingredients": "",
+      "quality": "Stellar",
+      "utility": "+180 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 200,
+      "dynamic_pricing": false,
+      "tags": [
+        "miracle",
+        "feast"
+      ]
+    },
+    {
+      "id": 2040022,
+      "slug": "miracle-feast-bountiful-rice",
+      "dish": "Miracle Feast Bountiful Rice",
+      "station_category": "Main Dish · Miracle Feast",
+      "ingredients": "",
+      "quality": "Stellar",
+      "utility": "+180 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 200,
+      "dynamic_pricing": false,
+      "tags": [
+        "miracle",
+        "feast"
+      ]
+    },
+    {
+      "id": 2040023,
+      "slug": "miracle-feast-blazing-stir-fry",
+      "dish": "Miracle Feast Blazing Stir-Fry",
+      "station_category": "Stir-Fry · Miracle Feast",
+      "ingredients": "",
+      "quality": "Stellar",
+      "utility": "+180 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 200,
+      "dynamic_pricing": false,
+      "tags": [
+        "miracle",
+        "feast"
+      ]
+    },
+    {
+      "id": 2040024,
+      "slug": "miracle-feast-dessert-tower",
+      "dish": "Miracle Feast Dessert Tower",
+      "station_category": "Dessert · Miracle Feast",
+      "ingredients": "",
+      "quality": "Stellar",
+      "utility": "+180 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 200,
+      "dynamic_pricing": false,
+      "tags": [
+        "miracle",
+        "feast"
+      ]
+    },
+    {
+      "id": 2040025,
+      "slug": "miracle-feast-claypot-soup",
+      "dish": "Miracle Feast Claypot Soup",
+      "station_category": "Soup · Miracle Feast",
+      "ingredients": "",
+      "quality": "Stellar",
+      "utility": "+180 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 200,
+      "dynamic_pricing": false,
+      "tags": [
+        "miracle",
+        "feast"
+      ]
+    },
+    {
+      "id": 2040026,
+      "slug": "miracle-feast-golden-fry-bowl",
+      "dish": "Miracle Feast Golden Fry Bowl",
+      "station_category": "Fried Food · Miracle Feast",
+      "ingredients": "",
+      "quality": "Stellar",
+      "utility": "+180 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 200,
+      "dynamic_pricing": false,
+      "tags": [
+        "miracle",
+        "feast"
+      ]
+    },
+    {
+      "id": 2040027,
+      "slug": "miracle-feast-barrel-punch",
+      "dish": "Miracle Feast Barrel Punch",
+      "station_category": "Drink · Miracle Feast",
+      "ingredients": "",
+      "quality": "Stellar",
+      "utility": "+180 Strength",
+      "unlock_note": "",
+      "base_floor_dough": 200,
+      "dynamic_pricing": false,
+      "tags": [
+        "miracle",
+        "feast"
+      ]
     }
   ]
 }

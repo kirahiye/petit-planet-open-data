@@ -1,15 +1,16 @@
-﻿character,species,role,wave,galaxy,jp_va,en_va
-Mobai,Komondor Dog,Planet Coordinator,Launch,Home Planet,Chikahiro Kobayashi (小林親弘),TBA
-Esassani,Hare,Starsea Racer & Guide,Launch,Home Planet,Misaki Kuno (久野美咲),TBA
-Glenn,Squirrel,Shopkeeper (Glenn's Goods),Launch,Home Planet,Ikumi Hasegawa (長谷川育美),Kendell Byrd
-Mors,Ecologist,Omni-Gallery Curator,Launch,Home Planet,Makoto Furukawa (古川慎),John Patneaude
-Yunguo,Red Panda,Cultivator,Launch,Hexia,Hinaki Yano (矢野妃菜喜),Suzie Yeung
-Isaki,Shiba Inu,Beetle Trainer,Launch,Hexia,Shinnosuke Tokudome (徳留慎乃佑),TBA
-Dorjelang,Bull,Hatmaker,Launch,Hexia,Ryota Takeuchi (竹内良太),TBA
-Manna,Golden Snub-Nosed Monkey,Action Actor,Launch,Hexia,Kana Hishikawa (菱川花菜),TBA
-Msafiri,Snow Leopard / Caracal,Adventure Guide,Launch,Taffeh,Futo Hamagami (濱上風音),TBA
-Harpeno,Harpy Eagle,Starsea Patrol Officer,Launch,Taffeh,Ayaka Fukuhara (福原綾香),TBA
-Tika,Alpaca,Agriculture Student,Launch,Taffeh,Sumire Uesaka (上坂すみれ),TBA
-Heyu,Red-Crowned Crane,Hot Spring Innkeeper,Dec 11 Snowfall (S1),Hexia,Shouhei Komatsu (小松昌平),Howard Wang
-Medowlyn,Sheep,Plushie Designer,Dec 11 Snowfall (S1),Norvanya,Takako Tanaka (田中貴子),TBA
-Rebella,Snow Leopard,Gemsmith,Dec 11 Snowfall (S1),Norvanya,Makoto Koichi (小市眞琴),Amber Lee Connors
+﻿character,species,role,wave,galaxy,jp_va,en_va,guide_url
+Mobai,Komondor Dog,Planet Coordinator,Launch,Home Planet,Chikahiro Kobayashi (小林親弘),TBA,https://petitplanetdb.wiki/neighbors/mobai
+Esassani (Elsasani),Hare,Starsea Racer & Guide,Launch,Home Planet,Misaki Kuno (久野美咲),Jackie Lastra,https://petitplanetdb.wiki/neighbors/esassani
+Glenn,Squirrel,Shopkeeper (Glenn's Goods),Launch,Home Planet,Ikumi Hasegawa (長谷川育美),Kendell Byrd,https://petitplanetdb.wiki/neighbors/glenn
+Mors,Ecologist,Omni-Gallery Curator,Launch,Home Planet,Makoto Furukawa (古川慎),John Patneaude,https://petitplanetdb.wiki/neighbors/mors
+Trixie,Resident NPC,Home Planet & Events,Launch,Home Planet,Yume Miyamoto (宮本侑芽),Chelsea Krause,https://petitplanetdb.wiki/neighbors
+Yunguo,Red Panda,Cultivator,Launch,Hexia,Hinaki Yano (矢野妃菜喜),Suzie Yeung,https://petitplanetdb.wiki/neighbors/yunguo
+Isaki,Shiba Inu,Beetle Trainer,Launch,Hexia,Shinnosuke Tokudome (徳留慎乃佑),Lily Emil Lammers,https://petitplanetdb.wiki/neighbors/isaki
+Dorjelang,Bull,Hatmaker,Launch,Hexia,Ryota Takeuchi (竹内良太),Cory Yee,https://petitplanetdb.wiki/neighbors/dorjelang
+Manna,Golden Snub-Nosed Monkey,Action Actor,Launch,Hexia,Hana Hishikawa (菱川花菜),Suzie Yeung,https://petitplanetdb.wiki/neighbors/manna
+Msafiri,Snow Leopard / Caracal,Adventure Guide,Launch,Taffeh,Futo Hamagami (濱上風音),TBA,https://petitplanetdb.wiki/neighbors/msafiri
+Harpeno,Harpy Eagle,Starsea Patrol Officer,Launch,Taffeh,Ayaka Fukuhara (福原綾香),Laura Welsh,https://petitplanetdb.wiki/neighbors/harpeno
+Tika,Alpaca,Agriculture Student,Launch,Taffeh,Sumire Uesaka (上坂すみれ),TBA,https://petitplanetdb.wiki/neighbors/tika
+Heyu,Red-Crowned Crane,Hot Spring Innkeeper,Dec 11 Snowfall (S1),Hexia,Shouhei Komatsu (小松昌平),Howard Wang,https://petitplanetdb.wiki/neighbors/heyu
+Medowlyn,Sheep,Plushie Designer,Dec 11 Snowfall (S1),Norvanya,Takako Tanaka (田中貴子),TBA,https://petitplanetdb.wiki/neighbors/medowlyn
+Rebella,Snow Leopard,Gemsmith,Dec 11 Snowfall (S1),Norvanya,Makoto Koichi (小市眞琴),Amber Lee Connors,https://petitplanetdb.wiki/neighbors/rebella

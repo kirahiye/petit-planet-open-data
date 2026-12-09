@@ -1,10 +1,10 @@
 {
   "source": "Petit Planet DB",
-  "url": "https://petitplanetdb.wiki/",
-  "game": "Petit Planet (HoYoverse / v1.0.0 Global)",
-  "verified_at": "2026-12-06",
+  "url": "https://petitplanetdb.wiki/voice-actors",
+  "game": "Petit Planet (HoYoverse / v1.0.0 Global + Season of Snowfall S1)",
+  "verified_at": "2026-12-09",
   "license": "CC-BY-4.0",
-  "count": 14,
+  "count": 15,
   "items": [
     {
       "character": "Mobai",
@@ -13,16 +13,18 @@
       "wave": "Launch",
       "galaxy": "Home Planet",
       "jp_va": "Chikahiro Kobayashi (小林親弘)",
-      "en_va": "TBA"
+      "en_va": "TBA",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/mobai"
     },
     {
-      "character": "Esassani",
+      "character": "Esassani (Elsasani)",
       "species": "Hare",
       "role": "Starsea Racer & Guide",
       "wave": "Launch",
       "galaxy": "Home Planet",
       "jp_va": "Misaki Kuno (久野美咲)",
-      "en_va": "TBA"
+      "en_va": "Jackie Lastra",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/esassani"
     },
     {
       "character": "Glenn",
@@ -31,7 +33,8 @@
       "wave": "Launch",
       "galaxy": "Home Planet",
       "jp_va": "Ikumi Hasegawa (長谷川育美)",
-      "en_va": "Kendell Byrd"
+      "en_va": "Kendell Byrd",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/glenn"
     },
     {
       "character": "Mors",
@@ -40,7 +43,18 @@
       "wave": "Launch",
       "galaxy": "Home Planet",
       "jp_va": "Makoto Furukawa (古川慎)",
-      "en_va": "John Patneaude"
+      "en_va": "John Patneaude",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/mors"
+    },
+    {
+      "character": "Trixie",
+      "species": "Resident NPC",
+      "role": "Home Planet & Events",
+      "wave": "Launch",
+      "galaxy": "Home Planet",
+      "jp_va": "Yume Miyamoto (宮本侑芽)",
+      "en_va": "Chelsea Krause",
+      "guide_url": "https://petitplanetdb.wiki/neighbors"
     },
     {
       "character": "Yunguo",
@@ -49,7 +63,8 @@
       "wave": "Launch",
       "galaxy": "Hexia",
       "jp_va": "Hinaki Yano (矢野妃菜喜)",
-      "en_va": "Suzie Yeung"
+      "en_va": "Suzie Yeung",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/yunguo"
     },
     {
       "character": "Isaki",
@@ -58,7 +73,8 @@
       "wave": "Launch",
       "galaxy": "Hexia",
       "jp_va": "Shinnosuke Tokudome (徳留慎乃佑)",
-      "en_va": "TBA"
+      "en_va": "Lily Emil Lammers",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/isaki"
     },
     {
       "character": "Dorjelang",
@@ -67,7 +83,8 @@
       "wave": "Launch",
       "galaxy": "Hexia",
       "jp_va": "Ryota Takeuchi (竹内良太)",
-      "en_va": "TBA"
+      "en_va": "Cory Yee",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/dorjelang"
     },
     {
       "character": "Manna",
@@ -75,8 +92,9 @@
       "role": "Action Actor",
       "wave": "Launch",
       "galaxy": "Hexia",
-      "jp_va": "Kana Hishikawa (菱川花菜)",
-      "en_va": "TBA"
+      "jp_va": "Hana Hishikawa (菱川花菜)",
+      "en_va": "Suzie Yeung",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/manna"
     },
     {
       "character": "Msafiri",
@@ -85,7 +103,8 @@
       "wave": "Launch",
       "galaxy": "Taffeh",
       "jp_va": "Futo Hamagami (濱上風音)",
-      "en_va": "TBA"
+      "en_va": "TBA",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/msafiri"
     },
     {
       "character": "Harpeno",
@@ -94,7 +113,8 @@
       "wave": "Launch",
       "galaxy": "Taffeh",
       "jp_va": "Ayaka Fukuhara (福原綾香)",
-      "en_va": "TBA"
+      "en_va": "Laura Welsh",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/harpeno"
     },
     {
       "character": "Tika",
@@ -103,7 +123,8 @@
       "wave": "Launch",
       "galaxy": "Taffeh",
       "jp_va": "Sumire Uesaka (上坂すみれ)",
-      "en_va": "TBA"
+      "en_va": "TBA",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/tika"
     },
     {
       "character": "Heyu",
@@ -112,7 +133,8 @@
       "wave": "Dec 11 Snowfall (S1)",
       "galaxy": "Hexia",
       "jp_va": "Shouhei Komatsu (小松昌平)",
-      "en_va": "Howard Wang"
+      "en_va": "Howard Wang",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/heyu"
     },
     {
       "character": "Medowlyn",
@@ -121,7 +143,8 @@
       "wave": "Dec 11 Snowfall (S1)",
       "galaxy": "Norvanya",
       "jp_va": "Takako Tanaka (田中貴子)",
-      "en_va": "TBA"
+      "en_va": "TBA",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/medowlyn"
     },
     {
       "character": "Rebella",
@@ -130,7 +153,8 @@
       "wave": "Dec 11 Snowfall (S1)",
       "galaxy": "Norvanya",
       "jp_va": "Makoto Koichi (小市眞琴)",
-      "en_va": "Amber Lee Connors"
+      "en_va": "Amber Lee Connors",
+      "guide_url": "https://petitplanetdb.wiki/neighbors/rebella"
     }
   ]
 }
